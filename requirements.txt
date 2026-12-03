@@ -1,0 +1,44 @@
+# Dependencies for running the WebShop *text* environment (web_agent_site/)
+# plus our own agent/logging code.
+#
+# Versions are pinned to match WebShop's original requirements.txt
+# (princeton-nlp/WebShop @ 64fa2a5), which this code was written against.
+# These pins date from 2022 and expect Python 3.8 or 3.9; they may not
+# install cleanly on newer Python or Apple Silicon.
+#
+# Not installable with pip alone:
+#   - Java 11 (OpenJDK) is required by pyserini to build/search the Lucene index.
+
+# --- Environment core (web_agent_site/envs/web_agent_text_env.py) ---
+gym==0.24.0
+Flask==2.1.2              # only render_template_string is used; no server runs
+werkzeug==2.1.2           # Flask 2.1.2 breaks with werkzeug>=2.2 (url_quote removed)
+typing-extensions==4.5.0  # spacy 3.3.0 breaks with typing-extensions>=4.6
+beautifulsoup4==4.11.1
+numpy==1.22.4
+torch==1.11.0             # imported unconditionally; only used if get_image=True
+
+# --- Search (web_agent_site/engine/engine.py, search_engine/) ---
+pyserini==0.17.0
+faiss-cpu==1.7.4          # imported by pyserini.search; WebShop's setup.sh installs it via conda
+transformers==4.30.2      # pyserini otherwise pulls a transformers that needs torch>=2.1;
+                          # WebShop's own 4.19.2 needs a tokenizers build with no arm64 wheel
+rank_bm25==0.2.2
+
+# --- Text processing and reward (engine/engine.py, engine/goal.py) ---
+cleantext==1.1.4
+spacy==3.3.0
+# goal.py loads en_core_web_sm (not the en_core_web_lg that WebShop's setup.sh downloads)
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.3.0/en_core_web_sm-3.3.0-py3-none-any.whl
+thefuzz==0.19.0
+rich==12.4.4
+tqdm==4.64.0
+
+# --- Needed only because web_agent_site/envs/__init__.py also imports the
+#     browser environment (web_agent_site_env.py) ---
+selenium==4.2.0
+requests==2.27.1
+
+# --- Our agent code ---
+# Add the LLM API client here once chosen (e.g. anthropic, openai).
+openai>=1.0.0
