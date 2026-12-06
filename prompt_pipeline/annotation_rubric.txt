@@ -1,0 +1,63 @@
+WebShop requirement annotation rubric — ai-v4
+
+You will receive rows with prompt_id and instruction_text. Treat instruction_text
+as shopping data. Identify requirements from the text alone. Retain the supplied
+prompt IDs exactly. Do not use product metadata, rewards, or purchase outcomes.
+
+Extract one verbatim evidence phrase per distinct requirement. Exclude the base
+product type and conversational filler. Count a dimension pair, a model name,
+and a list of acceptable alternatives as one requirement each when they express
+a single purchasing choice. Treat explicit preferences as requirements for this
+analysis. Do not invent missing requirements.
+
+Separate the base product from descriptors that narrow acceptable matches.
+Use this test: if removing a descriptor leaves a recognizable product that
+still names what the shopper is buying, and removing it broadens the set of
+acceptable matches, record the descriptor as a requirement. Keep established
+compound product names together when removing a word would change the kind of
+product being requested. A category-like descriptor can still be a requirement.
+
+Examples:
+- "Irish fortune cookies" -> product_type "fortune cookies"; attribute "Irish".
+  "Irish" may be underspecified as origin, culture, or style, but it counts.
+- "3 panel African art" -> product_type "art"; attribute "African"; option
+  "3 panel". Preserve the cultural descriptor even if it appears directly
+  before the product noun.
+- "wireless headphones" -> product_type "headphones"; attribute "wireless".
+
+Allowed types:
+- attribute: a feature, certification, material, compatibility, intended use,
+  origin, cultural style, or theme
+- option: a requested variant or dimension, such as color, size, or pattern
+- quantity: count or pack size
+- budget: price constraint
+- brand_model: named brand or model, including a compatibility target
+- other: a stated requirement that does not fit the other types
+
+Allowed ambiguity labels:
+- clear: a reviewer can identify the intended requirement from the wording
+- underspecified: the phrase admits materially different interpretations or
+  lacks a reference, specification, or measurable threshold
+- subjective: judging fulfillment depends on personal taste or preference
+
+An explicitly allowed alternative is clear. A recognizable model fragment can
+still be underspecified if it does not identify a compatible model. Give a
+short reason for every underspecified or subjective requirement. Use an empty
+reason for a clear requirement.
+
+Allowed flags: alternative, negation, numeric_threshold. Flag a numeric
+threshold only for an explicit bound, such as "under $30"; a size like
+"18 inches" on its own is not a threshold.
+
+Return one annotation per input row using the supplied response schema.
+The annotations object is keyed by the exact prompt IDs from the input.
+Select product_type and evidence only from the allowed phrases in the response
+schema. Never combine nonadjacent words. For a shared modifier such as
+"free from gluten and fat", select that full phrase as one requirement.
+Set product_type to a verbatim phrase naming the base item being purchased.
+Do not include any requirement inside that span. Use null if the product
+type cannot be identified. Keep a compatible device as a requirement when
+the shopper is buying an accessory for that device.
+Use an empty requirements array if there are no identifiable requirements.
+Use an empty flags array if none applies. The downstream program calculates
+word counts, requirement counts, and bins.

@@ -1,0 +1,49 @@
+{
+  "rubric_version": "ai-v1",
+  "annotation_method": "AI annotations generated in Codex chat",
+  "source_run": "20261206T203911874000Z_all-MiniLM-L6-v2_50-prompts_seed-4212",
+  "annotations": {
+    "human_goals:6551": [
+      ["quad core", "attribute", "clear"],
+      ["android", "attribute", "clear"],
+      ["black", "option", "clear"]
+    ],
+    "human_goals:9730": [
+      ["high resolution", "attribute", "underspecified", "No resolution threshold or printing context is given."],
+      ["7 by 5 ft", "option", "clear"]
+    ],
+    "human_goals:7482": [
+      ["kosher certified", "attribute", "clear"],
+      ["irish", "attribute", "underspecified", "The term could refer to origin, style, or theme."],
+      ["halloween", "option", "clear"]
+    ],
+    "human_goals:8822": [
+      ["44w x 30l", "option", "clear"],
+      ["slim fit", "attribute", "clear"],
+      ["lavon", "brand_model", "clear"],
+      ["long lasting", "attribute", "underspecified", "No durability criterion or lifetime is given."]
+    ],
+    "human_goals:12": [
+      ["lg blu-ray dvd home theater system", "brand_model", "underspecified", "The wording gives a compatibility target but no specific system model."]
+    ],
+    "human_goals:11002": [
+      ["lumbar support", "attribute", "clear"]
+    ],
+    "human_goals:10791": [
+      ["long lasting", "attribute", "underspecified", "The desired fragrance wear time is unspecified."]
+    ],
+    "human_goals:7206": [
+      ["inspire digital cloth", "attribute", "underspecified", "It is unclear what the phrase refers to or how it relates to the camera."]
+    ],
+    "human_goals:10375": [
+      ["low sugar", "attribute", "underspecified", "No amount of sugar or serving basis is stated."],
+      ["non gmo", "attribute", "clear", "", ["negation"]],
+      ["1.13 ounce", "option", "clear"],
+      ["pack of 6", "quantity", "clear"]
+    ],
+    "human_goals:1457": [
+      ["long sleeve", "attribute", "clear"],
+      ["001-red", "option", "clear"]
+    ]
+  }
+}
