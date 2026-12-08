@@ -22,7 +22,7 @@ from prompt_pipeline.label import (
 
 DEFAULT_MODEL = "gpt-4.1-mini-2025-04-14"
 RUBRIC = Path(__file__).with_name("annotation_rubric.txt")
-RUBRIC_VERSION = "ai-v4"
+RUBRIC_VERSION = "ai-v5"
 AI_ANNOTATIONS = "ai_annotations.json"
 AI_LABELS = "ai_labels.jsonl"
 BATCH_SIZE = 10

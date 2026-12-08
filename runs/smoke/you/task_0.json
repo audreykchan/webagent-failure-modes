@@ -1,0 +1,55 @@
+{
+  "run_id": "smoke",
+  "runner": "you",
+  "model": "FAKE",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 15,
+  "ambiguity_bin": null,
+  "started_at": "2026-12-08T04:40:07.105387+00:00",
+  "asin": "B08Q7RNY1W",
+  "instruction_text": "i need a long lasting organic deodorant, and price lower than 50.00 dollars",
+  "n_attributes": 1,
+  "n_options": 0,
+  "min_clicks": 2,
+  "goal_idx": 0,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni need a long lasting organic deodorant, and price lower than 50.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[deodorants & antiperspirants]",
+      "action": "search[deodorants & antiperspirants]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a long lasting organic deodorant, and price lower than 50.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B001J6O3HA [button_]\nLady Speed Stick Invisible Dry Power Antiperspirant Deodorant Gel, Fresh Fusion - 2.3 ounce (6 Pack)\n$17.77\n\n[button] B01N2R7XUF [button_]\nDove Men+Care Antiperspirant Deodorant Stick Clean 2.7 oz\n$100.0\n\n[button] B00E40FJ62 [button_]\nArm & Hammer Ultramax Active Sport Antiperspirant Deodorant Solid, 2.6oz - Pack of 6\n$23.17\n\n[button] B000HNHYKY [button_]\nDove Powder Antiperspirant Deodorant, 1.6 Ounce\n$5.35\n\n[button] B07963ZMK6 [button_]\nDOVE STICK Mix Antiperspirant deodorants 40Ml /1.76OZ (Dove Stick Mix, 12X40ML/1.4OZ)\n$28.99\n\n[button] B07QVMRP8P [button_]\nMitchum Antiperspirant & Deodorant For Men - Invisible Solid - Ice Fresh - Net Wt. 2.7 OZ (76 g) Per Stick - Twin Pack - Pack of 2 Twin Packs\n$19.99\n\n[button] B006Y3IDMO [button_]\nOLD SPICE High Endurance Antiperspirant Invisible Solid, Fresh, 3 Oz (Pack of 3)\n$15.3\n\n[button] B019M3NEPS [button_]\nDove Clinical Protection Antiperspirant Deodorant, Original Clean, 1.7 Oz, Pack of 3\n$19.89\n\n[button] B08FBSV3S1 [button_]\nSpeed Stick Stainguard Antiperspirant Deodorant, Fresh 2.7 oz(Pack of 6)\n$24.99\n\n[button] B00N6GWBIO [button_]\nDegree Women Antiperspirant Deodorant Stick Sexy Intrigue 2.6 oz(Pack of 3)\n$12.81\n",
+      "model_output": "click[b001j6o3ha]",
+      "action": "click[b001j6o3ha]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a long lasting organic deodorant, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nLady Speed Stick Invisible Dry Power Antiperspirant Deodorant Gel, Fresh Fusion - 2.3 ounce (6 Pack)\nPrice: $17.77\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 3,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "outcome": "purchased",
+  "reward": 0.5,
+  "reward_info": {
+    "r_type": 1.0,
+    "r_att": 0.0,
+    "w_att": 0.5,
+    "query_match": true,
+    "category_match": true,
+    "title_score": 0.1111111111111111,
+    "r_price": true,
+    "w_price": 0.5,
+    "num_attr_matches": 0
+  },
+  "purchased_asin": "B001J6O3HA",
+  "elapsed_s": 0.18
+}

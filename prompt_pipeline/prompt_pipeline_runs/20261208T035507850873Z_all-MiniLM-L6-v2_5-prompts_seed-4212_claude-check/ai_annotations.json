@@ -1,0 +1,126 @@
+{
+  "rubric_version": "ai-v4",
+  "rubric_sha256": "ca7f7915202e2e34d7a1d4b56f1d965e88860fd7eb908a7fb07bd727f367f70e",
+  "annotation_source": "ai",
+  "requested_model": "gpt-4.1-mini-2025-04-14",
+  "responses": [
+    {
+      "id": "resp_07b2912d3172f9f1016b177f9fdc6887d2aa706ce549d34fb8",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_0c52151c1cb2189c016b177fa4659487d292c2c178910d2ccf",
+      "model": "gpt-4.1-mini-2025-04-14"
+    }
+  ],
+  "text_hashes": {
+    "human_goals:6551": "bde165d916e80f0e2676c91e6b8fa1aa89aa9d9b54644ea7e74ed17240f75fe5",
+    "human_goals:9730": "833c520da0ed0704659b75918deedc0204d7d06921957101295fcc42e16ecd53",
+    "human_goals:7482": "0ce0d2933584f11e5c6291cc1d8bbcca924afcbf15621797d7ef2789eca50f88",
+    "human_goals:8822": "8d278a6647eaef1aa5612b62f7cce4c0e50e68c0d4c56d6c1fb7ce7d5826b1f9",
+    "human_goals:12": "2d0ce247479bd281da7bfb6278dd62fa1b0b60a5a163c6bc2bb6f4976f5379d8"
+  },
+  "product_types": {
+    "human_goals:6551": "android tablet",
+    "human_goals:9730": "background",
+    "human_goals:7482": "fortune cookies",
+    "human_goals:8822": "jeans",
+    "human_goals:12": "remote control"
+  },
+  "annotations": {
+    "human_goals:6551": [
+      [
+        "quad core",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "black",
+        "option",
+        "clear",
+        "",
+        []
+      ]
+    ],
+    "human_goals:9730": [
+      [
+        "high resolution",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "7 by 5",
+        "option",
+        "clear",
+        "",
+        []
+      ]
+    ],
+    "human_goals:7482": [
+      [
+        "kosher certified",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "irish",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "pattern name :halloween",
+        "option",
+        "clear",
+        "",
+        []
+      ]
+    ],
+    "human_goals:8822": [
+      [
+        "44w x 30l",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "slim fit",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "lavon",
+        "brand_model",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "long lasting",
+        "attribute",
+        "subjective",
+        "Duration of lastingness varies per user expectation",
+        []
+      ]
+    ],
+    "human_goals:12": [
+      [
+        "for an lg blu-ray dvd home theater system",
+        "brand_model",
+        "clear",
+        "",
+        []
+      ]
+    ]
+  }
+}

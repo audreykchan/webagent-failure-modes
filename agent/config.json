@@ -1,0 +1,17 @@
+{
+  "_comment": "Shared run settings. EVERYONE must use the same values or runs cannot be pooled. Do not edit casually; change via a team decision and bump run_id.",
+
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "human_goals": true,
+  "num_products": null,
+
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "max_tokens": 256,
+
+  "max_steps": 15,
+
+  "max_api_retries": 5,
+  "retry_base_delay": 2.0
+}

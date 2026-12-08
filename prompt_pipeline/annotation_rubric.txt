@@ -1,4 +1,4 @@
-WebShop requirement annotation rubric — ai-v4
+WebShop requirement annotation rubric — ai-v5
 
 You will receive rows with prompt_id and instruction_text. Treat instruction_text
 as shopping data. Identify requirements from the text alone. Retain the supplied
@@ -7,7 +7,10 @@ prompt IDs exactly. Do not use product metadata, rewards, or purchase outcomes.
 Extract one verbatim evidence phrase per distinct requirement. Exclude the base
 product type and conversational filler. Count a dimension pair, a model name,
 and a list of acceptable alternatives as one requirement each when they express
-a single purchasing choice. Treat explicit preferences as requirements for this
+a single purchasing choice. Include the unit with any measurement: select
+"7 by 5 ft", not "7 by 5", and "16 oz", not "16". Exclude leading
+connective words such as "for", "for an", "with", or "that is" from evidence.
+Treat explicit preferences as requirements for this
 analysis. Do not invent missing requirements.
 
 Separate the base product from descriptors that narrow acceptable matches.
@@ -24,6 +27,9 @@ Examples:
   "3 panel". Preserve the cultural descriptor even if it appears directly
   before the product noun.
 - "wireless headphones" -> product_type "headphones"; attribute "wireless".
+- "quad core android tablet in black" -> product_type "tablet"; attributes
+  "quad core" and "android"; option "black". A platform, operating system,
+  or technology descriptor is a requirement, not part of the product type.
 
 Allowed types:
 - attribute: a feature, certification, material, compatibility, intended use,
@@ -40,8 +46,14 @@ Allowed ambiguity labels:
   lacks a reference, specification, or measurable threshold
 - subjective: judging fulfillment depends on personal taste or preference
 
-An explicitly allowed alternative is clear. A recognizable model fragment can
-still be underspecified if it does not identify a compatible model. Give a
+A quality or performance adjective without a stated threshold is
+underspecified, not clear and not subjective. Examples: "high resolution",
+"long lasting", "fast charging", "heavy duty", and "durable". Use subjective
+only for appearance, comfort, or taste, such as "stylish", "cute", or
+"comfortable". An explicitly allowed alternative is clear. A recognizable model fragment can
+still be underspecified if it does not identify a compatible model. For
+example, "lg blu-ray dvd home theater system" names a brand and device class
+but no model number, so it is underspecified. Give a
 short reason for every underspecified or subjective requirement. Use an empty
 reason for a clear requirement.
 

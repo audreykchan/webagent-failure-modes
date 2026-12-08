@@ -1,0 +1,16 @@
+{
+  "run_name": "20261208T040652503415Z_all-MiniLM-L6-v2_5-prompts_seed-4212_claude-check-v5",
+  "selection_mode": "seeded",
+  "source": "data/human_goals.json",
+  "source_sha256": "b68746ed66cd31fdc5f70eb3f5831a46b38163563b57a66ddcab8fd60ee0cbdc",
+  "seed": 4212,
+  "count": 5,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "embedding_dimension": 384,
+  "model_files_sha256": {
+    "model.onnx": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452",
+    "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+  },
+  "labeling_model": "gpt-4.1-mini-2025-04-14"
+}

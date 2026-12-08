@@ -171,7 +171,7 @@ def label_embeddings(rows, annotation_input=None):
                         for item in label["requirements"]
                     ):
                         raise ValueError(f"Invalid or duplicated product type for {prompt_id}: {product_type!r}")
-                    if version == "ai-v4" and any(
+                    if version in {"ai-v4", "ai-v5"} and any(
                         phrase_pattern(item["evidence"]).search(source_type)
                         for item in label["requirements"]
                     ):

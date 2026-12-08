@@ -1,1 +1,4 @@
 .env
+.venv/
+search_engine/indexes/
+search_engine/indexes_*/
