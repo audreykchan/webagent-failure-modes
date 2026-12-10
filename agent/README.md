@@ -74,3 +74,81 @@ Re-running **skips** existing files (safe resume; nothing is overwritten).
 - `nav_next_clicks` / `n_invalid` are logged separately for the clicks analysis.
 
 Analysis (Joseph) can glob `runs/<run_id>/**/task_*.json`.
+
+## Agent variants (`--agent`)
+
+`--agent baseline` (default) is the run1 prompt, unchanged. `--agent v2` is the
+"verify-first" agent in `agent/prompt_v2.py`. It keeps the same model, temperature,
+seed, observation mode and 15-step limit. Only the agent side changes:
+
+1. **Procedure prompt**: search → open a plausible listing (don't page more than
+   once in a row) → check type, attributes (Features/Description *before*
+   selecting options), price, and click every matching option → Buy Now.
+2. **Thought + Action** reply format. The parser reads the `Action:` line.
+3. **Step budget shown every turn** ("Step 4 of 15, 11 left").
+4. **Loop hints** from the agent's own history: repeated paging, repeated
+   searching without opening a listing, identical actions, last-steps warning.
+5. **Pre-buy option guard**: when the agent clicks Buy Now while an option group
+   has nothing selected, and one of its buttons matches the instruction text
+   (e.g. `set of 2`, `raspberry ice`), the click is held back once and the agent
+   is told which button to click. The guard uses only the instruction and the
+   visible page, never the hidden goal. It costs a step and is logged as
+   `steps[i].blocked` / `n_prebuy_blocks`.
+
+Always use a new run_id for v2 runs. Compare two runs per task with
+`python analysis/compare_runs.py runs/<A>/<runner> runs/<B>/<runner>`.
+
+## Env bug fix (`--env-fix option-display`)
+
+WebShop's text env marks a selected option with `f'"{t}"' in url`, but the URL
+stores selections as `json.dumps(...)`, which escapes `"` as `\"` and non-ASCII
+(e.g. `″`) as `\uXXXX`. Options such as `xx-large | 37" inseam` or `30"x72"`
+were therefore **never shown as selected**. The click itself registered and was
+scored, but the agent saw it "fail" and clicked it again. `agent/env_fixes.py`
+patches the env instance (the `web_agent_site/` files are left alone) to compare
+against `json.dumps(t)`.
+
+Verified by replaying all 104 logged trajectories with and without the fix:
+every reward is identical, and only the 16 pages with such a selected option
+change, each by a correct `[clicked button]` / `You have clicked` line. The
+flag is off by default and is logged as `env_fixes` in each trajectory. Runs
+with it are not pooled with runs without it.
+
+## v3: compare before buying (`--agent v3`)
+
+Built from the final v2 run: in 17 of 24 misses the agent opened ONE listing,
+and 10 times it bought a product that did not offer a requested option. Design
+rule: **the model judges, cites and decides. The code tracks state and checks
+the shape of replies.** There are no keyword or synonym lists (v2's
+word-matching guard is not used).
+
+1. **Listing notebook.** Every product page opened (ID, title, price, offered
+   options, the agent's own verdict) is shown every turn.
+2. **Evidence check at Buy Now.** The purchase is held for one turn. The model
+   marks each requirement VERIFIED "quote" / NOT STATED / CONTRADICTED and gives
+   a Verdict. Only CONTRADICTED is a reason to switch listings. Its next action
+   is executed as given. This happens at most 3 times per episode.
+3. **Structural option check.** The check also lists option groups with no
+   `[clicked button]`. If the model cites as VERIFIED the exact label of a
+   button that is not selected, the purchase is held and it is told so.
+4. **Invalid-action feedback.** If the last action was not in the available
+   list (a silent no-op in the env), the next turn says so.
+
+Logged per task: `notebook`, `evidence_checks`, `n_listings_opened`,
+`held_for_check` / `blocked` on steps.
+
+## Run the 30-step v2 configuration
+
+The 52-task run in `runs/steps30-v2-fix/khalid` used the shared
+`agent/config.json` model and seed, v2, the option-display fix, and a 30-step
+limit. It earned full reward on 32 of 52 tasks and mean reward 0.820. These
+tasks include examples used to develop the agent, so this is an exploratory
+result.
+
+```bash
+python -m agent.run_harness --runner khalid --run-id v2-30-new \
+  --agent v2 --env-fix option-display --max-steps 30 --start 0 --count 52
+```
+
+Use a fresh run ID for each experiment. The 15-step baseline and other
+experimental trajectories are in their respective `runs/` directories.

@@ -1,0 +1,77 @@
+{
+  "run_id": "steps30-baseline",
+  "runner": "khalid",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 30,
+  "agent": "baseline",
+  "env_fixes": [],
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T13:00:24.281710+00:00",
+  "asin": "B06XR97NGM",
+  "instruction_text": "i would like a six drawer natural walnut dresser with bronze finishes",
+  "n_attributes": 1,
+  "n_options": 2,
+  "min_clicks": 4,
+  "goal_idx": 14,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni would like a six drawer natural walnut dresser with bronze finishes\n[button] Search [button_]\n",
+      "model_output": "search[six drawer natural walnut dresser with bronze finishes]",
+      "action": "search[six drawer natural walnut dresser with bronze finishes]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni would like a six drawer natural walnut dresser with bronze finishes\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B09LC4LJJW [button_]\n6 Drawer Dresser-Mid Century Modern Wood Dresser with Metal Handle,Sturdy Frame Bedroom Furniture,Storage Drawer Organizer for Closet Hallway,Bedroom,Walnut\n$225.99\n\n[button] B08885H2BQ [button_]\nLevan Home 6 Drawer Double Bedroom Dresser in White High Gloss\n$100.0\n\n[button] B06XR97NGM [button_]\nModus Furniture Paragon Eight-Drawer Dresser, Black\n$1142.99\n\n[button] B00CLZXT6E [button_]\nTwin Low Loft Bed in Natural Finish with Six & Three-Drawer Dressers Underneath\n$3189.0\n\n[button] B00IMMU4G8 [button_]\nQuorum 5094-6-186 Traditional Transitional Six Light Vanity, Oiled Bronze\n$112.0\n\n[button] B09LVZ17MQ [button_]\nNightstand 2-Drawer Beside End Side Table with Rubber Legs Home Decor Walnut Small Desk Night Stand Bedside Tables Small Dresser Nightstands Set Night Stands for bedrooms Small Desk Night Stand\n$100.0\n\n[button] B088B69B4T [button_]\nTommy Bahama Los Altos Ducane Rectangular Coffee Table in Natural\n$2379.0\n\n[button] B08CVQL79D [button_]\nSequel 20 - Lift Desk Keyboard/Storage Drawer - Chocolate Stained Walnut Wood Finish\n$329.0\n\n[button] B09LYNSZ9Y [button_]\nTITA-DONG 6-Drawer Double Wide Dresser, Mid Century Modern Natural logs Wood Dresser Bedroom Storage Drawer Organizer Closet Hallway, Hazel Collection 6-Drawer Double Dresser\n$911.6\n\n[button] B079N3VLRJ [button_]\nBaja Night Stand / 2 Drawer / Solid Wood / Rustic Bedside Table for Bedroom, Living Room, Sofa Couch, Hall / Metal Drawer Pulls, Barnwood Finish\n$237.0\n",
+      "model_output": "click[b09lc4ljjw]",
+      "action": "click[b09lc4ljjw]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni would like a six drawer natural walnut dresser with bronze finishes\n[button] Back to Search [button_]\n[button] < Prev [button_]\n6 Drawer Dresser-Mid Century Modern Wood Dresser with Metal Handle,Sturdy Frame Bedroom Furniture,Storage Drawer Organizer for Closet Hallway,Bedroom,Walnut\nPrice: $225.99\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[features]",
+      "action": "click[features]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni would like a six drawer natural walnut dresser with bronze finishes\n[button] Back to Search [button_]\n[button] < Prev [button_]\n 6-DRAWER DRESSER:The 6 drawers dresser with metal legs comes with a simple design and brown can be compatible with different room styles and decoration,adds a natural and elegant feeling to your living space, highlighting the style of your furniture. \n STABLE & SAFETY:Made of quality manufactured wood and equipped with smooth metal runners on each drawer,makes this wooden cabinet waterproof, scratch-resistant and wear-resistant, easy to push and pull. The black metal legs separates the wood from the ground to prevent moisture.Dimension: 47.24\"(L) x 15.75\"(D) x 30.71\"(H) \n ORGANIZATION MADE EASY:Featuring 6 deep drawers and a wide table top, this dresser is roomy enough to store all your T-shirt, socks, or trousers. Having one or two of these in the bedroom, your sleep space will be sure look neat and tidy instantly. \n MULTIPURPOSE USAGE:Except for being a drawer dresser in your bedroom, this storage cabinet also can be used as a tall night stand right next to your bed or a side table in living room to keep snacks and TV remote close to hand.Besides, it is an ideal for small spaces such as apartments and dorm rooms. \n GUIDE FOR ASSEMBLY & FIRST-RATE SERVICE:This modern bedroom chest of drawers comes with all tools needed and clear step-to-step instructions. We are committed to providing the best products and services, please feel free to contact us. \n",
+      "model_output": "click[< prev]",
+      "action": "click[< prev]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni would like a six drawer natural walnut dresser with bronze finishes\n[button] Back to Search [button_]\n[button] < Prev [button_]\n6 Drawer Dresser-Mid Century Modern Wood Dresser with Metal Handle,Sturdy Frame Bedroom Furniture,Storage Drawer Organizer for Closet Hallway,Bedroom,Walnut\nPrice: $225.99\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 5,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "n_prebuy_blocks": 0,
+  "outcome": "purchased",
+  "reward": 0.25,
+  "reward_info": {
+    "r_type": 1.0,
+    "r_att": 0.0,
+    "w_att": 0.25,
+    "query_match": true,
+    "category_match": true,
+    "title_score": 0.5,
+    "r_option": 0.0,
+    "w_option": 0.5,
+    "r_price": true,
+    "w_price": 0.25,
+    "num_attr_matches": 0,
+    "num_option_matches": 0
+  },
+  "purchased_asin": "B09LC4LJJW",
+  "elapsed_s": 5.33,
+  "token_usage": {
+    "prompt_tokens": 606494,
+    "completion_tokens": 738
+  }
+}

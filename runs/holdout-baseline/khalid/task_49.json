@@ -1,0 +1,61 @@
+{
+  "run_id": "holdout-baseline",
+  "runner": "khalid",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 15,
+  "agent": "baseline",
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T03:10:54.472539+00:00",
+  "asin": "B09NRFQLRJ",
+  "instruction_text": "i am looking for a wireless fast charger that goes with my iphone, and price lower than 50.00 dollars",
+  "n_attributes": 2,
+  "n_options": 0,
+  "min_clicks": 2,
+  "goal_idx": 49,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni am looking for a wireless fast charger that goes with my iphone, and price lower than 50.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[wireless fast charger for iphone under 50 dollars]",
+      "action": "search[wireless fast charger for iphone under 50 dollars]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for a wireless fast charger that goes with my iphone, and price lower than 50.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B099Z6DNQ7 [button_]\nMasdio Bedside Lamp Light of Tree Pro Desk Lamp with 10W Fast Wireless Charger and Bluetooth Speaker, Touch Lamp for Bedroom\n$118.99\n\n[button] B09BC3CJHH [button_]\n2Pack for [Apple MFi Certified] Apple iPhone 12 Max Fast Charger Cable,USB Type C to Lightning Cable Apple iPhone Charging Cord for Apple iPhone 12 11 Pro XR XS Max X 8 Plus iPad Pro (White, 6ft)\n$19.99\n\n[button] B09HBWMFP4 [button_]\niPhone Fast Charger Apple MFi Certified, Syntech 20W USB C Wall Charger Block Ultra-Compact Charger with 6.6ft USB C to Lightning Cable, Compatible with iPhone 13/13 Pro/12/11/XS/XR/X/iPad/AirPods 3\n$18.79\n\n[button] B08NWR1T8L [button_]\nUSB C Wall Charger, 20W PD3.0 Fast Charging Block Type C Power Wall Adapter Plug Cube for iPhone 13/12 Mini/12/12 Pro/12 Pro Max/ 11/X/XR/XS/Airpods Pro,iPad Air 4th Generation,MacBook Air, iPad Pro\n$7.99\n\n[button] B09FGG6WG6 [button_]\niPhone Fast Charger, 20W USB C Wall Charger Fast Charging with Apple MFi Certified 6FT iPhone Charging Cable Compatible with iPhone 13/12/12 Pro/Max/11/11Pro/XS/Max/XR/X/8/8Plus,iPad [2-Pack]\n$21.99\n\n[button] B09NRFQLRJ [button_]\nJusttide Magnetic Wireless Charger, 15W Fast Wireless Charging Pad Ring Holder Compatible with Magsafe iPhone 13 12 Pro/Pro Max/Mini AirPods 3/2/Pro Foldable Kickstand\n$14.99\n\n[button] B09PTPD553 [button_]\n[Apple MFi Certified] iPhone 13 Fast Charger, KASHIMURA 2 Pack 20W USB C Power Delivery Wall Charger with 6FT Type C to Lightning Quick Charge Sync Cord for iPhone 13 12 11 Pro/XS/XR/X/SE/iPad/AirPods\n$23.9\n\n[button] B09NBRC528 [button_]\nMagnetic Wireless Car Charger for iPhone 13/13 Pro/ 13 Pro Max / /13 mini/12/12 Pro/12 mini/12 Pro Max,Mag-Safe Case 15W Fast Charging Car Phone Charger Car Air Vent and Dashboard Phone Holder\n$32.99\n\n[button] B083B9HB6Q [button_]\nAnker Wireless Charger with Power Adapter, PowerWave II Pad, Qi-Certified 15W Max Fast Wireless Charging Pad for iPhone 12, 12 Mini, 12 Pro Max, 11, 11 Pro, Galaxy S10 S9 S8, Note 10 Note 9 & More\n$30.99\n\n[button] B07YD77RKC [button_]\nAnker 15W Max Wireless Charger with USB-C, PowerWave Alloy Pad, Qi Certified Fast Charging for iPhone SE, 11, 11 Pro, 11 Pro Max, X, Xs, Xr, Galaxy S20 S10 S9, Note 10, Note 9 & More (No AC Adapter)\n$26.99\n",
+      "model_output": "click[b09nrfqlrj]",
+      "action": "click[b09nrfqlrj]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for a wireless fast charger that goes with my iphone, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nJusttide Magnetic Wireless Charger, 15W Fast Wireless Charging Pad Ring Holder Compatible with Magsafe iPhone 13 12 Pro/Pro Max/Mini AirPods 3/2/Pro Foldable Kickstand\nPrice: $14.99\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 3,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "n_prebuy_blocks": 0,
+  "outcome": "purchased",
+  "reward": 1.0,
+  "reward_info": {
+    "r_type": 1.0,
+    "r_att": 1.0,
+    "w_att": 0.6666666666666666,
+    "query_match": true,
+    "category_match": true,
+    "title_score": 0.8636363636363636,
+    "r_price": true,
+    "w_price": 0.3333333333333333,
+    "num_attr_matches": 2
+  },
+  "purchased_asin": "B09NRFQLRJ",
+  "elapsed_s": 2.02,
+  "token_usage": {
+    "prompt_tokens": 346993,
+    "completion_tokens": 585
+  }
+}

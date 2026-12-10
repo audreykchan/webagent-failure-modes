@@ -1,0 +1,71 @@
+{
+  "run_id": "steps30-baseline",
+  "runner": "khalid",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 30,
+  "agent": "baseline",
+  "env_fixes": [],
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T13:05:26.518108+00:00",
+  "asin": "B09BK2WGGX",
+  "instruction_text": "i am looking for heavy duty folding table of black granite color, and price lower than 200.00 dollars",
+  "n_attributes": 1,
+  "n_options": 1,
+  "min_clicks": 3,
+  "goal_idx": 44,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni am looking for heavy duty folding table of black granite color, and price lower than 200.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[heavy duty folding table black granite]",
+      "action": "search[heavy duty folding table black granite]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for heavy duty folding table of black granite color, and price lower than 200.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B09BK2WGGX [button_]\nCorrell 30\"x72\" Commercial Duty Folding Table, Gray Granite Melamine Top, Made in The USA, Portable, Strong Steel Apron CBZF3072M-15\n$179.59\n\n[button] B09QKYGDXM [button_]\nFull Bed Frame 14in Metal Bed Frame with Easy Assembly Platform Bed Frame with Heavy Duty Steel Slat Strong Support, Noise Free/Anti-Slip/Underbed Storage/No Box Spring Need, Black\n$79.99\n\n[button] B004XAIZYQ [button_]\nCrosley Furniture Compact Kitchen Island with Stainless Steel Top, Black\n$253.06\n\n[button] B000N29EYI [button_]\nDa-Tex Fast Fold Heavy Duty Deluxe Complete Rear Projection Screen - 6' x 8' Size: 7'6\" x 13' 4\"\n$6168.0\n\n[button] B08D32YL9K [button_]\nTangkula Sofa Side End Table, C Table Snack Table Over Bed Table with Metal Frame, Industrial Side Table for Sofa Couch Bed, Living Room, Bedroom (Rustic Brown)\n$42.99\n\n[button] B09DPBC9GR [button_]\nscamper Home Office Desk Can Be Lifted and Lowered Mobile Computer Desk Bedside Table Side Table Mobile Laptop Desk Table Portable Desk with Wheels Student Laptop Desk (US in Stock) (White)\n$100.0\n\n[button] B00I5UGX08 [button_]\nMassage Chair Portable Tattoo Chair Folding Height Adjustable 3\u201d Thick Sponge Light Weight Therapy Chairs W/Carring Bag Face Cradle Travel Spa Chairs\n$104.99\n\n[button] B07ZYVWCZ7 [button_]\nUniversal TV Stand/ Base Tabletop TV Stand with Wall Mount for 40 to 86 inch 5 Level Height Adjustable, Heavy Duty Tempered Glass Base, Holds up to 132lbs Screens, HT03B-003\n$73.95\n\n[button] B07JFVFH7Z [button_]\nOwnMy 2 Inch Round Circular Bed Risers Heavy Duty Furniture Risers Lifter for Bed Table Chair Sofa, A Set of 4 (Black)\n$15.69\n\n[button] B08NSLR979 [button_]\nRotating Coat Hooks for Hanging with 4 Swivel Arms,Multiple Bathroom Wall Mounted Towel Hooks,Heavy Duty Wall Clothes Hooks,Wall Coat Rack Hat Hooks,Shower Sponges Bathrobe Key Holder Hanger (Black)\n$21.99\n",
+      "model_output": "click[b09bk2wggx]",
+      "action": "click[b09bk2wggx]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for heavy duty folding table of black granite color, and price lower than 200.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nsize\n  [button] 18\"x48\" [button_]\n  [button] 18\"x60\" [button_]\n  [button] 18\"x72\" [button_]\n  [button] 18\"x96\" [button_]\n  [button] 24\"x48\" [button_]\n  [button] 24\"x48\" (th) [button_]\n  [button] 24\"x60\" [button_]\n  [button] 24\"x72 [button_]\n  [button] 24\"x96\" [button_]\n  [button] 30\"x48\" [button_]\n  [button] 30\"x60\" [button_]\n  [button] 30\"x72\" [button_]\n  [button] 30\"x96\" [button_]\n  [button] 36\"x72\" [button_]\n  [button] 36\"x96\" [button_]\n  [button] 48\" round [button_]\n  [button] 60\" round [button_]\ncolor\n  [button] black granite [button_]\n  [button] gray granite [button_]\n  [button] medium oak [button_]\n  [button] walnut [button_]\nCorrell 30\"x72\" Commercial Duty Folding Table, Gray Granite Melamine Top, Made in The USA, Portable, Strong Steel Apron CBZF3072M-15\nPrice: $179.59\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[black granite]",
+      "action": "click[black granite]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked black granite.\nInstruction:\ni am looking for heavy duty folding table of black granite color, and price lower than 200.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nsize\n  [button] 18\"x48\" [button_]\n  [button] 18\"x60\" [button_]\n  [button] 18\"x72\" [button_]\n  [button] 18\"x96\" [button_]\n  [button] 24\"x48\" [button_]\n  [button] 24\"x48\" (th) [button_]\n  [button] 24\"x60\" [button_]\n  [button] 24\"x72 [button_]\n  [button] 24\"x96\" [button_]\n  [button] 30\"x48\" [button_]\n  [button] 30\"x60\" [button_]\n  [button] 30\"x72\" [button_]\n  [button] 30\"x96\" [button_]\n  [button] 36\"x72\" [button_]\n  [button] 36\"x96\" [button_]\n  [button] 48\" round [button_]\n  [button] 60\" round [button_]\ncolor\n  [clicked button] black granite [clicked button_]\n  [button] gray granite [button_]\n  [button] medium oak [button_]\n  [button] walnut [button_]\nCorrell 30\"x72\" Commercial Duty Folding Table, Gray Granite Melamine Top, Made in The USA, Portable, Strong Steel Apron CBZF3072M-15\nPrice: $179.59\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 4,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "n_prebuy_blocks": 0,
+  "outcome": "purchased",
+  "reward": 1.0,
+  "reward_info": {
+    "r_type": 1.0,
+    "r_att": 1.0,
+    "w_att": 0.3333333333333333,
+    "query_match": true,
+    "category_match": true,
+    "title_score": 1.0,
+    "r_option": 1.0,
+    "w_option": 0.3333333333333333,
+    "r_price": true,
+    "w_price": 0.3333333333333333,
+    "num_attr_matches": 1,
+    "num_option_matches": 1
+  },
+  "purchased_asin": "B09BK2WGGX",
+  "elapsed_s": 6.15,
+  "token_usage": {
+    "prompt_tokens": 2017221,
+    "completion_tokens": 2440
+  }
+}

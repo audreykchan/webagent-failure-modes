@@ -1,0 +1,117 @@
+{
+  "run_id": "smoke",
+  "runner": "khalid",
+  "model": "FAKE",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 15,
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T01:02:01.308092+00:00",
+  "asin": "B0009XQPHU",
+  "instruction_text": "please show me a digital camera. my favorite brand is casio, my husnband  told me about model exilim ex-z120 7. is there a batteries included too ? isn't it, and price lower than 140.00 dollars",
+  "n_attributes": 2,
+  "n_options": 0,
+  "min_clicks": 2,
+  "goal_idx": 34,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \nplease show me a digital camera. my favorite brand is casio, my husnband  told me about model exilim ex-z120 7. is there a batteries included too ? isn't it, and price lower than 140.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[digital cameras]",
+      "action": "search[digital cameras]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\nplease show me a digital camera. my favorite brand is casio, my husnband  told me about model exilim ex-z120 7. is there a batteries included too ? isn't it, and price lower than 140.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B09KRG1RSY [button_]\nChildren Kids HD Camera Mini Educational Digital Camera 1080P Projection Video Camera for Gift (Green with 32G TF Card)\n$29.98\n\n[button] B08RMKS7G9 [button_]\nLeayjeen Digital Camera Case Compatible with Lecran/Besungo and Many More Compact Portable Mini Digital Video&Photography Camera for Students, Teens, Kids (Case Only)\n$13.99\n\n[button] B07ZDJZJFD [button_]\nLeica V-LUX (Typ 114) Digital Camera Explorer Kit - 64GB - Memory Card Wallet - Reader - Battery\n$1314.95\n\n[button] B09SZ3X8W4 [button_]\nVlogging Camera, 4K Digital Camera for YouTube with WiFi, 16X Digital Zoom 0221-bs41\n$100.0\n\n[button] B09SZ4JNXS [button_]\nVlogging Camera, 4K Digital Camera for YouTube with WiFi, 16X Digital Zoom 0221-bs22\n$100.0\n\n[button] B09SZ4R286 [button_]\nVlogging Camera, 4K Digital Camera for YouTube with WiFi, 16X Digital Zoom 0221-bs20\n$100.0\n\n[button] B09SZ4RMNY [button_]\nVlogging Camera, 4K Digital Camera for YouTube with WiFi, 16X Digital Zoom 0221-bs291\n$150.0\n\n[button] B09SZ4ZTK1 [button_]\nVlogging Camera, 4K Digital Camera for YouTube with WiFi, 16X Digital Zoom 0221-bs110\n$100.0\n\n[button] B001GCVA0U [button_]\nNikon AF-S FX NIKKOR 50mm f/1.4G Lens with Auto Focus for Nikon DSLR Cameras\n$446.95\n\n[button] B000095SG3 [button_]\nPanasonic Lumix DMC-LC33 3.2MP Digital Camera w/ 3x Optical Zoom\n$100.0\n",
+      "model_output": "click[b09krg1rsy]",
+      "action": "click[b09krg1rsy]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\nplease show me a digital camera. my favorite brand is casio, my husnband  told me about model exilim ex-z120 7. is there a batteries included too ? isn't it, and price lower than 140.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [button] blue with 32g tf card [button_]\n  [button] blue without 32g tf card [button_]\n  [button] green with 32g tf card [button_]\n  [button] green without 32g tf card [button_]\n  [button] pink with 32g tf card [button_]\n  [button] pink without 32g tf card [button_]\nChildren Kids HD Camera Mini Educational Digital Camera 1080P Projection Video Camera for Gift (Green with 32G TF Card)\nPrice: $29.98\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[blue with 32g tf card]",
+      "action": "click[blue with 32g tf card]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked blue with 32g tf card.\nInstruction:\nplease show me a digital camera. my favorite brand is casio, my husnband  told me about model exilim ex-z120 7. is there a batteries included too ? isn't it, and price lower than 140.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] blue with 32g tf card [clicked button_]\n  [button] blue without 32g tf card [button_]\n  [button] green with 32g tf card [button_]\n  [button] green without 32g tf card [button_]\n  [button] pink with 32g tf card [button_]\n  [button] pink without 32g tf card [button_]\nChildren Kids HD Camera Mini Educational Digital Camera 1080P Projection Video Camera for Gift (Green with 32G TF Card)\nPrice: $29.98\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[blue with 32g tf card]",
+      "action": "click[blue with 32g tf card]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked blue with 32g tf card.\nInstruction:\nplease show me a digital camera. my favorite brand is casio, my husnband  told me about model exilim ex-z120 7. is there a batteries included too ? isn't it, and price lower than 140.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] blue with 32g tf card [clicked button_]\n  [button] blue without 32g tf card [button_]\n  [button] green with 32g tf card [button_]\n  [button] green without 32g tf card [button_]\n  [button] pink with 32g tf card [button_]\n  [button] pink without 32g tf card [button_]\nChildren Kids HD Camera Mini Educational Digital Camera 1080P Projection Video Camera for Gift (Green with 32G TF Card)\nPrice: $29.98\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[blue with 32g tf card]",
+      "action": "click[blue with 32g tf card]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked blue with 32g tf card.\nInstruction:\nplease show me a digital camera. my favorite brand is casio, my husnband  told me about model exilim ex-z120 7. is there a batteries included too ? isn't it, and price lower than 140.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] blue with 32g tf card [clicked button_]\n  [button] blue without 32g tf card [button_]\n  [button] green with 32g tf card [button_]\n  [button] green without 32g tf card [button_]\n  [button] pink with 32g tf card [button_]\n  [button] pink without 32g tf card [button_]\nChildren Kids HD Camera Mini Educational Digital Camera 1080P Projection Video Camera for Gift (Green with 32G TF Card)\nPrice: $29.98\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[blue with 32g tf card]",
+      "action": "click[blue with 32g tf card]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked blue with 32g tf card.\nInstruction:\nplease show me a digital camera. my favorite brand is casio, my husnband  told me about model exilim ex-z120 7. is there a batteries included too ? isn't it, and price lower than 140.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] blue with 32g tf card [clicked button_]\n  [button] blue without 32g tf card [button_]\n  [button] green with 32g tf card [button_]\n  [button] green without 32g tf card [button_]\n  [button] pink with 32g tf card [button_]\n  [button] pink without 32g tf card [button_]\nChildren Kids HD Camera Mini Educational Digital Camera 1080P Projection Video Camera for Gift (Green with 32G TF Card)\nPrice: $29.98\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[blue with 32g tf card]",
+      "action": "click[blue with 32g tf card]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked blue with 32g tf card.\nInstruction:\nplease show me a digital camera. my favorite brand is casio, my husnband  told me about model exilim ex-z120 7. is there a batteries included too ? isn't it, and price lower than 140.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] blue with 32g tf card [clicked button_]\n  [button] blue without 32g tf card [button_]\n  [button] green with 32g tf card [button_]\n  [button] green without 32g tf card [button_]\n  [button] pink with 32g tf card [button_]\n  [button] pink without 32g tf card [button_]\nChildren Kids HD Camera Mini Educational Digital Camera 1080P Projection Video Camera for Gift (Green with 32G TF Card)\nPrice: $29.98\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[blue with 32g tf card]",
+      "action": "click[blue with 32g tf card]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked blue with 32g tf card.\nInstruction:\nplease show me a digital camera. my favorite brand is casio, my husnband  told me about model exilim ex-z120 7. is there a batteries included too ? isn't it, and price lower than 140.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] blue with 32g tf card [clicked button_]\n  [button] blue without 32g tf card [button_]\n  [button] green with 32g tf card [button_]\n  [button] green without 32g tf card [button_]\n  [button] pink with 32g tf card [button_]\n  [button] pink without 32g tf card [button_]\nChildren Kids HD Camera Mini Educational Digital Camera 1080P Projection Video Camera for Gift (Green with 32G TF Card)\nPrice: $29.98\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[blue with 32g tf card]",
+      "action": "click[blue with 32g tf card]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked blue with 32g tf card.\nInstruction:\nplease show me a digital camera. my favorite brand is casio, my husnband  told me about model exilim ex-z120 7. is there a batteries included too ? isn't it, and price lower than 140.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] blue with 32g tf card [clicked button_]\n  [button] blue without 32g tf card [button_]\n  [button] green with 32g tf card [button_]\n  [button] green without 32g tf card [button_]\n  [button] pink with 32g tf card [button_]\n  [button] pink without 32g tf card [button_]\nChildren Kids HD Camera Mini Educational Digital Camera 1080P Projection Video Camera for Gift (Green with 32G TF Card)\nPrice: $29.98\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[blue with 32g tf card]",
+      "action": "click[blue with 32g tf card]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked blue with 32g tf card.\nInstruction:\nplease show me a digital camera. my favorite brand is casio, my husnband  told me about model exilim ex-z120 7. is there a batteries included too ? isn't it, and price lower than 140.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] blue with 32g tf card [clicked button_]\n  [button] blue without 32g tf card [button_]\n  [button] green with 32g tf card [button_]\n  [button] green without 32g tf card [button_]\n  [button] pink with 32g tf card [button_]\n  [button] pink without 32g tf card [button_]\nChildren Kids HD Camera Mini Educational Digital Camera 1080P Projection Video Camera for Gift (Green with 32G TF Card)\nPrice: $29.98\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[blue with 32g tf card]",
+      "action": "click[blue with 32g tf card]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked blue with 32g tf card.\nInstruction:\nplease show me a digital camera. my favorite brand is casio, my husnband  told me about model exilim ex-z120 7. is there a batteries included too ? isn't it, and price lower than 140.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] blue with 32g tf card [clicked button_]\n  [button] blue without 32g tf card [button_]\n  [button] green with 32g tf card [button_]\n  [button] green without 32g tf card [button_]\n  [button] pink with 32g tf card [button_]\n  [button] pink without 32g tf card [button_]\nChildren Kids HD Camera Mini Educational Digital Camera 1080P Projection Video Camera for Gift (Green with 32G TF Card)\nPrice: $29.98\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[blue with 32g tf card]",
+      "action": "click[blue with 32g tf card]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked blue with 32g tf card.\nInstruction:\nplease show me a digital camera. my favorite brand is casio, my husnband  told me about model exilim ex-z120 7. is there a batteries included too ? isn't it, and price lower than 140.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] blue with 32g tf card [clicked button_]\n  [button] blue without 32g tf card [button_]\n  [button] green with 32g tf card [button_]\n  [button] green without 32g tf card [button_]\n  [button] pink with 32g tf card [button_]\n  [button] pink without 32g tf card [button_]\nChildren Kids HD Camera Mini Educational Digital Camera 1080P Projection Video Camera for Gift (Green with 32G TF Card)\nPrice: $29.98\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[blue with 32g tf card]",
+      "action": "click[blue with 32g tf card]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked blue with 32g tf card.\nInstruction:\nplease show me a digital camera. my favorite brand is casio, my husnband  told me about model exilim ex-z120 7. is there a batteries included too ? isn't it, and price lower than 140.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] blue with 32g tf card [clicked button_]\n  [button] blue without 32g tf card [button_]\n  [button] green with 32g tf card [button_]\n  [button] green without 32g tf card [button_]\n  [button] pink with 32g tf card [button_]\n  [button] pink without 32g tf card [button_]\nChildren Kids HD Camera Mini Educational Digital Camera 1080P Projection Video Camera for Gift (Green with 32G TF Card)\nPrice: $29.98\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[blue with 32g tf card]",
+      "action": "click[blue with 32g tf card]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked blue with 32g tf card.\nInstruction:\nplease show me a digital camera. my favorite brand is casio, my husnband  told me about model exilim ex-z120 7. is there a batteries included too ? isn't it, and price lower than 140.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] blue with 32g tf card [clicked button_]\n  [button] blue without 32g tf card [button_]\n  [button] green with 32g tf card [button_]\n  [button] green without 32g tf card [button_]\n  [button] pink with 32g tf card [button_]\n  [button] pink without 32g tf card [button_]\nChildren Kids HD Camera Mini Educational Digital Camera 1080P Projection Video Camera for Gift (Green with 32G TF Card)\nPrice: $29.98\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[blue with 32g tf card]",
+      "action": "click[blue with 32g tf card]",
+      "valid": true
+    }
+  ],
+  "n_steps": 15,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "outcome": "step_limit",
+  "reward": 0.0,
+  "reward_info": {},
+  "purchased_asin": null,
+  "elapsed_s": 1.86
+}
