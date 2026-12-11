@@ -1,0 +1,58 @@
+{
+  "run_id": "smoke",
+  "runner": "khalid",
+  "model": "FAKE",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 15,
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T01:02:08.972255+00:00",
+  "asin": "B09GPJVQNT",
+  "instruction_text": "i need a relaxed fit daily wear gym pants for daily wear. pick an xx-large one, and price lower than 30.00 dollars",
+  "n_attributes": 2,
+  "n_options": 1,
+  "min_clicks": 3,
+  "goal_idx": 36,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni need a relaxed fit daily wear gym pants for daily wear. pick an xx-large one, and price lower than 30.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[women's pants]",
+      "action": "search[women's pants]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a relaxed fit daily wear gym pants for daily wear. pick an xx-large one, and price lower than 30.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B09FYB52NT [button_]\nWomen's Tie Dye Straight Jeans with Pockets Stretch Loose Boyfriend High Waist Classic Jeans Causal Denim Pants S-2XL\n$35.99\n\n[button] B09PJ72WM1 [button_]\nPants for Women High Elasticity High Waist Cutout Solid Strappy Casual Bell-Bottomed Pants\n$0.01 to $1.99\n\n[button] B09RFDQHT9 [button_]\nSRTUMEY Women's Fashion Print Yoga Sports Fitness Bodybuilding Pants Tight Shorts\n$7.99 to $8.99\n\n[button] B09RB288NF [button_]\nJean Leggings for Women Plus Size Butterfly Printed Denim High Waisted Yoga Pants Stretch Jean Look Jeggings Tights\n$11.99\n\n[button] B09NMF5YWS [button_]\nMOKINGTOP Leggings for Women High Waisted Workout Tights, Funny Hand Palm Printed Tights Soft Slim Fit Sweatpants Yoga Pants\n$11.99 to $19.99\n\n[button] B09P63S9CT [button_]\nWomen Fashion Solid Color Drawstring Overalls Pocket Trousers Casual Pants Fitness Sports Running Yoga Athletic Pants h2\n$3.99 to $4.99\n\n[button] B09PNBK8F1 [button_]\nUSYFAKGH Women Casual Pants High Waisted Slim Fit Leg Sports Yoga Pants with Pockets Lounge Pants with Pockets\n$15.08 to $17.33\n\n[button] B097TRHBWV [button_]\nWomens Cotton Linen Pants,Summer Casual Pocket Elastic Waist Capri Pants Loose Comfy Wide Leg Crop Pants\n$100.0\n\n[button] B09QCVCYVY [button_]\nBurband Womens High Waist Bike Shorts Tummy Control Workout Yoga Pants Running Exercise Running Shorts with Side Pockets\n$6.82\n\n[button] B09PNKR4R4 [button_]\nGillberry Men's Swim Trunks Summer Drawstring Quick Dry Beach Shorts Workout Volleyball Basketball Biker Short M-5XL\n$4.89 to $6.89\n",
+      "model_output": "click[b09fyb52nt]",
+      "action": "click[b09fyb52nt]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a relaxed fit daily wear gym pants for daily wear. pick an xx-large one, and price lower than 30.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nWomen's Tie Dye Straight Jeans with Pockets Stretch Loose Boyfriend High Waist Classic Jeans Causal Denim Pants S-2XL\nPrice: $35.99\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 3,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "outcome": "purchased",
+  "reward": 0.25,
+  "reward_info": {
+    "r_type": 1.0,
+    "r_att": 0.5,
+    "w_att": 0.5,
+    "query_match": false,
+    "category_match": true,
+    "title_score": 0.125,
+    "r_option": 0.0,
+    "w_option": 0.25,
+    "r_price": false,
+    "w_price": 0.25,
+    "num_attr_matches": 1,
+    "num_option_matches": 0
+  },
+  "purchased_asin": "B09FYB52NT",
+  "elapsed_s": 1.26
+}

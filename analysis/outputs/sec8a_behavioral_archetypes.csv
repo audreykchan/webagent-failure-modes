@@ -1,0 +1,5 @@
+archetype,n_total,n_baseline,n_v2fix,exact_pct,mean_reward,mean_steps,mean_listings,mean_tokens_K,prebuy_blocks,timeouts
+Fast One-Shot Wins,61,28,33,73.77049180327869,0.9049180327868853,4.901639344262295,1.0163934426229508,9.673524590163934,1,0
+Multi-Listing Explorers,10,1,9,70.0,0.86,18.8,3.9,129.3227,0,0
+Option-Slip Near-Misses,24,14,10,0.0,0.42812500000000003,6.0,1.0416666666666667,13.800666666666666,0,0
+Pagination Loops,9,9,0,0.0,0.0,30.0,0.5555555555555556,290.03766666666667,0,9

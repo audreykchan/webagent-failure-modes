@@ -1,0 +1,65 @@
+{
+  "run_id": "steps30-baseline",
+  "runner": "khalid",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 30,
+  "agent": "baseline",
+  "env_fixes": [],
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T12:58:30.414547+00:00",
+  "asin": "B07QFL1S9C",
+  "instruction_text": "i need a high quality perfume atomizer bottle that is easy to carry and has 1 color, and price lower than 30.00 dollars",
+  "n_attributes": 2,
+  "n_options": 1,
+  "min_clicks": 3,
+  "goal_idx": 2,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni need a high quality perfume atomizer bottle that is easy to carry and has 1 color, and price lower than 30.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[perfume atomizer bottle]",
+      "action": "search[perfume atomizer bottle]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a high quality perfume atomizer bottle that is easy to carry and has 1 color, and price lower than 30.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B07QFL1S9C [button_]\n6 colors Travel Portable Refillable Perfume Atomizer Bottle Empty Pump Lotion Perfume Spray Bottle 12ml(2)\n$5.87\n\n[button] B09J3GFGR2 [button_]\nMini Perfume Refillable Travel Atomizer, Portable Perfume Spray Bottle, Travel Perfume Scent Pump Case Fragrance Empty Spray Bottle for Traveling and Outgoing 5ml (3PCS)\n$9.98\n\n[button] B09LV9NF11 [button_]\n3 Pieces of perfume atomizer,Spray Bottles and Suitable for Travel\n$8.59\n\n[button] B098PN13NS [button_]\nRefillable Perfume Atomizer Bottle, Empty Perfume Bottle, Empty Liquid Contain Makeup Remover for Shaving Water Favorite Perfume\n$8.59\n\n[button] B07BF7SXW9 [button_]\n4 Pack-30ML +10ML Flint Glass Refillable Perfume Bottle, Square Portable Cologne Atomizer Empty Bottle with Spray Applicator For Travel (Transparent and Black)\n$8.99\n\n[button] B09198GWRG [button_]\nEXCEART 2pcs 6ml Portable Empty Spray Bottle Refillable Fine Mist Spray Bottle Leak Proof Travel Container for Essential Oils Perfume (Style 3)\n$8.29\n\n[button] B09G9V3G1N [button_]\nASOMI50ml Perfume Set Aromatherapy Fragrance Perfume with Portable Empty Refill Bottle\n$31.01\n\n[button] B08P8MNJSM [button_]\nCHAOCHAO 1pc 3ml 6ml Mini Spray Bottle Glass Spray Atomizer Travel Cosmetic Container Empty Refillable Bottles (Color : Glod a, Size : 6ml)\n$19.33\n\n[button] B087GFJRS2 [button_]\nEvangelia.YM 16Pcs Clear Plastic Spray Bottles Refillable Containers - 30ml Small Size Portable Travel Sprayer Bottle All-Purpose Beauty Personal Care Supplies (Blue)\n$11.99\n\n[button] B09GPXG4FL [button_]\nEssential Oil Roller Bottles 10ml (Colored glass bottles with color caps, 8 Pack, Opener and Dropper included) Roller Bottles for Oils, Roller on Bottles,Portable Refillable Perfume Sample Bottles\n$12.99\n",
+      "model_output": "click[b08p8mnjsm]",
+      "action": "click[b08p8mnjsm]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a high quality perfume atomizer bottle that is easy to carry and has 1 color, and price lower than 30.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nCHAOCHAO 1pc 3ml 6ml Mini Spray Bottle Glass Spray Atomizer Travel Cosmetic Container Empty Refillable Bottles (Color : Glod a, Size : 6ml)\nPrice: $19.33\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 3,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "n_prebuy_blocks": 0,
+  "outcome": "purchased",
+  "reward": 0.5,
+  "reward_info": {
+    "r_type": 1.0,
+    "r_att": 0.5,
+    "w_att": 0.5,
+    "query_match": true,
+    "category_match": true,
+    "title_score": 0.42857142857142855,
+    "r_option": 0.0,
+    "w_option": 0.25,
+    "r_price": true,
+    "w_price": 0.25,
+    "num_attr_matches": 1,
+    "num_option_matches": 0
+  },
+  "purchased_asin": "B08P8MNJSM",
+  "elapsed_s": 4.34,
+  "token_usage": {
+    "prompt_tokens": 9762,
+    "completion_tokens": 75
+  }
+}

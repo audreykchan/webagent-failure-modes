@@ -96,16 +96,36 @@ def unique_object(pairs):
     return result
 
 
+def _sanitize_for_strict_schema(text, spans):
+    """Map literal `"` to `″` for OpenAI strict JSON schema enums, returning a lossless reverse map."""
+    if '"' not in text and not any('"' in s for s in spans):
+        return text, spans, {}
+    placeholder = "\u2033" if "\u2033" not in text else "\u201d"
+    api_text = text.replace('"', placeholder)
+    api_spans = []
+    reverse = {}
+    for orig in spans:
+        mapped = orig.replace('"', placeholder)
+        if mapped not in reverse:
+            api_spans.append(mapped)
+            reverse[mapped] = orig
+    return api_text, api_spans, reverse
+
+
 def request_annotations(client, batch, model, rubric, spans_by_id):
-    prompts = [
-        {"prompt_id": row["prompt_id"], "instruction_text": row["instruction_text"]}
-        for row in batch
-    ]
-    # Make each input ID a required property rather than a model-generated string.
-    expected_ids = {
-        row["prompt_id"]: annotation_schema(spans_by_id[row["prompt_id"]])
-        for row in batch
-    }
+    prompts = []
+    expected_ids = {}
+    reverse_by_id = {}
+    for row in batch:
+        pid = row["prompt_id"]
+        api_text, api_spans, reverse_map = _sanitize_for_strict_schema(
+            row["instruction_text"], spans_by_id[pid]
+        )
+        prompts.append({"prompt_id": pid, "instruction_text": api_text})
+        # Make each input ID a required property rather than a model-generated string.
+        expected_ids[pid] = annotation_schema(api_spans)
+        if reverse_map:
+            reverse_by_id[pid] = reverse_map
     schema = object_schema({"annotations": object_schema(expected_ids)})
     response = client.responses.create(
         model=model,
@@ -128,6 +148,14 @@ def request_annotations(client, batch, model, rubric, spans_by_id):
         raise ValueError(
             f"OpenAI returned missing or unexpected IDs for batch starting at {batch[0]['prompt_id']}"
         )
+    # Restore exact original source spans (including literal `"`) before strict validation.
+    for pid, rev in reverse_by_id.items():
+        item = by_id[pid]
+        if item["product_type"] in rev:
+            item["product_type"] = rev[item["product_type"]]
+        for req in item["requirements"]:
+            if req["evidence"] in rev:
+                req["evidence"] = rev[req["evidence"]]
     return by_id, {"id": response.id, "model": response.model}
 
 

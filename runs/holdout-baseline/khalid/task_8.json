@@ -1,0 +1,70 @@
+{
+  "run_id": "holdout-baseline",
+  "runner": "khalid",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 15,
+  "agent": "baseline",
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T03:08:08.582223+00:00",
+  "asin": "B085VP8ZDB",
+  "instruction_text": "i am looking for men's slippers of size 8 that are long lasting, and price lower than 40.00 dollars",
+  "n_attributes": 1,
+  "n_options": 1,
+  "min_clicks": 3,
+  "goal_idx": 8,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni am looking for men's slippers of size 8 that are long lasting, and price lower than 40.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[men's slippers size 8]",
+      "action": "search[men's slippers size 8]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for men's slippers of size 8 that are long lasting, and price lower than 40.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B07WHHBDGN [button_]\nMens Couples Gingham Flax Slippers Comfortable Casual Home Indoor Floor Flat Slippers\n$2.99\n\n[button] B099X1ZDCY [button_]\nHbeylia Women's Square Toe Fuzzy Slippers Soft Plush Furry Cozy Open Toe House Shoes Indoor Outdoor Faux Fur Warm Comfy Slip On Dress Slides Shoes for Women Ladies Bride Wedding (Black, 7.5)\n$15.6\n\n[button] B085VP8ZDB [button_]\nTanleewa Townforst Men's Slippers Fashion Open Back Leather Slipper Lightweight\n$20.99\n\n[button] B09NXWB8PQ [button_]\nAuimank Women's Boots Thick-heeled High-heeled Tassel Sleeve Bootie Short Boots Ankle Boots Autumn And Winter New Work Boots\n$34.99\n\n[button] B08WLSMG4J [button_]\nCartoon Plush Slippers, Funny Bear Paw Slippers For Men Couple Bedroom house slippes Winter Furry House Shoes 9.5 MWD-143Khaki\n$100.0\n\n[button] B0130O0IWC [button_]\nMens Berber Fleece Lined Moccasin Slipper with Non-Slip Rubber Sole\n$29.99\n\n[button] B09QCNYSKD [button_]\nYXDCHW Women's Mesh Breathable Sandal Quick-Drying Slippers Beach Slippers Non-Slip Garden Sandals Clogs Mules Shoes\n$6.96 to $14.98\n\n[button] B09NLJD4MM [button_]\nPink Unicorn Leaves Woman & Man Mopping Slippers with Soft Warm Comfort Wearing Experience. Clean Floor While Walking, Low Walking Noise, Size:US 5-8\n$18.99\n\n[button] B09G6Q4D5L [button_]\nSlippers for Men, Warm Plush House Slippers, Memory Foam Indoor Outdoor Cotton Slipper Slip On Sliders Shoes\n$13.78\n\n[button] B08P3WHF7S [button_]\nBarabas Men Checkered Plaid Slipper Mules Shoes Black and Gold SH4055\n$100.0\n",
+      "model_output": "click[b0130o0iwc]",
+      "action": "click[b0130o0iwc]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for men's slippers of size 8 that are long lasting, and price lower than 40.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nsize\n  [button] 11 d (m) [button_]\n  [button] 8 d (m) [button_]\n  [button] 7 [button_]\n  [button] 9 [button_]\n  [button] 10 [button_]\n  [button] 11 [button_]\n  [button] 12 [button_]\n  [button] us 7 [button_]\n  [button] us 8 [button_]\n  [button] us 9 [button_]\n  [button] us 12 [button_]\ncolor\n  [button] taupe [button_]\n  [button] navy [button_]\nMens Berber Fleece Lined Moccasin Slipper with Non-Slip Rubber Sole\nPrice: $29.99\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[8 d (m)]",
+      "action": "click[8 d (m)]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked 8 d (m).\nInstruction:\ni am looking for men's slippers of size 8 that are long lasting, and price lower than 40.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nsize\n  [button] 11 d (m) [button_]\n  [clicked button] 8 d (m) [clicked button_]\n  [button] 7 [button_]\n  [button] 9 [button_]\n  [button] 10 [button_]\n  [button] 11 [button_]\n  [button] 12 [button_]\n  [button] us 7 [button_]\n  [button] us 8 [button_]\n  [button] us 9 [button_]\n  [button] us 12 [button_]\ncolor\n  [button] taupe [button_]\n  [button] navy [button_]\nMens Berber Fleece Lined Moccasin Slipper with Non-Slip Rubber Sole\nPrice: $29.99\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 4,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "n_prebuy_blocks": 0,
+  "outcome": "purchased",
+  "reward": 0.6666666666666666,
+  "reward_info": {
+    "r_type": 1.0,
+    "r_att": 0.0,
+    "w_att": 0.3333333333333333,
+    "query_match": true,
+    "category_match": true,
+    "title_score": 0.1111111111111111,
+    "r_option": 1.0,
+    "w_option": 0.3333333333333333,
+    "r_price": true,
+    "w_price": 0.3333333333333333,
+    "num_attr_matches": 0,
+    "num_option_matches": 1
+  },
+  "purchased_asin": "B0130O0IWC",
+  "elapsed_s": 2.79,
+  "token_usage": {
+    "prompt_tokens": 111748,
+    "completion_tokens": 289
+  }
+}

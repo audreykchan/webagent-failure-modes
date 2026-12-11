@@ -1,0 +1,123 @@
+{
+  "run_id": "holdout-baseline",
+  "runner": "khalid",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 15,
+  "agent": "baseline",
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T03:09:51.207735+00:00",
+  "asin": "B073WGFRM1",
+  "instruction_text": "i need a concealer for dark circles that is in the color sassy, and price lower than 60.00 dollars",
+  "n_attributes": 1,
+  "n_options": 1,
+  "min_clicks": 3,
+  "goal_idx": 40,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni need a concealer for dark circles that is in the color sassy, and price lower than 60.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[concealer for dark circles color sassy]",
+      "action": "search[concealer for dark circles color sassy]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a concealer for dark circles that is in the color sassy, and price lower than 60.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B073WGFRM1 [button_]\nBaeBlu Organic Concealer, FULL Coverage Cover Up, 100% Natural, Made in USA, Flawless\n$20.99\n\n[button] B071XHLYWR [button_]\nSKINFOOD Salmon Dark Circle Concealer Cream #2 - Concealer for Dark Circles - Under Eye Concealer for Dark Spots and Wrinkles - Full Coverage Under Eye Concealer - 0.35 Oz/10 g (Salmon Beige)\n$12.0\n\n[button] B08T9KJJPZ [button_]\nAvon Anew Dark Circle Corrector Dual Eye System 2 Phase Care Against Dark Circles 20ml - 0.68 fl.oz\n$8.5\n\n[button] B08YLS39HF [button_]\nEight Saints All In Eye Cream, Natural and Organic Anti Aging Eye Cream to Reduce Puffiness, Wrinkles, and Under Eye Bags, Dark Circle Under Eye Treatment, .5 Ounce\n$44.0\n\n[button] B09K6HKZF1 [button_]\nEye Roller Massager, High Sensitivity Lightweight Portable Roller Face Massager for Beauty Salon for Home\n$100.0\n\n[button] B009TAUN0E [button_]\nSALCOLL COLLAGEN Anti-Aging Eye & Lip Serum - Anti-Wrinkle, Hypoallergenic Face Treatment For Women & Men, Reduces Eye Bags, Dull Skin, Dark Circles, 15 ml\n$49.94\n\n[button] B09PZW88Q6 [button_]\nGMECRPT Wall Mounted Makeup Mirror Wall Mounted with Lights LED Magnifying Makeup Mirror Two-Sided Swivel 360\u00b0 Swivel Extendable Cosmetic Vanity Mirror for Makeup (Rose Gold USB Charging 7X)\n$155.89\n\n[button] B078PB1M5K [button_]\nWintialy 100% Cotton Harem Pants Colorful Summer Hippie Bohemian Boho Smocked Waist Peacock Eye\n$13.89\n\n[button] B01LT9A1QS [button_]\n100% Natural 40oz Coffee Scrub with Scooper, Best Acne, Anti Cellulite and Stretch Mark treatment, Spider Vein Therapy for Varicose Veins & Eczema treatment\n$70.0\n\n[button] B07J2ZG1C5 [button_]\nColortrak 3 Pack Mini Glitter Trio Brush & Bowl Set, Small Brushes with Colorful Feather Bristles, Stackable Color Bowls with Non-Slip Rubber Rings, Easy Handling, Set of 3 Brushes and 3 Bowls\n$13.49\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a concealer for dark circles that is in the color sassy, and price lower than 60.00 dollars\n[button] Back to Search [button_]\nPage 2 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B099NJ5YRG [button_]\nJentri Quinn - Eye Dream of Coffee (Caffeinated Eye Butter for Puffiness & Dark Circles)\n$34.0\n\n[button] B09DYLKLPB [button_]\n12 Pieces Small Concealer Brush Bulk Flat Lip Concealer Brush Under Eye Synthetic Fiber Makeup Eyebrow Foundation Brush for Concealing Blending Setting Buffing Makeup (Pink)\n$6.99\n\n[button] B07W4M3LLN [button_]\nKinvara Natural Skincare \u2013 Eye Wow! Eye Serum \u2013 Natural Anti-Aging Eye Serum for Dark Circles and Puffiness \u2013 Cooling Eye Wrinkle Cream with Hyaluronic Acid, Suitable for All Skin Types, 10ml\n$33.99\n\n[button] B07B6FWXK7 [button_]\n100% PURE Bright Eyes Mask (Single Pack), De-Puffing Under Eye Mask, Diminish Dark Circles, Vegan Undereye Patches For Tired Eyes, Hydrating and Moisturizing - 1 PACK\n$7.0\n\n[button] B01M1IJUOA [button_]\nBlue Nectar Ayurvedic Brightening Face Cream for Skin Glow with Turmeric. Aloe Vera and 13 Ayurvedic Herbs, Women, 50 gm\n$24.95\n\n[button] B00IYWAI76 [button_]\nCorral Women's Circle G Distressed Bone Dragonfly Embroidered Square Toe Western Boot\n$130.95 to $175.04\n\n[button] 054501218X [button_]\nNu Skin Tru Face Ideal Eyes\n$44.0\n\n[button] B07HH5VBKF [button_]\n100% Rose Quartz Jade Eye Mask, Jade Sleeping Mask for Relieving Eye Bags and Dark Circles, Yoga Meditation Tools\n$42.99\n\n[button] B00COR2DFC [button_]\nG.M. Collin Bota-peptide Eye Contour, 1.7 Ounce\n$79.25\n\n[button] B00LDTSSVK [button_]\nL.A. COLORS Pro Concealer Stick 615 Pure Orange, 0.11 Oz\n$4.65\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a concealer for dark circles that is in the color sassy, and price lower than 60.00 dollars\n[button] Back to Search [button_]\nPage 3 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B07ZQ4BJYM [button_]\nMOTINI Large Round Wall Mirror Black Circle Mirror 30 Inch, Stainless Steel Metal Frame Wall Mounted for Bathroom Bedroom Vanity Living Room Entryway\n$129.99 to $88.86\n\n[button] B01EFM2ES4 [button_]\nAMarkUp 15 Colors Cosmetics Cream Contour Foundation Concealer Palette with 11pcs Bamboo Face Makeup Brushes Set\n$17.99\n\n[button] B09GMDGJ5N [button_]\nNC NC Silver Mirrors for Wall Decor, Wall Decorations for Living Room, Small Round Mirror Wall Decors for Bedroom & Bathroom - B\n$10.99\n\n[button] B08NY5HC5W [button_]\nMakeup Brushes, 20Pcs Professional Makeup Brush Set Foundation Eyeshadow Blush Brush,Travel Kabuki Blending Concealers Face Powder Eye Make Up Brushes Set Kit - BlackSilver\n$11.99\n\n[button] B08L368HF1 [button_]\n[2 Pack] Camera Screen Protector for Samsung Galaxy Z Fold 2 Screen Protector Tempered Glass, MIUOLV Case Friendly Bubble Free Anti-Scratch Camera Lens Protector for Galaxy Z Fold 2 (Clear)\n$6.99\n\n[button] B071KHGTQD [button_]\nNIVEA Q10 plusC Anti-Wrinkle + Energy Eye Cream 1er Pack (1 x 15 ml)\n$12.99\n\n[button] B0001LH6YG [button_]\nMy Spots Are Consealed Light Color\n$13.93\n\n[button] B07PPCQVN9 [button_]\nHair Building Fibers 100 Grams (3.5 oz) Minute Hair Refill Hair Loss Concealer That You Can Use for Your Bottles From Competitors Like Toppik, Xfusion (Auburn)\n$11.99\n\n[button] B00A8MGBW6 [button_]\nUnderTech Undercover Woman\u2019s Ultimate Compression Gun Concealment Short Shorts Black White XS S M L XL XXL (Black, 3XLarge)\n$39.99\n\n[button] B09B5WS7T1 [button_]\nSissiLita 100% Silk Bonnet for Sleeping, Hair Bonnet with Tie Band, Large Silk Sleep Cap for Curly Hair, Silk Hair Wrap for Hair Care (Blue), One Size\n$31.99\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a concealer for dark circles that is in the color sassy, and price lower than 60.00 dollars\n[button] Back to Search [button_]\nPage 4 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B09F2SB7KX [button_]\nZLLY Hickory Manor Petal Circle Old World White Decorative Mirror\n$100.0\n\n[button] B08LL8S5M1 [button_]\nRose Quartz Roller Gua Sha - OLLISZWELL, Face Roller, Face Roller Gift Set, Face Roller Skin care, Facial Sculpting Tools, For Face Lifting and Tension Headache Relief, Dark Circle Treatment\n$18.9\n\n[button] B08LW2TR15 [button_]\nMIGHTY SKINS Skin Compatible with Oculus Quest 2 - Conceal Snow Protective, Durable, and Unique Vinyl Decal wrap Cover Easy to Apply, Remove, and Change Styles Made in The USA (OCQU2-Conceal Snow)\n$19.99\n\n[button] B09MLTGZPJ [button_]\nMake Up Brushes 12 Pcs/Set Wooden Handle Makeup Brushes Set for Women Beauty Tools Powder Eyeshadow Concealer Make Up Brushes Tools - (Handle Color: 12 Pcs)\n$78.99\n\n[button] B075FL49BQ [button_]\nEufora Conceal Brown Root Touch Up .21oz\n$19.9\n\n[button] B097PFTTHH [button_]\nBONNIE CHOICE All-in-one Makeup Gift Set, Kit for Women Beginners Full Cosmetic, Essential Starter Bundle Include Eyeshadow Palette Lipstick Blush Foundation Concealer Face Powder Lipgloss (KIT003B)\n$36.99\n\n[button] B07FL53KVP [button_]\nFlower Beauty Sheer Up Lip Tint | Colored Lip Balm | Moisturizing Color for Lips | Self-Sharpening Crayon | Cruelty-Free Make Up (Dewy Rose)\n$8.25\n\n[button] B09RN4RGMT [button_]\nCFSNCM Pro Gradient Color 14pcs Makeup Brushes Set Soft Cosmetic Powder Blending Foundation Eyeshadow Blush Brush Kit Make Up Tools\n$223.51\n\n[button] B07XGJB8PN [button_]\nBS-MALL Makeup Brush Set 15pcs Makeup Brushes Premium Synthetic Bristles Powder Foundation Blush Contour Concealers Lip Eyeshadow Brushes Kit\n$11.99\n\n[button] B09D9KBQM3 [button_]\nHidden Camera Power Bank 5000mAh HD 1080P Long Time Video Recording with Loop Recording /Night Vision for Office/Home/Outdoor, No Wi-Fi Function, No Audio\n$34.99\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a concealer for dark circles that is in the color sassy, and price lower than 60.00 dollars\n[button] Back to Search [button_]\nPage 5 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B098L7KCY2 [button_]\nGuitar Chord Chart Guide Progression for Canvas Print Music Know Wall Art Poster Beginner Adult or Kid Educational 16\"x27\" (vintage)\n$25.99\n\n[button] B07YYZHBTW [button_]\nFootloose Ren McCormack Circle Portrait Title Logo T-Shirt\n$21.99\n\n[button] B094RBNS2K [button_]\nMens Running Tennis Blade Shoes Lightweight Casual Walking Sneakers Mesh Breathable Sport Sneakers Sheet Shoes\n$27.0\n\n[button] B09JBL4FQG [button_]\nHoerrye 3 PCS Camera Lens Protector for iPhone 13 and iPhone 13 Mini,Ultra Clear HD Tempered Glass,Aluminum Alloy Lens Screen Ring Cover Film [Anti Scratch][Night Circle] - Pink\n$10.99\n\n[button] B086DX3BCR [button_]\n1PC Cat Claw Makeup Brush Concealer Foundation Powder Cosmetic Brushes Women Make Up Brush Tool Pincel Maquiagem,01\n$17.3\n\n[button] B097NMJ1FW [button_]\nRose Quartz Face Roller - Face Massage Tool for Anti Aging and Natural Beauty Skin Care - Pink Crystal Massager Reduces Dark Eye Circles and Puffiness - Authentic Quartz Crystal - Noiseless Rolling\n$14.99\n\n[button] B073WM3Q8S [button_]\nR&M Richards Women's Two Piece Lace Long Jacket Dress Missy\n$81.65 to $163.48\n\n[button] B073Y6GWL1 [button_]\nFantasyDay\u00ae Professional 15 Colors Contour Face Cream Concealer Camouflage Makeup Palette Contouring Kit + 1 Pcs Makeup Brush + 1 Sponge Puff - Ideal for Professional and Daily Use\n$7.98\n\n[button] B09BV3TV7X [button_]\nFRCOLOR Lip Brush Concealer Brushes Portable Applicators Lipstick Eyeshadow Foundation Makeup Brush Makeup Brush Tool\n$9.59\n\n[button] B071K6TXB6 [button_]\nVionic Men's Spring Lloyd Boat Shoe - Slip-on with Concealed Orthotic Arch Support\n$38.99 to $64.5\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a concealer for dark circles that is in the color sassy, and price lower than 60.00 dollars\n[button] Back to Search [button_]\nPage 6 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n",
+      "model_output": "click[back to search]",
+      "action": "click[back to search]",
+      "valid": true
+    },
+    {
+      "observation": "WebShop\nInstruction: \ni need a concealer for dark circles that is in the color sassy, and price lower than 60.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[concealer sassy color under 60 dollars]",
+      "action": "search[concealer sassy color under 60 dollars]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a concealer for dark circles that is in the color sassy, and price lower than 60.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B09PRNSYHW [button_]\nGibobby Sandals for Women Casual Dressy Summer Beach Sandals Womens Sandals Flip Flops Shoes Studded Flat Strappy Sandals\n$5.33 to $10.41\n\n[button] B073WGFRM1 [button_]\nBaeBlu Organic Concealer, FULL Coverage Cover Up, 100% Natural, Made in USA, Flawless\n$20.99\n\n[button] B071XHLYWR [button_]\nSKINFOOD Salmon Dark Circle Concealer Cream #2 - Concealer for Dark Circles - Under Eye Concealer for Dark Spots and Wrinkles - Full Coverage Under Eye Concealer - 0.35 Oz/10 g (Salmon Beige)\n$12.0\n\n[button] B09DYLKLPB [button_]\n12 Pieces Small Concealer Brush Bulk Flat Lip Concealer Brush Under Eye Synthetic Fiber Makeup Eyebrow Foundation Brush for Concealing Blending Setting Buffing Makeup (Pink)\n$6.99\n\n[button] B078PB1M5K [button_]\nWintialy 100% Cotton Harem Pants Colorful Summer Hippie Bohemian Boho Smocked Waist Peacock Eye\n$13.89\n\n[button] B00A8MGBW6 [button_]\nUnderTech Undercover Woman\u2019s Ultimate Compression Gun Concealment Short Shorts Black White XS S M L XL XXL (Black, 3XLarge)\n$39.99\n\n[button] B07J2ZG1C5 [button_]\nColortrak 3 Pack Mini Glitter Trio Brush & Bowl Set, Small Brushes with Colorful Feather Bristles, Stackable Color Bowls with Non-Slip Rubber Rings, Easy Handling, Set of 3 Brushes and 3 Bowls\n$13.49\n\n[button] B00JA0YYDA [button_]\nDC Comics Justice, League Trio Micro Raschel Throw Blanket, 46\" x 60\", Multi Color, 1 Count\n$21.02\n\n[button] B0832YXLRK [button_]\nBathroom mirror Oval Frameless LED, Smart Anti-Fog Decorative Mirror, Household Wall-Mounted Vanity Mirror, 60 \u00d7 80cm\n$216.64\n\n[button] B09T2WQNXX [button_]\nZHANGNA Massage Table Sheets, Salon Hotel SPA Bed Cover, High-end Velvet Beauty Bedspread 4-Piece Set Upgrade Solid Color Foot Bath Shampoo Massage Thickening (Color : Green, Size : 70 * 180cm)\n$159.68\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a concealer for dark circles that is in the color sassy, and price lower than 60.00 dollars\n[button] Back to Search [button_]\nPage 2 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B082FQJTXG [button_]\nCape Robbin Dollar Sign Pointed Toe High Heel Pump\n$9.99 to $34.99\n\n[button] B09PZW88Q6 [button_]\nGMECRPT Wall Mounted Makeup Mirror Wall Mounted with Lights LED Magnifying Makeup Mirror Two-Sided Swivel 360\u00b0 Swivel Extendable Cosmetic Vanity Mirror for Makeup (Rose Gold USB Charging 7X)\n$155.89\n\n[button] B00LDTSSVK [button_]\nL.A. COLORS Pro Concealer Stick 615 Pure Orange, 0.11 Oz\n$4.65\n\n[button] B00IXVFE0Y [button_]\nJBL Professional AC15-WH Ultra Compact 2-Way Loudspeaker with 5.25-Inch LF, White\n$405.0\n\n[button] B07W843CS1 [button_]\nBeetles Gel Nail Polish Set - 6 Colors Pink Rose Cherry Red Spring Summer Nail Gel Kit Baby Girlfriend Sweet Gifts for Women Girl Mom Mother Manicure Kit Soak Off LED Nail Lamp Light\n$15.99\n\n[button] B01EFM2ES4 [button_]\nAMarkUp 15 Colors Cosmetics Cream Contour Foundation Concealer Palette with 11pcs Bamboo Face Makeup Brushes Set\n$17.99\n\n[button] B08VGBGJT1 [button_]\nRed Dollar Handmade Wood Carved Animal Eyeglass Holder, Cute Sunglasses Display Stand, Nightstand Home Office Desk Decor, Holiday New Year Valentine's Day Business Gift for Men Women Adults (Flamingo)\n$8.99\n\n[button] B071CZRM5W [button_]\nApplied Nutrition Longer, Stronger Hair and Nails, 60-Count (Pack of 4)\n$100.0\n\n[button] B09HKV5Y93 [button_]\nHYHMJ-Glass Sticker Stained Patterned Window Privacy Film, No Glue Opaque Heat Reducing Glass Covering, Anti-UV Static Cling Window Decals for Home Office,8,6090cm\n$35.68\n\n[button] B08NY5HC5W [button_]\nMakeup Brushes, 20Pcs Professional Makeup Brush Set Foundation Eyeshadow Blush Brush,Travel Kabuki Blending Concealers Face Powder Eye Make Up Brushes Set Kit - BlackSilver\n$11.99\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a concealer for dark circles that is in the color sassy, and price lower than 60.00 dollars\n[button] Back to Search [button_]\nPage 3 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B0001LH6YG [button_]\nMy Spots Are Consealed Light Color\n$13.93\n\n[button] B082PD9PYP [button_]\nRinlong Artificial Lunaria Biennis Annual Honesty Silver Dollar Plant Leaves Fake Winter White Flowers Artificial Fall Foliage Fake Greenery for Wedding Baby Shower Bouquet Flower Arrangements\n$19.99\n\n[button] B07PPCQVN9 [button_]\nHair Building Fibers 100 Grams (3.5 oz) Minute Hair Refill Hair Loss Concealer That You Can Use for Your Bottles From Competitors Like Toppik, Xfusion (Auburn)\n$11.99\n\n[button] B08HGJ8M4N [button_]\nRazer Seiren Mini USB Streaming Microphone: Precise Supercardioid Pickup Pattern - Professional Recording Quality - Ultra-Compact Build - Heavy-Duty Tilting Stand - Shock Resistant - Quartz Pink\n$39.99\n\n[button] B08HXR3BGR [button_]\nHATOKU 24pcs Artificial Seeded Eucalyptus Leaves Stems Faux Silver Dollar Eucalyptus Plant Branches in Grey Green for Wedding Holiday Homey Greenery Decor\n$15.99\n\n[button] B09PBH8CCL [button_]\nStand Up Desk for Small Space Mobile Height Adjustable Desk Home Office Writing Study Stand Up Desk Laptop Notebook Computer Desk Easy to Assembly (Blue)\n$100.0\n\n[button] B08DKS8LB2 [button_]\nVohawsa Women Sexy Athletic Shorts High Waist Running Exercise Workout Yoga Shorts Pants Letters Print Casual Stretch Bottoms\n$6.99 to $8.99\n\n[button] B079SPM8HP [button_]\nDuracell Nlaa4bcd Rechargeable Nimh Batteries with Duralock Power Preserve Technology, Aa, 4/Pack\n$12.15\n\n[button] B08LW2TR15 [button_]\nMIGHTY SKINS Skin Compatible with Oculus Quest 2 - Conceal Snow Protective, Durable, and Unique Vinyl Decal wrap Cover Easy to Apply, Remove, and Change Styles Made in The USA (OCQU2-Conceal Snow)\n$19.99\n\n[button] B09LTPCQ8J [button_]\nKitchen Baker's Rack Utility Storage Shelf Organizer Microwave Oven Stand Kitchen Furniture Counter Shelf for Home Kitchen Kitchen Storage Shelf Kitchen Supplies (Color : 6)\n$100.0\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a concealer for dark circles that is in the color sassy, and price lower than 60.00 dollars\n[button] Back to Search [button_]\nPage 4 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B09MLTGZPJ [button_]\nMake Up Brushes 12 Pcs/Set Wooden Handle Makeup Brushes Set for Women Beauty Tools Powder Eyeshadow Concealer Make Up Brushes Tools - (Handle Color: 12 Pcs)\n$78.99\n\n[button] B075FL49BQ [button_]\nEufora Conceal Brown Root Touch Up .21oz\n$19.9\n\n[button] B097PFTTHH [button_]\nBONNIE CHOICE All-in-one Makeup Gift Set, Kit for Women Beginners Full Cosmetic, Essential Starter Bundle Include Eyeshadow Palette Lipstick Blush Foundation Concealer Face Powder Lipgloss (KIT003B)\n$36.99\n\n[button] B098XJDHCT [button_]\nBookshelf Tall Bookcase Shelf Storage Organizer Modern Standing Metal Frame Book Shelf for Living Room Bedroom and Office 4-Shelf\n$65.99\n\n[button] B09RN4RGMT [button_]\nCFSNCM Pro Gradient Color 14pcs Makeup Brushes Set Soft Cosmetic Powder Blending Foundation Eyeshadow Blush Brush Kit Make Up Tools\n$223.51\n\n[button] B07XGJB8PN [button_]\nBS-MALL Makeup Brush Set 15pcs Makeup Brushes Premium Synthetic Bristles Powder Foundation Blush Contour Concealers Lip Eyeshadow Brushes Kit\n$11.99\n\n[button] B09D9KBQM3 [button_]\nHidden Camera Power Bank 5000mAh HD 1080P Long Time Video Recording with Loop Recording /Night Vision for Office/Home/Outdoor, No Wi-Fi Function, No Audio\n$34.99\n\n[button] B07ND867K9 [button_]\nReclaimed Wood Desk on Iron Angle Legs with Drawers (3 or 5) - The\"Miller\" - Mid Century, Farmhouse, Storage, File Cabinet, Industrial\n$1600.0\n\n[button] B09R4QV4CY [button_]\nFake Teeth, 2 Pcs Cosmetic Teeth, Comfort Upper and Lower jaw Denture, Regain Confident Smile\n$23.66\n\n[button] B094RBNS2K [button_]\nMens Running Tennis Blade Shoes Lightweight Casual Walking Sneakers Mesh Breathable Sport Sneakers Sheet Shoes\n$27.0\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a concealer for dark circles that is in the color sassy, and price lower than 60.00 dollars\n[button] Back to Search [button_]\nPage 5 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B09NPQ74Y8 [button_]\nBestCH AC in Power Cord Outlet Socket Cable Plug Lead for Sony CFD-60 Digital CD Radio Stereo Cassette Player Boombox Recorder\n$8.99\n\n[button] B09NVHDW1H [button_]\n12\" Adjustable Metal Bed Frame, Adjustable Twin to King, Platform Bed Frames - Sturdy Material, Convenient, Flexible, Easy Assembly (White)\n$54.99\n\n[button] B086DX3BCR [button_]\n1PC Cat Claw Makeup Brush Concealer Foundation Powder Cosmetic Brushes Women Make Up Brush Tool Pincel Maquiagem,01\n$17.3\n\n[button] B09NMXXFNL [button_]\nF-HAI Multiuse 2-Tier Kitchen Bakers Rack with 1 Double Door Cabinet and 8 Hooks, Microwave Storage Rack Oven Stand, H33668820\n$139.16\n\n[button] B073WM3Q8S [button_]\nR&M Richards Women's Two Piece Lace Long Jacket Dress Missy\n$81.65 to $163.48\n\n[button] B073Y6GWL1 [button_]\nFantasyDay\u00ae Professional 15 Colors Contour Face Cream Concealer Camouflage Makeup Palette Contouring Kit + 1 Pcs Makeup Brush + 1 Sponge Puff - Ideal for Professional and Daily Use\n$7.98\n\n[button] B09BV3TV7X [button_]\nFRCOLOR Lip Brush Concealer Brushes Portable Applicators Lipstick Eyeshadow Foundation Makeup Brush Makeup Brush Tool\n$9.59\n\n[button] B071K6TXB6 [button_]\nVionic Men's Spring Lloyd Boat Shoe - Slip-on with Concealed Orthotic Arch Support\n$38.99 to $64.5\n\n[button] B08DFQVQW3 [button_]\nLED Under Cabinet Lighting kit \u2013 ZHIKE (2020 New) Touch Dimmable Under Cabinet led Light bar Kits for Counter Kitchen Accent Lighting Warm White 2700K, Tool-Free Install, 9\" Length 3-Bars ETL Adapter\n$28.88\n\n[button] B09RHRGMLN [button_]\n60th Birthday Hello Sixty Hello 60 Est. 1962 Tank Top\n$19.99\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a concealer for dark circles that is in the color sassy, and price lower than 60.00 dollars\n[button] Back to Search [button_]\nPage 6 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n",
+      "model_output": "click[back to search]",
+      "action": "click[back to search]",
+      "valid": true
+    },
+    {
+      "observation": "WebShop\nInstruction: \ni need a concealer for dark circles that is in the color sassy, and price lower than 60.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[concealer dark circles sassy under 60]",
+      "action": "search[concealer dark circles sassy under 60]",
+      "valid": true
+    }
+  ],
+  "n_steps": 15,
+  "n_invalid": 0,
+  "nav_next_clicks": 10,
+  "n_prebuy_blocks": 0,
+  "outcome": "step_limit",
+  "reward": 0.0,
+  "reward_info": {},
+  "purchased_asin": null,
+  "elapsed_s": 11.11,
+  "token_usage": {
+    "prompt_tokens": 74618,
+    "completion_tokens": 115
+  }
+}

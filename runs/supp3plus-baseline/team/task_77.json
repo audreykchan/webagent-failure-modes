@@ -1,0 +1,62 @@
+{
+  "run_id": "supp3plus-baseline",
+  "runner": "team",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 30,
+  "agent": "baseline",
+  "env_fixes": [],
+  "ambiguity_bin": null,
+  "started_at": "2026-12-11T18:06:44.916018+00:00",
+  "asin": "B09K8D4JRX",
+  "instruction_text": "i am looking  a  hyaluronic acid deep conditioner for hair treatment of dry har to improve smoothness, and price lower than 130.00 dollars",
+  "n_attributes": 3,
+  "n_options": 0,
+  "min_clicks": 2,
+  "goal_idx": 77,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni am looking  a  hyaluronic acid deep conditioner for hair treatment of dry har to improve smoothness, and price lower than 130.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[hyaluronic acid deep conditioner hair treatment]",
+      "action": "search[hyaluronic acid deep conditioner hair treatment]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking  a  hyaluronic acid deep conditioner for hair treatment of dry har to improve smoothness, and price lower than 130.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B09K8D4JRX [button_]\nThe INKEY List Hyaluronic Acid Hydrating Hair Treatment to Reduce Frizz and Brittlness to Improve Shine 100ml, (IH001KM)\n$100.0\n\n[button] B081N4BJQC [button_]\nHeadSpa7- Anti Hair Loss Treatment, 6.76 Fl Oz(200ml)/Hair Growth Conditioner Treatment for Hair thickening - Natural hair regrowth and Volumizing, hair mask, Deep Scalp Treatment for Damaged hair\n$29.8\n\n[button] B01LZAG2GE [button_]\nGarnier Fructis Damage Eraser Conditioner, Distressed, Damaged Hair, 21 fl. oz.\n$14.99\n\n[button] B078X2J78B [button_]\nNexxus Keraphix Conditioner for Damaged Hair Keraphix with ProteinFusion Silicone-Free With Keratin Protein and Black Rice 13.5 oz\n$16.39\n\n[button] B097R1LYJR [button_]\nAM/PM Dark Spot Corrector Treatment - Overnight Kojic Acid Dark Spot Remover for Face /Body + AM Vitamin C Hyaluronic Acid Retinol Serum for Face, Tranexamic Acid Age Spot Acne Scar Treatment for Face\n$25.95\n\n[button] B082HLS9JD [button_]\nFour Reasons Color Mask - Caramel - (19 Colors) Toning Treatment, Color Depositing Conditioner, Tone & Enhance Color-Treated Hair - Semi Permanent Hair Dye, Vegan and Cruelty-Free, 6.76 fl oz\n$28.0\n\n[button] B071DTRLR8 [button_]\nKashmir Keratin Absolute Recovery Treatment Mask Sulfate And Paraben Free For Very Damaged Hair (16 Fl. Oz)\n$33.99\n\n[button] B08WPWMH75 [button_]\nINH Color Depositing Conditioner | Ruby Red Hair Dye, Semi Permanent Hair Color, Temporary Hair Color Tint Conditioning Hair Mask, Safe - 6oz\n$18.0\n\n[button] B06XYLSG1V [button_]\nWhamisa Organic Natural Seeds Hair Treatment 8.4 Fl Oz - Hair Repair Conditioner for Damaged Hair, Deep Conditioning, Moisturizing, Nourishing for Dry Colored Treated\n$32.99\n\n[button] B09R4RJSFP [button_]\nMagical Hair Treatment Mask 5 Seconds Repairs Damage Hair Advanced Molecular Hair deep Conditioner Roots Treatment Return Bouncy Restore Elasticity Hair Care Essence (60ML)\n$100.0\n",
+      "model_output": "click[b09k8d4jrx]",
+      "action": "click[b09k8d4jrx]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking  a  hyaluronic acid deep conditioner for hair treatment of dry har to improve smoothness, and price lower than 130.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nThe INKEY List Hyaluronic Acid Hydrating Hair Treatment to Reduce Frizz and Brittlness to Improve Shine 100ml, (IH001KM)\nPrice: $100.0\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 3,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "n_prebuy_blocks": 0,
+  "outcome": "purchased",
+  "reward": 1.0,
+  "reward_info": {
+    "r_type": 1.0,
+    "r_att": 1.0,
+    "w_att": 0.75,
+    "query_match": true,
+    "category_match": true,
+    "title_score": 1.0,
+    "r_price": true,
+    "w_price": 0.25,
+    "num_attr_matches": 3
+  },
+  "purchased_asin": "B09K8D4JRX",
+  "elapsed_s": 1.84,
+  "token_usage": {
+    "prompt_tokens": 81591,
+    "completion_tokens": 163
+  }
+}

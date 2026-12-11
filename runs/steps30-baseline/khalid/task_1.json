@@ -1,0 +1,65 @@
+{
+  "run_id": "steps30-baseline",
+  "runner": "khalid",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 30,
+  "agent": "baseline",
+  "env_fixes": [],
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T12:58:26.061899+00:00",
+  "asin": "B07QBY4387",
+  "instruction_text": "i am looking for a 6 foot by 4 foot underwater photography backdrop, and price lower than 40.00 dollars",
+  "n_attributes": 1,
+  "n_options": 1,
+  "min_clicks": 3,
+  "goal_idx": 1,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni am looking for a 6 foot by 4 foot underwater photography backdrop, and price lower than 40.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[underwater photography backdrop 6x4]",
+      "action": "search[underwater photography backdrop 6x4]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for a 6 foot by 4 foot underwater photography backdrop, and price lower than 40.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B07G5DF6KS [button_]\nLeyiyi 10x6.5ft Photography Background Merry Christmas Backdrop Carnival Banquet American Fiesta Underwater Vintage Clock Roman Character Cool Summer Kids Birthday Photo Portrait Vinyl Studio Prop\n$35.99\n\n[button] B07T48V1Z1 [button_]\nAOFOTO 6x4ft Polyester Tropical Undersea Cave Whale Fishes Background Underwater Rocks Coral Reef Backdrop for Photography Kid Child Birthday Party Events Decoration Photo Studio Props No Wrinkle\n$19.89\n\n[button] B078BNL5PM [button_]\n10X8FT-Underwater World Photography Backdrops Children Fish Photo Studio Background\n$100.0\n\n[button] B07PLFJ84F [button_]\nCSFOTO 6x4ft Cartoon Underwater World Backdrop for Photography Birthday Backdrop for Kids Themes Party Background Baby Shower Backdrop Under Water Dolphin Interior Decor Kid Newborn Portrait\n$16.99\n\n[button] B07F6MN8RH [button_]\nYeele 5x7ft Photography Backdrops - Magical The Underwater World Octopus Sea Turtle Castle Photo Background Newborn Baby Boy Portrait Pictures Photo Booth Shooting Studio Props\n$19.99\n\n[button] B07P5MDSH2 [button_]\nLB Underwater World Mermaid Photography Backdrop 9x6ft Fabric Ocean Fish Photo Background for Birthday Party Decoration Photoshoot Studio Props,Washable\n$29.99\n\n[button] B08954P1R4 [button_]\n7x5 ft Photography Backdrop - Durable & Glare-Free Photo Backdrop - Photo Studio & Party Backdrop Photography Background - Picture Backdrop Photo Background for Photography & Party Decoration\n$100.0\n\n[button] B07TB37SG5 [button_]\nDORCEV 5x4ft Under The Sea World Photography Backdrop Underwater World Theme Birthday Party Summer Holiday Party Background Underwater Coral Nature Reef Sunlight Wallpaper Sea Photo Studio Props\n$15.99\n\n[button] B08HLYWK5H [button_]\nSensfun Outer Space Planet Backdrop for Boy Astronaut Birthday Decoration Astronomy Rocket Universe Photography Background Children Kids Galaxy Theme 1st Bday Party Banner PhotoShoot Booth Props 7x5ft\n$17.99\n\n[button] B08YJFZZ46 [button_]\n10ft Photo Backdrop Stand kit, DERSECO Photography Video Studio Background System with 3 Muslin Backdrops for Video Conference,Photo Shooting ,Live Stream.\n$64.99\n",
+      "model_output": "click[b07t48v1z1]",
+      "action": "click[b07t48v1z1]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for a 6 foot by 4 foot underwater photography backdrop, and price lower than 40.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nAOFOTO 6x4ft Polyester Tropical Undersea Cave Whale Fishes Background Underwater Rocks Coral Reef Backdrop for Photography Kid Child Birthday Party Events Decoration Photo Studio Props No Wrinkle\nPrice: $19.89\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 3,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "n_prebuy_blocks": 0,
+  "outcome": "purchased",
+  "reward": 0.3333333333333333,
+  "reward_info": {
+    "r_type": 1.0,
+    "r_att": 0.0,
+    "w_att": 0.3333333333333333,
+    "query_match": true,
+    "category_match": true,
+    "title_score": 0.5,
+    "r_option": 0.0,
+    "w_option": 0.3333333333333333,
+    "r_price": true,
+    "w_price": 0.3333333333333333,
+    "num_attr_matches": 0,
+    "num_option_matches": 0
+  },
+  "purchased_asin": "B07T48V1Z1",
+  "elapsed_s": 4.34,
+  "token_usage": {
+    "prompt_tokens": 6960,
+    "completion_tokens": 53
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "run_id": "holdout-baseline",
+  "runner": "khalid",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 15,
+  "agent": "baseline",
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T03:09:22.269341+00:00",
+  "asin": "B08N4T81LQ",
+  "instruction_text": "i am looking for a pink cupcake toppers, cupcake picks for baby shower birthday party party supplies, and price lower than 20.00 dollars",
+  "n_attributes": 4,
+  "n_options": 1,
+  "min_clicks": 3,
+  "goal_idx": 25,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni am looking for a pink cupcake toppers, cupcake picks for baby shower birthday party party supplies, and price lower than 20.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[pink cupcake toppers baby shower birthday party supplies]",
+      "action": "search[pink cupcake toppers baby shower birthday party supplies]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for a pink cupcake toppers, cupcake picks for baby shower birthday party party supplies, and price lower than 20.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B09BV4SJC2 [button_]\n48Pcs Sunflower cupcake toppers, Glitter Sunflower Cake Cupcake Toppers for Sunflower Theme Birthday Party Decoration Sunflower Baby Shower Supplies\n$9.99\n\n[button] B08N4T81LQ [button_]\nErcaido 24 Pack Blue Glitter Oh Baby Cupcake Toppers Gender Reveal Cupcake Picks Decorations for Baby Shower Boys Birthday Party Supplies\n$6.99\n\n[button] B09D2WV9PZ [button_]\nFairy Cake Toppers Fairy Party Decorations 36PCS Fairy Cupcake Toppers Glitter Angel Pixie Cake Topper Fairy Happy Birthday Party Favors Baby Shower Girl Kid Bridal Shower Wedding Decoration Supplies\n$8.99\n\n[button] B07GBWSPST [button_]\nHOKPA Gold Crown Cupcake Toppers, with Blue Ribbon Boy Birthday Decorations Royal Prince Kids' Gathering DIY Home Theme Party Food Fruit Cake Picks for Baby Shower Decor( 20PCS Gold)\n$8.99\n\n[button] B07RV88GQ2 [button_]\nErcadio 24 Pack Fireman Cupcake Toppers Fire Department Cake Topper Picks Baby Shower Birthday Party Decoration Supplies\n$7.99\n\n[button] B08PPFGF1D [button_]\njojofuny 10pcs 1st Birthday Cake Topper Glitter Number One Cupcake Topper Dessert Insert Food Pick for Party Cake Smash Decorating Supplies ( Golden )\n$11.19\n\n[button] B09R1F9745 [button_]\n24 Pack St.Patrick's Day Cupcake Toppers Green Glitter Top Hat Lucky Four leaf clover Cupcake Food Picks Irish St Patrick's Day Baby Shower Birthday Party Cake Decorations Supplies\n$7.99\n\n[button] B079194QQM [button_]\nAstra Gourmet 25 Pack Gold Glitter Unicorn Cupcake Toppers Food Picks - Baby Shower Kids' Birthday Party Decors\n$7.99\n\n[button] B09MG2KSDN [button_]\nSaktopdeco Christmas Tree Cake Topper Green Pine Tree Cupcake Topper Glitter Paper Forest Tree Cupcake Picks for Winter Holiday Birthday Theme Party Decor Supplies\n$6.98\n\n[button] B09DDBNDFT [button_]\nArthsdite 24Pcs Witch Cupcake Toppers Black Glitter Halloween Party Decorations Halloween Cupcake Picks Birthday Cake Decoration Supply\n$7.99\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for a pink cupcake toppers, cupcake picks for baby shower birthday party party supplies, and price lower than 20.00 dollars\n[button] Back to Search [button_]\nPage 2 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B07ZX3GF7D [button_]\n20pcs Glitter Cake Topper Frosting Cupcake Toppers Food Cupcake Cupcake Muffin for Wedding Birthday Party Supply\n$7.99\n\n[button] B09K7DLV1N [button_]\nMybbshower Fuchsia Glitter Horse Cupcake Topper - Girls Baby Shower Horse Birthday Party Decorations Pack of 24\n$4.89\n\n[button] B0817D3WY3 [button_]\nToyvian 18 pcs Jungle Animals Cupcake Toppers Picks Lion Beasts Cake Decoration Baby Shower Birthday Party Favors Supplies\n$7.29\n\n[button] B09QJ6S2L6 [button_]\nMEFENG Fire Engine Cupcake Toppers,Happy Birthday Cake Topper , Fire Truck Themed Party Decor , Fireman Cupcake Toppers for Kids Birthday Party, Baby Shower, Firefighter Themed Party.18PCS\n$9.99\n\n[button] B09C19Y13Q [button_]\nHalloween Cake Topper 25Pcs Halloween Birthday Cake Decorations Witch Leg for Halloween Theme Birthday Party Favors Supplies Halloween Witch Cupcake Toppers\n$5.99\n\n[button] B09L4MK8PM [button_]\nErcadio 24 Pack 2022 Happy New Year Cupcake Topper Hello 2022 Cupcake Toppers Cheers to 2022 Glitter Cupcake Topper Firework Cake Picks for New Year Eve Party Decor Supplies Gold\n$7.99\n\n[button] B08L9P23YN [button_]\nTeddy Bear Cupcake Cake Toppers - Blue Teddy Bear Themed Baby Shower Decorations Supplies for Boy - 25 PCS\n$8.89\n\n[button] B07VQS3GHS [button_]\nCreaides 48 Pcs Red Crab Cupcake Toppers Cake Desserts Picks for Baby Shower Birthday Wedding Halloween Christmas Party Decoration\n$8.95\n\n[button] B09658T55Z [button_]\n12 Pieces Bear and Moon Cake Topper Clouds and Stars Cupcake Topper Moon Birthday Cake Ornaments Moon Bear Figurine for Dashboard for Baby Shower Desk Anniversary Party Decorations\n$11.99\n\n[button] B07Z5Z1ZY8 [button_]\nUPKOCH 10pcs Christmas Cake Topper Xmas Tree Elk Santa Claus Bell Gift Box Picks Decoration for Festival Banquet Party\n$6.99\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for a pink cupcake toppers, cupcake picks for baby shower birthday party party supplies, and price lower than 20.00 dollars\n[button] Back to Search [button_]\nPage 3 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B08YN78BDZ [button_]\nBESTOYARD 24Pcs Rabbit Cupcake Decor Cupcake Topper Easter Cake Toothpicks Easter Party Baby Shower Birthday Party Supplies\n$8.49\n\n[button] B09199RWBG [button_]\n40 PCS Baby Shark Cupcake Toppers Shark Theme Party Supplies Kids Birthday Party Supplies Decorations\n$7.99\n\n[button] B08D6GV4XK [button_]\nKESYOO 2pcs Happy Birthday Cake Topper Plastic Bowknot Stars Decorative Cupcake Topper for Baby Shower Party Favor (Gloden Rosy Gloden)\n$11.49\n\n[button] B09NN3C3PY [button_]\nGadpiparty 10 Sets Bunny Cake Topper Easter Rabbit Cake Picks Cupcake Topper Dessert Toothpicks for Easter Birthday Party Decorations\n$15.79\n\n[button] B098R245ZN [button_]\n30 PCS Black Happy Retirement Cupcake Toppers Retired Cupcake Picks Retirement Theme Birthday Party Cake Decorations Supplies\n$7.99\n\n[button] B09N77B3VN [button_]\nTOYANDONA 25pcs Football Cupcake Toppers Happy Birthday Photo Booth Props for Birthday Cake Little Boy Birthday Party Supplies Cupcake Picks for Birthday Decoration\n$13.74\n\n[button] B0912DQL85 [button_]\nGold Glitter A Little Lemon is on the Way Cake Topper, Fruit Baby Shower Cake Decor, Lemon Gender Reveal Party, Lemonade Theme Pregnancy Announcement Supplies\n$7.99\n\n[button] B08PBDHVN8 [button_]\nAmosfun 27Pcs Glitter Heart Cupcake Toppers Love Cake Toppers Fruit Dessert Toothpick Cake Picks for New Year Weeding Birthday Valentines Day Cake Decoration Assorted Color\n$17.59\n\n[button] B097H17V2V [button_]\n48PCS Sunflower Cupcake Topper Sunflower Cake Toppers Picks Set for Sunflower Themed Birthday Party Decoration Supplies\n$6.49\n\n[button] B07TVMCK3F [button_]\nErcadio 24 Pack Soccer Cupcake Toppers Black Glitter Football Cupcake Topper Sports Theme Soccer Party Baby Shower Cake Decoration\n$6.99\n",
+      "model_output": "click[< prev]",
+      "action": "click[< prev]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for a pink cupcake toppers, cupcake picks for baby shower birthday party party supplies, and price lower than 20.00 dollars\n[button] Back to Search [button_]\nPage 2 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B07ZX3GF7D [button_]\n20pcs Glitter Cake Topper Frosting Cupcake Toppers Food Cupcake Cupcake Muffin for Wedding Birthday Party Supply\n$7.99\n\n[button] B09K7DLV1N [button_]\nMybbshower Fuchsia Glitter Horse Cupcake Topper - Girls Baby Shower Horse Birthday Party Decorations Pack of 24\n$4.89\n\n[button] B0817D3WY3 [button_]\nToyvian 18 pcs Jungle Animals Cupcake Toppers Picks Lion Beasts Cake Decoration Baby Shower Birthday Party Favors Supplies\n$7.29\n\n[button] B09QJ6S2L6 [button_]\nMEFENG Fire Engine Cupcake Toppers,Happy Birthday Cake Topper , Fire Truck Themed Party Decor , Fireman Cupcake Toppers for Kids Birthday Party, Baby Shower, Firefighter Themed Party.18PCS\n$9.99\n\n[button] B09C19Y13Q [button_]\nHalloween Cake Topper 25Pcs Halloween Birthday Cake Decorations Witch Leg for Halloween Theme Birthday Party Favors Supplies Halloween Witch Cupcake Toppers\n$5.99\n\n[button] B09L4MK8PM [button_]\nErcadio 24 Pack 2022 Happy New Year Cupcake Topper Hello 2022 Cupcake Toppers Cheers to 2022 Glitter Cupcake Topper Firework Cake Picks for New Year Eve Party Decor Supplies Gold\n$7.99\n\n[button] B08L9P23YN [button_]\nTeddy Bear Cupcake Cake Toppers - Blue Teddy Bear Themed Baby Shower Decorations Supplies for Boy - 25 PCS\n$8.89\n\n[button] B07VQS3GHS [button_]\nCreaides 48 Pcs Red Crab Cupcake Toppers Cake Desserts Picks for Baby Shower Birthday Wedding Halloween Christmas Party Decoration\n$8.95\n\n[button] B09658T55Z [button_]\n12 Pieces Bear and Moon Cake Topper Clouds and Stars Cupcake Topper Moon Birthday Cake Ornaments Moon Bear Figurine for Dashboard for Baby Shower Desk Anniversary Party Decorations\n$11.99\n\n[button] B07Z5Z1ZY8 [button_]\nUPKOCH 10pcs Christmas Cake Topper Xmas Tree Elk Santa Claus Bell Gift Box Picks Decoration for Festival Banquet Party\n$6.99\n",
+      "model_output": "click[b09k7dlv1n]",
+      "action": "click[b09k7dlv1n]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for a pink cupcake toppers, cupcake picks for baby shower birthday party party supplies, and price lower than 20.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nMybbshower Fuchsia Glitter Horse Cupcake Topper - Girls Baby Shower Horse Birthday Party Decorations Pack of 24\nPrice: $4.89\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 6,
+  "n_invalid": 0,
+  "nav_next_clicks": 2,
+  "n_prebuy_blocks": 0,
+  "outcome": "purchased",
+  "reward": 0.5,
+  "reward_info": {
+    "r_type": 1.0,
+    "r_att": 0.5,
+    "w_att": 0.6666666666666666,
+    "query_match": true,
+    "category_match": true,
+    "title_score": 0.47058823529411764,
+    "r_option": 0.0,
+    "w_option": 0.16666666666666666,
+    "r_price": true,
+    "w_price": 0.16666666666666666,
+    "num_attr_matches": 2,
+    "num_option_matches": 0
+  },
+  "purchased_asin": "B09K7DLV1N",
+  "elapsed_s": 5.01,
+  "token_usage": {
+    "prompt_tokens": 401035,
+    "completion_tokens": 1068
+  }
+}
