@@ -1,0 +1,58 @@
+{
+  "run_id": "smoke",
+  "runner": "khalid",
+  "model": "FAKE",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 15,
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T01:01:51.287605+00:00",
+  "asin": "B09QHR7BZ6",
+  "instruction_text": "i'm looking for a pair of open toe women's sandals with a leather sole.  i want the green ones in size six, and price lower than 140.00 dollars",
+  "n_attributes": 2,
+  "n_options": 2,
+  "min_clicks": 4,
+  "goal_idx": 30,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni'm looking for a pair of open toe women's sandals with a leather sole.  i want the green ones in size six, and price lower than 140.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[women's flats]",
+      "action": "search[women's flats]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a pair of open toe women's sandals with a leather sole.  i want the green ones in size six, and price lower than 140.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B09QPX97VW [button_]\nSandals For Women Gold Sandals Slippers Sandy From Grease Red Shoes Strap Platforms Golf Shoes Jeans Stretch Short Sleeve Shirts Midi Skirts Women Suede Pumps\n$100.0\n\n[button] B09PDZ75NB [button_]\nAIHOU Slippers for Women Women's Sandals Casual Crystal Rhinestone Flat Flip Flop Sandals Comfy Summer Womens Sandals\n$100.0\n\n[button] B09PF1KY1R [button_]\nAIHOU Slippers for Women, Women's Sandals Buckle Ankle Strap Sandals Flat Open Toe Flip Flop Casual Summer Women Sandals\n$100.0\n\n[button] B09PKVKSVL [button_]\nAIHOU Slippers for Women, Women's Sandals Crystal Rhinestone Flat Flip Flop Sandals Comfy Summer Beach Shoes Sandals\n$100.0\n\n[button] B09S6P2YSM [button_]\nSandals Women,Slippers For Women Ladies Bohemian Beach Shoes Platform Slippers Causal Shoes gladiator sandals\n$100.0\n\n[button] B09QS6GB3G [button_]\nWomen's Bohemia Beaded Wedge Sandals Luxury Jeweled Gladiator Sandals With Back Zipper sandals for women dressy summer\n$100.0\n\n[button] B09RQRCGZQ [button_]\nGibobby Wedge Sandals for Women Sandals with Heels Open Toe Wedge Summer Casual Beach Summer Sandals Slip on Slippers\n$9.31 to $10.91\n\n[button] B09RBBY8NT [button_]\nWomen's Slides Sandals Ring Toe Rhinestones Flats Round Toe Slip on Single Strappy Summer Beach Sandal\n$10.59 to $25.79\n\n[button] B08B68MKYN [button_]\nSandals for Women Dressy,Women Gladiator Sandals Butterfly Flat Summer Strappy Crystal Open Toe Knee High Flat Sandal\n$6.29 to $10.73\n\n[button] B09PBLPLR1 [button_]\nFaux Leather Chunky Heel Sandals for Women Casual Outdoor Strappy Buckle Slingback Open Toe Sandal\n$29.99 to $49.99\n",
+      "model_output": "click[b09qpx97vw]",
+      "action": "click[b09qpx97vw]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a pair of open toe women's sandals with a leather sole.  i want the green ones in size six, and price lower than 140.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nSandals For Women Gold Sandals Slippers Sandy From Grease Red Shoes Strap Platforms Golf Shoes Jeans Stretch Short Sleeve Shirts Midi Skirts Women Suede Pumps\nPrice: $100.0\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 3,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "outcome": "purchased",
+  "reward": 0.2,
+  "reward_info": {
+    "r_type": 1.0,
+    "r_att": 0.0,
+    "w_att": 0.4,
+    "query_match": false,
+    "category_match": true,
+    "title_score": 0.25,
+    "r_option": 0.0,
+    "w_option": 0.4,
+    "r_price": true,
+    "w_price": 0.2,
+    "num_attr_matches": 0,
+    "num_option_matches": 0
+  },
+  "purchased_asin": "B09QPX97VW",
+  "elapsed_s": 1.74
+}

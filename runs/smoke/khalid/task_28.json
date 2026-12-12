@@ -1,0 +1,117 @@
+{
+  "run_id": "smoke",
+  "runner": "khalid",
+  "model": "FAKE",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 15,
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T01:01:45.374785+00:00",
+  "asin": "B095TWK6H7",
+  "instruction_text": "i'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars",
+  "n_attributes": 1,
+  "n_options": 1,
+  "min_clicks": 3,
+  "goal_idx": 28,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[makeup sets]",
+      "action": "search[makeup sets]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B09S64GFWM [button_]\nEyeshadow Palette Eyes Makeup Set For Women Matte Eyeshadow Specular Eyeshadow Glitter Powder Eyeshadow Eye Makeup 40 Colors Eyeshadow With 8PC Eye Brush Set Gift for Women (A, OneSize)\n$11.49\n\n[button] B09SZ5LQ5V [button_]\nTaiping Lake All in One Makeup Set Professional Makeup Set Eyeshadow Palette Lipstick Liquid Foundation Makeup Brush Makeup Set or Lipgloss Set Portable Travel Cosmetic Set for Girls Women\n$59.99\n\n[button] B09MLTGZPJ [button_]\nMake Up Brushes 12 Pcs/Set Wooden Handle Makeup Brushes Set for Women Beauty Tools Powder Eyeshadow Concealer Make Up Brushes Tools - (Handle Color: 12 Pcs)\n$78.99\n\n[button] B09PC8SFK7 [button_]\nEcoTools Luxe Natural Elegance Professional Face Makeup & Foundation Brush Set, For Face, Cheek, and Eye Makeup, Ecofriendly Makeup Brushes, Pink, Luxurious and Glamorous, 5 Piece Set\n$16.99\n\n[button] B098JNJTDK [button_]\nMakeup Brushes Set 9 Pcs Makeup Brushes Premium Synthetic Foundation Brush for Liquid Makeup Blending Face Powder Eye Shadows Blush Make Up Brushes with Case (Black)\n$7.99\n\n[button] B08NY5HC5W [button_]\nMakeup Brushes, 20Pcs Professional Makeup Brush Set Foundation Eyeshadow Blush Brush,Travel Kabuki Blending Concealers Face Powder Eye Make Up Brushes Set Kit - BlackSilver\n$11.99\n\n[button] B09P4L13ZS [button_]\n8pcs Makeup Brush Set, Multi-function Makeup Brush Set With Waterproof Bag, Beginner Mini Portable Makeup Brush Set, Makeup Tools Suitable For All Kinds Of Cosmetics\n$49.99\n\n[button] B004TSFEBY [button_]\nReal Techniques Makeup Brushes, For Foundation, Eye Shadow & Blush, Set of 3, Purple, 3 pc. (RLT-1400)\n$13.05\n\n[button] B08ZNGDRDC [button_]\nJoyeee 40 Colors Eyeshadow Palette + 10 Eyeshadow Brushes Makeup Set, Profession Makeup Ultimate Shadow Palette, Matte Shimmer Glitter Pressed Pearl All Highly Pigmented Blending Powder, Nude\n$14.59\n\n[button] B09MLV438V [button_]\nMake Up Brushes 5 Pcs/10pcs Cute Pink Flamingo Makeup Set Brush Eyebrow Brush Set Makeup Brushes Tools Lip Set Brush Christmas- (Handle Color: 10pcs)\n$88.99\n",
+      "model_output": "click[b09s64gfwm]",
+      "action": "click[b09s64gfwm]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [button] a [button_]\n  [button] b [button_]\nEyeshadow Palette Eyes Makeup Set For Women Matte Eyeshadow Specular Eyeshadow Glitter Powder Eyeshadow Eye Makeup 40 Colors Eyeshadow With 8PC Eye Brush Set Gift for Women (A, OneSize)\nPrice: $11.49\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[a]",
+      "action": "click[a]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked a.\nInstruction:\ni'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] a [clicked button_]\n  [button] b [button_]\nEyeshadow Palette Eyes Makeup Set For Women Matte Eyeshadow Specular Eyeshadow Glitter Powder Eyeshadow Eye Makeup 40 Colors Eyeshadow With 8PC Eye Brush Set Gift for Women (A, OneSize)\nPrice: $11.49\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[a]",
+      "action": "click[a]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked a.\nInstruction:\ni'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] a [clicked button_]\n  [button] b [button_]\nEyeshadow Palette Eyes Makeup Set For Women Matte Eyeshadow Specular Eyeshadow Glitter Powder Eyeshadow Eye Makeup 40 Colors Eyeshadow With 8PC Eye Brush Set Gift for Women (A, OneSize)\nPrice: $11.49\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[a]",
+      "action": "click[a]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked a.\nInstruction:\ni'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] a [clicked button_]\n  [button] b [button_]\nEyeshadow Palette Eyes Makeup Set For Women Matte Eyeshadow Specular Eyeshadow Glitter Powder Eyeshadow Eye Makeup 40 Colors Eyeshadow With 8PC Eye Brush Set Gift for Women (A, OneSize)\nPrice: $11.49\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[a]",
+      "action": "click[a]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked a.\nInstruction:\ni'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] a [clicked button_]\n  [button] b [button_]\nEyeshadow Palette Eyes Makeup Set For Women Matte Eyeshadow Specular Eyeshadow Glitter Powder Eyeshadow Eye Makeup 40 Colors Eyeshadow With 8PC Eye Brush Set Gift for Women (A, OneSize)\nPrice: $11.49\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[a]",
+      "action": "click[a]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked a.\nInstruction:\ni'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] a [clicked button_]\n  [button] b [button_]\nEyeshadow Palette Eyes Makeup Set For Women Matte Eyeshadow Specular Eyeshadow Glitter Powder Eyeshadow Eye Makeup 40 Colors Eyeshadow With 8PC Eye Brush Set Gift for Women (A, OneSize)\nPrice: $11.49\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[a]",
+      "action": "click[a]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked a.\nInstruction:\ni'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] a [clicked button_]\n  [button] b [button_]\nEyeshadow Palette Eyes Makeup Set For Women Matte Eyeshadow Specular Eyeshadow Glitter Powder Eyeshadow Eye Makeup 40 Colors Eyeshadow With 8PC Eye Brush Set Gift for Women (A, OneSize)\nPrice: $11.49\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[a]",
+      "action": "click[a]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked a.\nInstruction:\ni'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] a [clicked button_]\n  [button] b [button_]\nEyeshadow Palette Eyes Makeup Set For Women Matte Eyeshadow Specular Eyeshadow Glitter Powder Eyeshadow Eye Makeup 40 Colors Eyeshadow With 8PC Eye Brush Set Gift for Women (A, OneSize)\nPrice: $11.49\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[a]",
+      "action": "click[a]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked a.\nInstruction:\ni'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] a [clicked button_]\n  [button] b [button_]\nEyeshadow Palette Eyes Makeup Set For Women Matte Eyeshadow Specular Eyeshadow Glitter Powder Eyeshadow Eye Makeup 40 Colors Eyeshadow With 8PC Eye Brush Set Gift for Women (A, OneSize)\nPrice: $11.49\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[a]",
+      "action": "click[a]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked a.\nInstruction:\ni'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] a [clicked button_]\n  [button] b [button_]\nEyeshadow Palette Eyes Makeup Set For Women Matte Eyeshadow Specular Eyeshadow Glitter Powder Eyeshadow Eye Makeup 40 Colors Eyeshadow With 8PC Eye Brush Set Gift for Women (A, OneSize)\nPrice: $11.49\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[a]",
+      "action": "click[a]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked a.\nInstruction:\ni'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] a [clicked button_]\n  [button] b [button_]\nEyeshadow Palette Eyes Makeup Set For Women Matte Eyeshadow Specular Eyeshadow Glitter Powder Eyeshadow Eye Makeup 40 Colors Eyeshadow With 8PC Eye Brush Set Gift for Women (A, OneSize)\nPrice: $11.49\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[a]",
+      "action": "click[a]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked a.\nInstruction:\ni'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] a [clicked button_]\n  [button] b [button_]\nEyeshadow Palette Eyes Makeup Set For Women Matte Eyeshadow Specular Eyeshadow Glitter Powder Eyeshadow Eye Makeup 40 Colors Eyeshadow With 8PC Eye Brush Set Gift for Women (A, OneSize)\nPrice: $11.49\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[a]",
+      "action": "click[a]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked a.\nInstruction:\ni'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [clicked button] a [clicked button_]\n  [button] b [button_]\nEyeshadow Palette Eyes Makeup Set For Women Matte Eyeshadow Specular Eyeshadow Glitter Powder Eyeshadow Eye Makeup 40 Colors Eyeshadow With 8PC Eye Brush Set Gift for Women (A, OneSize)\nPrice: $11.49\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[a]",
+      "action": "click[a]",
+      "valid": true
+    }
+  ],
+  "n_steps": 15,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "outcome": "step_limit",
+  "reward": 0.0,
+  "reward_info": {},
+  "purchased_asin": null,
+  "elapsed_s": 1.59
+}

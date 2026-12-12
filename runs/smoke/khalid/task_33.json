@@ -1,0 +1,58 @@
+{
+  "run_id": "smoke",
+  "runner": "khalid",
+  "model": "FAKE",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 15,
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T01:02:00.807090+00:00",
+  "asin": "B09FQ19M1N",
+  "instruction_text": "i'm looking for brown color upholstered faux leather footrest stool for living room, its size should be 100x42x45cm, and price lower than 330.00 dollars",
+  "n_attributes": 2,
+  "n_options": 2,
+  "min_clicks": 4,
+  "goal_idx": 33,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni'm looking for brown color upholstered faux leather footrest stool for living room, its size should be 100x42x45cm, and price lower than 330.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[ottomans]",
+      "action": "search[ottomans]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for brown color upholstered faux leather footrest stool for living room, its size should be 100x42x45cm, and price lower than 330.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B09FR3FDLX [button_]\nPouf Medium Gray Ottoman Living Room Furniture Pouffe Ottoman Poof Ottomans Ottoman Pouf Floor Pouf Ottoman Foot Rest Foot stools Home Furniture Poufs and Ottomans Foot Rest for Couch\n$100.0\n\n[button] B019R1R4DI [button_]\nMJL Furniture Designs Merton Collection, Fabric Upholstered Modern Cube Foot Rest Ottoman with 4 Button Tufting, Atlas Series, Bone\n$103.04\n\n[button] B01N4JDM7G [button_]\nChristopher Knight Home Omry Velvet Ottoman, Dark Teal\n$151.7\n\n[button] B07FH97RBT [button_]\nUptown Club Fleur Velvet Upholstered Modern Round Ottoman 17\" Grey\n$139.63\n\n[button] B08LNVW1QF [button_]\nModway EEI-4325-GRY Ensconce Tufted Performance Velvet Square Ottoman, Gray\n$610.13\n\n[button] B01DONFG1W [button_]\nChristopher Knight Home Glouster PU Storage Ottoman, Brown\n$116.25\n\n[button] B01NCBAXD5 [button_]\nACME Furniture Acme 96597 Boice Ottoman, black Fabric & Champagne, One Size\n$120.34\n\n[button] B09QGRX64H [button_]\nDUOMAY Modern Convertible Sectional Sofa Set with Reversible Chaise, Include 3 Pieces 28.7\u201d Width Large Living Room Chairs and one Ottoman for Home Apartment Compact Spaces, Orange\n$859.89\n\n[button] B07KNCGDF9 [button_]\nGlory Furniture Microsuede Tufted Ottoman Beige\n$212.81\n\n[button] B0753CVZ5G [button_]\nSerta Olin Storage Ottoman, Contemporary Design Hinged Lid, Can Be Used as Footrest or Extra Seat, Easy Assembly, Beige\n$249.99\n",
+      "model_output": "click[b09fr3fdlx]",
+      "action": "click[b09fr3fdlx]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for brown color upholstered faux leather footrest stool for living room, its size should be 100x42x45cm, and price lower than 330.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nPouf Medium Gray Ottoman Living Room Furniture Pouffe Ottoman Poof Ottomans Ottoman Pouf Floor Pouf Ottoman Foot Rest Foot stools Home Furniture Poufs and Ottomans Foot Rest for Couch\nPrice: $100.0\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 3,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "outcome": "purchased",
+  "reward": 0.4,
+  "reward_info": {
+    "r_type": 1.0,
+    "r_att": 0.5,
+    "w_att": 0.4,
+    "query_match": true,
+    "category_match": true,
+    "title_score": 0.15,
+    "r_option": 0.0,
+    "w_option": 0.4,
+    "r_price": true,
+    "w_price": 0.2,
+    "num_attr_matches": 1,
+    "num_option_matches": 0
+  },
+  "purchased_asin": "B09FR3FDLX",
+  "elapsed_s": 0.5
+}

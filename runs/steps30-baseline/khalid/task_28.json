@@ -1,0 +1,89 @@
+{
+  "run_id": "steps30-baseline",
+  "runner": "khalid",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 30,
+  "agent": "baseline",
+  "env_fixes": [],
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T13:02:43.248645+00:00",
+  "asin": "B095TWK6H7",
+  "instruction_text": "i'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars",
+  "n_attributes": 1,
+  "n_options": 1,
+  "min_clicks": 3,
+  "goal_idx": 28,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[makeup brushes peaceful purple eyeshadow under 50 dollars]",
+      "action": "search[makeup brushes peaceful purple eyeshadow under 50 dollars]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B095TWK6H7 [button_]\nMODA Tie Dye, 5pc Full Face Makeup Brush Set, Includes - Blush, Complexion, Shadow, Crease, & Liner Brushes, Dreamy Blue\n$19.99\n\n[button] B09S64GFWM [button_]\nEyeshadow Palette Eyes Makeup Set For Women Matte Eyeshadow Specular Eyeshadow Glitter Powder Eyeshadow Eye Makeup 40 Colors Eyeshadow With 8PC Eye Brush Set Gift for Women (A, OneSize)\n$11.49\n\n[button] B09DSPDCT8 [button_]\nMake Up Brushes Eyelash Brush Makeup Brushes 50pcs Applicator Comb Wand Lash Makeup Brushes Tools 16colors - (Handle Color: Black)\n$16.99\n\n[button] B08ZNGDRDC [button_]\nJoyeee 40 Colors Eyeshadow Palette + 10 Eyeshadow Brushes Makeup Set, Profession Makeup Ultimate Shadow Palette, Matte Shimmer Glitter Pressed Pearl All Highly Pigmented Blending Powder, Nude\n$14.59\n\n[button] B09FPWJJ1D [button_]\nJPNK Portable Brush For Travel Makeup - 8 in 1 Travel Loose Powder Brush, Angled Brush, Eyeshadow Brush,Foundation Blending Lip Brush Retractable Makeup Brushes Sets\n$9.99\n\n[button] B09QLTSL4G [button_]\nYXSLC Makeup Brush 5/7pcs Makeup Brushes Beauty Tool Set Cosmetic Powder Foundation Blush Contour Eyeshadow Eyebrow Eye Lashes Make Up Brush Fashion and Beautiful (Handle Color : 5pcs brown2)\n$25.95\n\n[button] B09MLTGZPJ [button_]\nMake Up Brushes 12 Pcs/Set Wooden Handle Makeup Brushes Set for Women Beauty Tools Powder Eyeshadow Concealer Make Up Brushes Tools - (Handle Color: 12 Pcs)\n$78.99\n\n[button] B094ZSYCNZ [button_]\nMSQ Eye Makeup Brushes 5pcs Eyeshadow Brushes Set Eye Brushes with Bag and 1PCS Eyelash Comb Curler Eyelash Separator Mascara Applicator\n$10.98\n\n[button] B09RN4RGMT [button_]\nCFSNCM Pro Gradient Color 14pcs Makeup Brushes Set Soft Cosmetic Powder Blending Foundation Eyeshadow Blush Brush Kit Make Up Tools\n$223.51\n\n[button] B087JHP41R [button_]\nTraveT Makeup Brush Foundation Eyeshadow Power Liquid Double Ended Blush Eyeshadow Brush Cosmetic Beauty Tool\n$2.72\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars\n[button] Back to Search [button_]\nPage 2 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B09QKVGVKS [button_]\n12 Color Makeup Palette, Highly Pigmented Eyeshadow Palette w Mirror For Daily Party, Matte Pearl Glitter Eyeshadow Shade Palette For Wife & Lover & Mother (A, One Size)\n$4.79\n\n[button] B00PDH3KBG [button_]\nMakeup Beauty Travel Kit - Eyeshadow Palette, Lip Gloss, Lip Stick, Blush, Bronzers, Mirror, Lip Brush, Blush Applicator, 2 sided Eyeshadow Applicators\n$11.97\n\n[button] B08NY5HC5W [button_]\nMakeup Brushes, 20Pcs Professional Makeup Brush Set Foundation Eyeshadow Blush Brush,Travel Kabuki Blending Concealers Face Powder Eye Make Up Brushes Set Kit - BlackSilver\n$11.99\n\n[button] B09B3LD5P4 [button_]\nMake Up Brushes Brushes 1pc Brush Cosmetic Makeup Mask Brush Make-up Brushes Tools - (Handle Color: A)\n$14.99\n\n[button] B07XGJB8PN [button_]\nBS-MALL Makeup Brush Set 15pcs Makeup Brushes Premium Synthetic Bristles Powder Foundation Blush Contour Concealers Lip Eyeshadow Brushes Kit\n$11.99\n\n[button] B09BV3TV7X [button_]\nFRCOLOR Lip Brush Concealer Brushes Portable Applicators Lipstick Eyeshadow Foundation Makeup Brush Makeup Brush Tool\n$9.59\n\n[button] B09T33VS4Y [button_]\nCDQYA 10/14 Champagne Color New Makeup Brush Set Brushes Makeup Tools Foundation Brush Set Full Set of Beauty Tools Convenient (Color : 06)\n$162.82\n\n[button] B09DST7JS7 [button_]\nMake Up Brushes Matte Black 11Pcs Makeup Brushes Set Natural Goat Horse Hair Powder Eyeshadow Cosmetic Brush Tool Kit\n$62.99\n\n[button] B09CTNCYK3 [button_]\nMakeup Organizer with 2 Drawers Cosmetics Storage Multi-function Desktop Organizer Vanity Holder for Lipstick, Brushes,Skincare, Lotions,Eyeshadow, Nail Polish,Jewelry Ideal for Bedroom Bathroom Office Countertop White\n$24.99 to $18.96\n\n[button] B09CL1G8PX [button_]\nMake Up Brushes 50pcs/100pc Make Up Lip Brush Lipstick Gloss Wands Applicator Makeups Cosmetic Brushes Tools Kits for Makeup Beau-ty - (Handle Color: 50 Pcs)\n$18.99\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars\n[button] Back to Search [button_]\nPage 3 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B09SYWX5Q3 [button_]\nYTREI 4pcs Bamboo Makeup Brushes Set Beauty Tools Blush Powder Eyeshadow Foundation Kit\n$148.98\n\n[button] B08BPGGYDX [button_]\nLUXAZA Pink Nudes Neutral Eyeshadow Palette - Eyeliner - Mirror, Matte Shimmer Gold Red Metallic Makeup Palette, Coordinated Warm Blush Pigmented Makeup pallet Starter Kit for Women - Nudes Pink\n$15.29\n\n[button] B096WX8WJW [button_]\nMakeup Brushes Pimoys Make up Brush Set 14 PCs Professional Face Eyeliner for Foundation Blush Concealer Eyeshadow Green\n$6.99\n\n[button] B09PC8SFK7 [button_]\nEcoTools Luxe Natural Elegance Professional Face Makeup & Foundation Brush Set, For Face, Cheek, and Eye Makeup, Ecofriendly Makeup Brushes, Pink, Luxurious and Glamorous, 5 Piece Set\n$16.99\n\n[button] B08HWHQ5WT [button_]\n7pcs Makeup Brush Set, Professional Portable Cosmetic Brush Makeup Tool Set for Eyebrow Eyeshadow Lip(4 Colors Options)(Cyan)\n$6.29\n\n[button] B09PRNSYHW [button_]\nGibobby Sandals for Women Casual Dressy Summer Beach Sandals Womens Sandals Flip Flops Shoes Studded Flat Strappy Sandals\n$5.33 to $10.41\n\n[button] B06WWRHH2W [button_]\n150 Pieces Disposable Lip Brushes Lip Gloss Applicator Wands Eyeliner Brushes Eyelash Mascara Brushes Makeup Tool Kits (Rose Red)\n$9.99\n\n[button] B09H6MPKDC [button_]\nMakeup Brush Makeup Brush Set 7 Pieces/set Of Female Face Facial Cosmetics Beauty Brush Eye Shadow Brush Lip Brush Foundation Blush Brush Makeup Brush Tool (Color : Green)\n$35.6\n\n[button] B09SX34FTW [button_]\nDouble Headed Makeup Brush, Face Blush Brush Beauty Tool Strong Grasping Powder Fluffy for Girls for Travel(Purple)\n$7.69\n\n[button] B09BR42K81 [button_]\nArdorlove 70 Colors Pressed Glitter Eyeshadow Palette Cosmetics Metallic Glitter Highly Visible Ultra Shimmer Makeup Palette Eyeshadow\n$28.99\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars\n[button] Back to Search [button_]\nPage 4 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B09PNMXV76 [button_]\nLroveb Rose-shaped Loose Powder Makeup Brush Beauty Tool Nail Powder Brush Multi-use Repair Single Makeup Brush Tools for Face and Nail-Gifts for Women(B)\n$11.04\n\n[button] B010GKWXG2 [button_]\nChristina Cosmetics Perfect Pigment 1 Compact and Retractable Brush Duo!\n$49.99\n\n[button] B09SZ5LQ5V [button_]\nTaiping Lake All in One Makeup Set Professional Makeup Set Eyeshadow Palette Lipstick Liquid Foundation Makeup Brush Makeup Set or Lipgloss Set Portable Travel Cosmetic Set for Girls Women\n$59.99\n\n[button] B09SPZLD4H [button_]\nMakeup Kit for Women Full Kit - Makeup Set Cosmetics Include Eyeshadow Palette Lipstick Blush Foundation Concealer Face Powder Lipgloss Brushes for Girls Teenagers Beginners\n$44.59\n\n[button] B09DYLKLPB [button_]\n12 Pieces Small Concealer Brush Bulk Flat Lip Concealer Brush Under Eye Synthetic Fiber Makeup Eyebrow Foundation Brush for Concealing Blending Setting Buffing Makeup (Pink)\n$6.99\n\n[button] B09FJTZCRX [button_]\nJXGZSO Teacher Gift Teacher Supplies For Classroom Teacher Appreciation Makeup Bag Teach Pencil Pouch Peace Love Teach Cosmetic Bag (Peace Love Teach Black)\n$14.89\n\n[button] B07RLN5R44 [button_]\nTeamoy Makeup Brushes Case with Top Handle, Travel Makeup Cosmetic Organizer Bag for Makeup Brushes and Beauty Essentials- Black(up to 8.8\" Brushes)\n$21.99\n\n[button] B097PFTTHH [button_]\nBONNIE CHOICE All-in-one Makeup Gift Set, Kit for Women Beginners Full Cosmetic, Essential Starter Bundle Include Eyeshadow Palette Lipstick Blush Foundation Concealer Face Powder Lipgloss (KIT003B)\n$36.99\n\n[button] B08MZW3HD9 [button_]\nHEETA Body Brush for Wet and Dry Brushing, Silicone Bath Brush on Softer, Glowing Skin, Gentle Massage with Bath and Body Brush (Black with Purple)\n$5.99\n\n[button] B07VVM32XQ [button_]\n12 Pcs Eyelash Cleaning Brush Lash Extension Cleanser Shampoo Soft Makeup Brushes for Blackhead Remover Tool Nose Washing with a Dozen Mascara Brushes Wands,Black\n$9.99\n",
+      "model_output": "click[< prev]",
+      "action": "click[< prev]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars\n[button] Back to Search [button_]\nPage 3 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B09SYWX5Q3 [button_]\nYTREI 4pcs Bamboo Makeup Brushes Set Beauty Tools Blush Powder Eyeshadow Foundation Kit\n$148.98\n\n[button] B08BPGGYDX [button_]\nLUXAZA Pink Nudes Neutral Eyeshadow Palette - Eyeliner - Mirror, Matte Shimmer Gold Red Metallic Makeup Palette, Coordinated Warm Blush Pigmented Makeup pallet Starter Kit for Women - Nudes Pink\n$15.29\n\n[button] B096WX8WJW [button_]\nMakeup Brushes Pimoys Make up Brush Set 14 PCs Professional Face Eyeliner for Foundation Blush Concealer Eyeshadow Green\n$6.99\n\n[button] B09PC8SFK7 [button_]\nEcoTools Luxe Natural Elegance Professional Face Makeup & Foundation Brush Set, For Face, Cheek, and Eye Makeup, Ecofriendly Makeup Brushes, Pink, Luxurious and Glamorous, 5 Piece Set\n$16.99\n\n[button] B08HWHQ5WT [button_]\n7pcs Makeup Brush Set, Professional Portable Cosmetic Brush Makeup Tool Set for Eyebrow Eyeshadow Lip(4 Colors Options)(Cyan)\n$6.29\n\n[button] B09PRNSYHW [button_]\nGibobby Sandals for Women Casual Dressy Summer Beach Sandals Womens Sandals Flip Flops Shoes Studded Flat Strappy Sandals\n$5.33 to $10.41\n\n[button] B06WWRHH2W [button_]\n150 Pieces Disposable Lip Brushes Lip Gloss Applicator Wands Eyeliner Brushes Eyelash Mascara Brushes Makeup Tool Kits (Rose Red)\n$9.99\n\n[button] B09H6MPKDC [button_]\nMakeup Brush Makeup Brush Set 7 Pieces/set Of Female Face Facial Cosmetics Beauty Brush Eye Shadow Brush Lip Brush Foundation Blush Brush Makeup Brush Tool (Color : Green)\n$35.6\n\n[button] B09SX34FTW [button_]\nDouble Headed Makeup Brush, Face Blush Brush Beauty Tool Strong Grasping Powder Fluffy for Girls for Travel(Purple)\n$7.69\n\n[button] B09BR42K81 [button_]\nArdorlove 70 Colors Pressed Glitter Eyeshadow Palette Cosmetics Metallic Glitter Highly Visible Ultra Shimmer Makeup Palette Eyeshadow\n$28.99\n",
+      "model_output": "click[b09sx34ftw]",
+      "action": "click[b09sx34ftw]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a set of makeup brushes in the color peaceful purple to help me with my eyeshadow makeup, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [button] purple [button_]\n  [button] yellow [button_]\nDouble Headed Makeup Brush, Face Blush Brush Beauty Tool Strong Grasping Powder Fluffy for Girls for Travel(Purple)\nPrice: $7.69\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 7,
+  "n_invalid": 0,
+  "nav_next_clicks": 3,
+  "n_prebuy_blocks": 0,
+  "outcome": "purchased",
+  "reward": 0.3333333333333333,
+  "reward_info": {
+    "r_type": 1.0,
+    "r_att": 0.0,
+    "w_att": 0.3333333333333333,
+    "query_match": false,
+    "category_match": true,
+    "title_score": 0.23529411764705882,
+    "r_option": 0.0,
+    "w_option": 0.3333333333333333,
+    "r_price": true,
+    "w_price": 0.3333333333333333,
+    "num_attr_matches": 0,
+    "num_option_matches": 0
+  },
+  "purchased_asin": "B09SX34FTW",
+  "elapsed_s": 6.7,
+  "token_usage": {
+    "prompt_tokens": 1282789,
+    "completion_tokens": 1645
+  }
+}

@@ -1,0 +1,4 @@
+run_folder,Success,Missed Attribute,Missed/Wrong Option,Wrong Product Type,Over Budget,Timeout (step_limit)
+steps30-baseline,20,6,12,4,1,9
+steps30-v2-fix,32,7,10,3,0,0
+steps30-v3,31,5,11,2,1,2

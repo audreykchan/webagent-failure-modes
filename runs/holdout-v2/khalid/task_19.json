@@ -1,0 +1,61 @@
+{
+  "run_id": "holdout-v2",
+  "runner": "khalid",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 15,
+  "agent": "v2",
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T03:09:27.433546+00:00",
+  "asin": "B08N424KPN",
+  "instruction_text": "i want to buy a birthday cake topper, and price lower than 30.00 dollars",
+  "n_attributes": 1,
+  "n_options": 0,
+  "min_clicks": 2,
+  "goal_idx": 19,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni want to buy a birthday cake topper, and price lower than 30.00 dollars\n[button] Search [button_]\n",
+      "model_output": "Thought: I will search for a birthday cake topper to find relevant listings.\nAction: search[birthday cake topper]",
+      "action": "search[birthday cake topper]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni want to buy a birthday cake topper, and price lower than 30.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B09D2WV9PZ [button_]\nFairy Cake Toppers Fairy Party Decorations 36PCS Fairy Cupcake Toppers Glitter Angel Pixie Cake Topper Fairy Happy Birthday Party Favors Baby Shower Girl Kid Bridal Shower Wedding Decoration Supplies\n$8.99\n\n[button] B08PPFGF1D [button_]\njojofuny 10pcs 1st Birthday Cake Topper Glitter Number One Cupcake Topper Dessert Insert Food Pick for Party Cake Smash Decorating Supplies ( Golden )\n$11.19\n\n[button] B08GLK4PGV [button_]\nFrozen Cake Toppers 1, Frozen 1 Cake Toppers, Princess Cake Topper, 1st Birthday Party Cake Toppers, Frozen Cake Topper Birthday Party Decorations\n$6.99\n\n[button] B09658T55Z [button_]\n12 Pieces Bear and Moon Cake Topper Clouds and Stars Cupcake Topper Moon Birthday Cake Ornaments Moon Bear Figurine for Dashboard for Baby Shower Desk Anniversary Party Decorations\n$11.99\n\n[button] B08H25F82Q [button_]\nAmosfun 15Pcs Happy Birthday Cake Topper Glitter Birthday Cupcake Topper Picks Birthday Party Decor Random Color\n$10.69\n\n[button] B08D6GV4XK [button_]\nKESYOO 2pcs Happy Birthday Cake Topper Plastic Bowknot Stars Decorative Cupcake Topper for Baby Shower Party Favor (Gloden Rosy Gloden)\n$11.49\n\n[button] B088T5XWY1 [button_]\nPRETYZOOM 3Pcs 100 Days Birthday Cake Toppers Cake Ornament Cake Decoration Cake Insert Topper Cake Accessories for Birthday Home Cake\n$9.29\n\n[button] B09MG2KSDN [button_]\nSaktopdeco Christmas Tree Cake Topper Green Pine Tree Cupcake Topper Glitter Paper Forest Tree Cupcake Picks for Winter Holiday Birthday Theme Party Decor Supplies\n$6.98\n\n[button] B09N77B3VN [button_]\nTOYANDONA 25pcs Football Cupcake Toppers Happy Birthday Photo Booth Props for Birthday Cake Little Boy Birthday Party Supplies Cupcake Picks for Birthday Decoration\n$13.74\n\n[button] B09C19Y13Q [button_]\nHalloween Cake Topper 25Pcs Halloween Birthday Cake Decorations Witch Leg for Halloween Theme Birthday Party Favors Supplies Halloween Witch Cupcake Toppers\n$5.99\n",
+      "model_output": "Thought: I will click on the listing for \"Amosfun 15Pcs Happy Birthday Cake Topper\" as it matches the product type and is within the price range.\nAction: click[b08h25f82q]",
+      "action": "click[b08h25f82q]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni want to buy a birthday cake topper, and price lower than 30.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nAmosfun 15Pcs Happy Birthday Cake Topper Glitter Birthday Cupcake Topper Picks Birthday Party Decor Random Color\nPrice: $10.69\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "Thought: The product is a birthday cake topper and is within the price range. I will proceed to buy it.\nAction: click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 3,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "n_prebuy_blocks": 0,
+  "outcome": "purchased",
+  "reward": 1.0,
+  "reward_info": {
+    "r_type": 1.0,
+    "r_att": 1.0,
+    "w_att": 0.5,
+    "query_match": true,
+    "category_match": true,
+    "title_score": 0.2,
+    "r_price": true,
+    "w_price": 0.5,
+    "num_attr_matches": 1
+  },
+  "purchased_asin": "B08H25F82Q",
+  "elapsed_s": 2.88,
+  "token_usage": {
+    "prompt_tokens": 334099,
+    "completion_tokens": 5096
+  }
+}

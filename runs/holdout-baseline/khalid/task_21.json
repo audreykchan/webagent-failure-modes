@@ -1,0 +1,123 @@
+{
+  "run_id": "holdout-baseline",
+  "runner": "khalid",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 15,
+  "agent": "baseline",
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T03:09:00.980058+00:00",
+  "asin": "B0983BYQ5B",
+  "instruction_text": "i am looking for height adjustable, mid century crystal chandelier lighting for living room, gold color, size 23.6\"",
+  "n_attributes": 3,
+  "n_options": 0,
+  "min_clicks": 2,
+  "goal_idx": 21,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni am looking for height adjustable, mid century crystal chandelier lighting for living room, gold color, size 23.6\"\n[button] Search [button_]\n",
+      "model_output": "search[height adjustable mid century crystal chandelier lighting gold 23.6\"]",
+      "action": "search[height adjustable mid century crystal chandelier lighting gold 23.6\"]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for height adjustable, mid century crystal chandelier lighting for living room, gold color, size 23.6\"\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B0983BYQ5B [button_]\nAkeelighting Crystal Chandelier Lighting L47\" Rectangle 13 Light Modern Tree Branch Gold Raindrop Chandeliers Dining Room Kitchen Island Chandelier Large Hanging Ceiling Light Fixture\n$1099.0\n\n[button] B07TW2DCKT [button_]\nTZOE Modern Chandeliers,Crystal Chandelier,8 Light Round Pendant Light Width 19 inches Brass Metal + Clear Glass Adjustable Height UL Listed\n$187.77\n\n[button] B09GXB47SW [button_]\nModern Gold Luxury Crystal Chandelier 21.6'' Pendant Round Chandelier Ceiling Lighting Fixtures for Dining Living Room Foyer Kitchen Island Entryway Hallway 7 Light\n$468.0\n\n[button] B09JFK873G [button_]\nDurent Lighting Modern Gold Chandelier, 3-Light Mid-Century Drum Pendant Light Fixture with Fabric Shade for Bedroom, Living Room, Kitchen Island, Dining Room, Foyer, and Hallway\n$139.99\n\n[button] B09M3L8FHL [button_]\nDurent Lighting Modern Black and Gold Chandelier, 3-Light Pendant Light Fixture with Seeded Glass Shades for Dining & Living Room, Bedroom, Kitchen, and Foyer (D18\u201d x 17.5\u201d H)\n$159.99\n\n[button] B081HXT5M6 [button_]\nBAODEN 2 Lights Modern Globe Chandelier Mid Century Pendant Light with White Globe Glass Lampshade Hanging Light Fixture for Dining Kitchen Island Bedroom (Gold)\n$97.25\n\n[button] B07G11WYGT [button_]\nDellemade DD00892 Sputnik Chandelier Mid-Century 12-Light Golden Pendant Light\n$99.98\n\n[button] B01LZ56E8E [button_]\nOre International 31171F-SN 58 in. to 72 in. Mid-Century Adjustable Tripod Silver Floor Lamp\n$161.07\n\n[button] B08H8J47HJ [button_]\nModern 3 Heart Ring Crystal Chandelier LED Ceiling Light Fixture Mini Chrome Chandeliers Pendant Lighting Hanging Lamp for Bedroom Kitchen Hallway Closet (Warm White)\n$49.99\n\n[button] B07VFFWMXJ [button_]\nEDISLIVE 2-Light Vanity Light Mid-Century Modern Starburst Wall Sconce Lamp Sunburst Sconce Gold Lamp for Powder Room Bedroom Bathroom\n$85.99\n",
+      "model_output": "click[b09gxb47sw]",
+      "action": "click[b09gxb47sw]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for height adjustable, mid century crystal chandelier lighting for living room, gold color, size 23.6\"\n[button] Back to Search [button_]\n[button] < Prev [button_]\nsize\n  [button] 4 tiers b [button_]\n  [button] 5 tiers g [button_]\n  [button] 5 tiers n [button_]\n  [button] 6 tiers g [button_]\n  [button] 6 tiers n [button_]\nModern Gold Luxury Crystal Chandelier 21.6'' Pendant Round Chandelier Ceiling Lighting Fixtures for Dining Living Room Foyer Kitchen Island Entryway Hallway 7 Light\nPrice: $468.0\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[back to search]",
+      "action": "click[back to search]",
+      "valid": true
+    },
+    {
+      "observation": "WebShop\nInstruction: \ni am looking for height adjustable, mid century crystal chandelier lighting for living room, gold color, size 23.6\"\n[button] Search [button_]\n",
+      "model_output": "search[height adjustable mid century crystal chandelier lighting gold 23.6\"]",
+      "action": "search[height adjustable mid century crystal chandelier lighting gold 23.6\"]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for height adjustable, mid century crystal chandelier lighting for living room, gold color, size 23.6\"\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B0983BYQ5B [button_]\nAkeelighting Crystal Chandelier Lighting L47\" Rectangle 13 Light Modern Tree Branch Gold Raindrop Chandeliers Dining Room Kitchen Island Chandelier Large Hanging Ceiling Light Fixture\n$1099.0\n\n[button] B07TW2DCKT [button_]\nTZOE Modern Chandeliers,Crystal Chandelier,8 Light Round Pendant Light Width 19 inches Brass Metal + Clear Glass Adjustable Height UL Listed\n$187.77\n\n[button] B09GXB47SW [button_]\nModern Gold Luxury Crystal Chandelier 21.6'' Pendant Round Chandelier Ceiling Lighting Fixtures for Dining Living Room Foyer Kitchen Island Entryway Hallway 7 Light\n$468.0\n\n[button] B09JFK873G [button_]\nDurent Lighting Modern Gold Chandelier, 3-Light Mid-Century Drum Pendant Light Fixture with Fabric Shade for Bedroom, Living Room, Kitchen Island, Dining Room, Foyer, and Hallway\n$139.99\n\n[button] B09M3L8FHL [button_]\nDurent Lighting Modern Black and Gold Chandelier, 3-Light Pendant Light Fixture with Seeded Glass Shades for Dining & Living Room, Bedroom, Kitchen, and Foyer (D18\u201d x 17.5\u201d H)\n$159.99\n\n[button] B081HXT5M6 [button_]\nBAODEN 2 Lights Modern Globe Chandelier Mid Century Pendant Light with White Globe Glass Lampshade Hanging Light Fixture for Dining Kitchen Island Bedroom (Gold)\n$97.25\n\n[button] B07G11WYGT [button_]\nDellemade DD00892 Sputnik Chandelier Mid-Century 12-Light Golden Pendant Light\n$99.98\n\n[button] B01LZ56E8E [button_]\nOre International 31171F-SN 58 in. to 72 in. Mid-Century Adjustable Tripod Silver Floor Lamp\n$161.07\n\n[button] B08H8J47HJ [button_]\nModern 3 Heart Ring Crystal Chandelier LED Ceiling Light Fixture Mini Chrome Chandeliers Pendant Lighting Hanging Lamp for Bedroom Kitchen Hallway Closet (Warm White)\n$49.99\n\n[button] B07VFFWMXJ [button_]\nEDISLIVE 2-Light Vanity Light Mid-Century Modern Starburst Wall Sconce Lamp Sunburst Sconce Gold Lamp for Powder Room Bedroom Bathroom\n$85.99\n",
+      "model_output": "click[b07tw2dckt]",
+      "action": "click[b07tw2dckt]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for height adjustable, mid century crystal chandelier lighting for living room, gold color, size 23.6\"\n[button] Back to Search [button_]\n[button] < Prev [button_]\nTZOE Modern Chandeliers,Crystal Chandelier,8 Light Round Pendant Light Width 19 inches Brass Metal + Clear Glass Adjustable Height UL Listed\nPrice: $187.77\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[back to search]",
+      "action": "click[back to search]",
+      "valid": true
+    },
+    {
+      "observation": "WebShop\nInstruction: \ni am looking for height adjustable, mid century crystal chandelier lighting for living room, gold color, size 23.6\"\n[button] Search [button_]\n",
+      "model_output": "search[height adjustable mid century crystal chandelier lighting gold 23.6\"]",
+      "action": "search[height adjustable mid century crystal chandelier lighting gold 23.6\"]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for height adjustable, mid century crystal chandelier lighting for living room, gold color, size 23.6\"\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B0983BYQ5B [button_]\nAkeelighting Crystal Chandelier Lighting L47\" Rectangle 13 Light Modern Tree Branch Gold Raindrop Chandeliers Dining Room Kitchen Island Chandelier Large Hanging Ceiling Light Fixture\n$1099.0\n\n[button] B07TW2DCKT [button_]\nTZOE Modern Chandeliers,Crystal Chandelier,8 Light Round Pendant Light Width 19 inches Brass Metal + Clear Glass Adjustable Height UL Listed\n$187.77\n\n[button] B09GXB47SW [button_]\nModern Gold Luxury Crystal Chandelier 21.6'' Pendant Round Chandelier Ceiling Lighting Fixtures for Dining Living Room Foyer Kitchen Island Entryway Hallway 7 Light\n$468.0\n\n[button] B09JFK873G [button_]\nDurent Lighting Modern Gold Chandelier, 3-Light Mid-Century Drum Pendant Light Fixture with Fabric Shade for Bedroom, Living Room, Kitchen Island, Dining Room, Foyer, and Hallway\n$139.99\n\n[button] B09M3L8FHL [button_]\nDurent Lighting Modern Black and Gold Chandelier, 3-Light Pendant Light Fixture with Seeded Glass Shades for Dining & Living Room, Bedroom, Kitchen, and Foyer (D18\u201d x 17.5\u201d H)\n$159.99\n\n[button] B081HXT5M6 [button_]\nBAODEN 2 Lights Modern Globe Chandelier Mid Century Pendant Light with White Globe Glass Lampshade Hanging Light Fixture for Dining Kitchen Island Bedroom (Gold)\n$97.25\n\n[button] B07G11WYGT [button_]\nDellemade DD00892 Sputnik Chandelier Mid-Century 12-Light Golden Pendant Light\n$99.98\n\n[button] B01LZ56E8E [button_]\nOre International 31171F-SN 58 in. to 72 in. Mid-Century Adjustable Tripod Silver Floor Lamp\n$161.07\n\n[button] B08H8J47HJ [button_]\nModern 3 Heart Ring Crystal Chandelier LED Ceiling Light Fixture Mini Chrome Chandeliers Pendant Lighting Hanging Lamp for Bedroom Kitchen Hallway Closet (Warm White)\n$49.99\n\n[button] B07VFFWMXJ [button_]\nEDISLIVE 2-Light Vanity Light Mid-Century Modern Starburst Wall Sconce Lamp Sunburst Sconce Gold Lamp for Powder Room Bedroom Bathroom\n$85.99\n",
+      "model_output": "click[b09jfk873g]",
+      "action": "click[b09jfk873g]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for height adjustable, mid century crystal chandelier lighting for living room, gold color, size 23.6\"\n[button] Back to Search [button_]\n[button] < Prev [button_]\nDurent Lighting Modern Gold Chandelier, 3-Light Mid-Century Drum Pendant Light Fixture with Fabric Shade for Bedroom, Living Room, Kitchen Island, Dining Room, Foyer, and Hallway\nPrice: $139.99\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[back to search]",
+      "action": "click[back to search]",
+      "valid": true
+    },
+    {
+      "observation": "WebShop\nInstruction: \ni am looking for height adjustable, mid century crystal chandelier lighting for living room, gold color, size 23.6\"\n[button] Search [button_]\n",
+      "model_output": "search[height adjustable mid century crystal chandelier lighting gold 23.6\"]",
+      "action": "search[height adjustable mid century crystal chandelier lighting gold 23.6\"]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for height adjustable, mid century crystal chandelier lighting for living room, gold color, size 23.6\"\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B0983BYQ5B [button_]\nAkeelighting Crystal Chandelier Lighting L47\" Rectangle 13 Light Modern Tree Branch Gold Raindrop Chandeliers Dining Room Kitchen Island Chandelier Large Hanging Ceiling Light Fixture\n$1099.0\n\n[button] B07TW2DCKT [button_]\nTZOE Modern Chandeliers,Crystal Chandelier,8 Light Round Pendant Light Width 19 inches Brass Metal + Clear Glass Adjustable Height UL Listed\n$187.77\n\n[button] B09GXB47SW [button_]\nModern Gold Luxury Crystal Chandelier 21.6'' Pendant Round Chandelier Ceiling Lighting Fixtures for Dining Living Room Foyer Kitchen Island Entryway Hallway 7 Light\n$468.0\n\n[button] B09JFK873G [button_]\nDurent Lighting Modern Gold Chandelier, 3-Light Mid-Century Drum Pendant Light Fixture with Fabric Shade for Bedroom, Living Room, Kitchen Island, Dining Room, Foyer, and Hallway\n$139.99\n\n[button] B09M3L8FHL [button_]\nDurent Lighting Modern Black and Gold Chandelier, 3-Light Pendant Light Fixture with Seeded Glass Shades for Dining & Living Room, Bedroom, Kitchen, and Foyer (D18\u201d x 17.5\u201d H)\n$159.99\n\n[button] B081HXT5M6 [button_]\nBAODEN 2 Lights Modern Globe Chandelier Mid Century Pendant Light with White Globe Glass Lampshade Hanging Light Fixture for Dining Kitchen Island Bedroom (Gold)\n$97.25\n\n[button] B07G11WYGT [button_]\nDellemade DD00892 Sputnik Chandelier Mid-Century 12-Light Golden Pendant Light\n$99.98\n\n[button] B01LZ56E8E [button_]\nOre International 31171F-SN 58 in. to 72 in. Mid-Century Adjustable Tripod Silver Floor Lamp\n$161.07\n\n[button] B08H8J47HJ [button_]\nModern 3 Heart Ring Crystal Chandelier LED Ceiling Light Fixture Mini Chrome Chandeliers Pendant Lighting Hanging Lamp for Bedroom Kitchen Hallway Closet (Warm White)\n$49.99\n\n[button] B07VFFWMXJ [button_]\nEDISLIVE 2-Light Vanity Light Mid-Century Modern Starburst Wall Sconce Lamp Sunburst Sconce Gold Lamp for Powder Room Bedroom Bathroom\n$85.99\n",
+      "model_output": "click[b09gxb47sw]",
+      "action": "click[b09gxb47sw]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for height adjustable, mid century crystal chandelier lighting for living room, gold color, size 23.6\"\n[button] Back to Search [button_]\n[button] < Prev [button_]\nsize\n  [button] 4 tiers b [button_]\n  [button] 5 tiers g [button_]\n  [button] 5 tiers n [button_]\n  [button] 6 tiers g [button_]\n  [button] 6 tiers n [button_]\nModern Gold Luxury Crystal Chandelier 21.6'' Pendant Round Chandelier Ceiling Lighting Fixtures for Dining Living Room Foyer Kitchen Island Entryway Hallway 7 Light\nPrice: $468.0\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[back to search]",
+      "action": "click[back to search]",
+      "valid": true
+    },
+    {
+      "observation": "WebShop\nInstruction: \ni am looking for height adjustable, mid century crystal chandelier lighting for living room, gold color, size 23.6\"\n[button] Search [button_]\n",
+      "model_output": "search[height adjustable mid century crystal chandelier lighting gold 23.6\"]",
+      "action": "search[height adjustable mid century crystal chandelier lighting gold 23.6\"]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for height adjustable, mid century crystal chandelier lighting for living room, gold color, size 23.6\"\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B0983BYQ5B [button_]\nAkeelighting Crystal Chandelier Lighting L47\" Rectangle 13 Light Modern Tree Branch Gold Raindrop Chandeliers Dining Room Kitchen Island Chandelier Large Hanging Ceiling Light Fixture\n$1099.0\n\n[button] B07TW2DCKT [button_]\nTZOE Modern Chandeliers,Crystal Chandelier,8 Light Round Pendant Light Width 19 inches Brass Metal + Clear Glass Adjustable Height UL Listed\n$187.77\n\n[button] B09GXB47SW [button_]\nModern Gold Luxury Crystal Chandelier 21.6'' Pendant Round Chandelier Ceiling Lighting Fixtures for Dining Living Room Foyer Kitchen Island Entryway Hallway 7 Light\n$468.0\n\n[button] B09JFK873G [button_]\nDurent Lighting Modern Gold Chandelier, 3-Light Mid-Century Drum Pendant Light Fixture with Fabric Shade for Bedroom, Living Room, Kitchen Island, Dining Room, Foyer, and Hallway\n$139.99\n\n[button] B09M3L8FHL [button_]\nDurent Lighting Modern Black and Gold Chandelier, 3-Light Pendant Light Fixture with Seeded Glass Shades for Dining & Living Room, Bedroom, Kitchen, and Foyer (D18\u201d x 17.5\u201d H)\n$159.99\n\n[button] B081HXT5M6 [button_]\nBAODEN 2 Lights Modern Globe Chandelier Mid Century Pendant Light with White Globe Glass Lampshade Hanging Light Fixture for Dining Kitchen Island Bedroom (Gold)\n$97.25\n\n[button] B07G11WYGT [button_]\nDellemade DD00892 Sputnik Chandelier Mid-Century 12-Light Golden Pendant Light\n$99.98\n\n[button] B01LZ56E8E [button_]\nOre International 31171F-SN 58 in. to 72 in. Mid-Century Adjustable Tripod Silver Floor Lamp\n$161.07\n\n[button] B08H8J47HJ [button_]\nModern 3 Heart Ring Crystal Chandelier LED Ceiling Light Fixture Mini Chrome Chandeliers Pendant Lighting Hanging Lamp for Bedroom Kitchen Hallway Closet (Warm White)\n$49.99\n\n[button] B07VFFWMXJ [button_]\nEDISLIVE 2-Light Vanity Light Mid-Century Modern Starburst Wall Sconce Lamp Sunburst Sconce Gold Lamp for Powder Room Bedroom Bathroom\n$85.99\n",
+      "model_output": "click[b09gxb47sw]",
+      "action": "click[b09gxb47sw]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for height adjustable, mid century crystal chandelier lighting for living room, gold color, size 23.6\"\n[button] Back to Search [button_]\n[button] < Prev [button_]\nsize\n  [button] 4 tiers b [button_]\n  [button] 5 tiers g [button_]\n  [button] 5 tiers n [button_]\n  [button] 6 tiers g [button_]\n  [button] 6 tiers n [button_]\nModern Gold Luxury Crystal Chandelier 21.6'' Pendant Round Chandelier Ceiling Lighting Fixtures for Dining Living Room Foyer Kitchen Island Entryway Hallway 7 Light\nPrice: $468.0\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[back to search]",
+      "action": "click[back to search]",
+      "valid": true
+    }
+  ],
+  "n_steps": 15,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "n_prebuy_blocks": 0,
+  "outcome": "step_limit",
+  "reward": 0.0,
+  "reward_info": {},
+  "purchased_asin": null,
+  "elapsed_s": 9.62,
+  "token_usage": {
+    "prompt_tokens": 350125,
+    "completion_tokens": 910
+  }
+}

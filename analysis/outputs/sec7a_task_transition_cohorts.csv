@@ -1,0 +1,7 @@
+cohort,n_tasks,pct
+Always Solved (all 3),18,34.61538461538461
+Fixed by v2-fix & kept in v3,7,13.461538461538462
+Fixed by v2-fix (v3 regressed),5,9.615384615384617
+Passed base & v2 (v3 regressed),2,3.8461538461538463
+Unlocked by v3 notebook only,6,11.538461538461538
+Unsolved Core (all 3 fail),14,26.923076923076923

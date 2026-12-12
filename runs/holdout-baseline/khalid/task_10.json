@@ -1,0 +1,61 @@
+{
+  "run_id": "holdout-baseline",
+  "runner": "khalid",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 15,
+  "agent": "baseline",
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T03:08:14.422841+00:00",
+  "asin": "B081SGNY71",
+  "instruction_text": "i  need fluoide free toothpaste for fresh breath, and price lower than 30.00 dollars",
+  "n_attributes": 2,
+  "n_options": 0,
+  "min_clicks": 2,
+  "goal_idx": 10,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni  need fluoide free toothpaste for fresh breath, and price lower than 30.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[fluoride free toothpaste fresh breath]",
+      "action": "search[fluoride free toothpaste fresh breath]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni  need fluoide free toothpaste for fresh breath, and price lower than 30.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B01FA7PEQ2 [button_]\nTheraBreath Fresh Breath Dentist Formulated Fluoride Free Toothpaste, Mild Mint, 4 Ounce (Pack of 2)\n$100.0\n\n[button] B01IADXDDE [button_]\nAquafresh Extreme Clean Pure Breath Action, Fresh Mint, 5.6 Ounce, Pack of 5\n$100.0\n\n[button] B0167JUZ7U [button_]\nPure Breath Action Fluoride Toothpaste Fresh Mint 5.6 Ounce (Value Pack of 9)\n$41.94\n\n[button] B09L4PZ3F6 [button_]\n2Pc Toothpaste Sensitive Teeth Whitening with Cavity Protection - Toothpaste for Sensitivity Relief|Fluoride Free,Certified Non Toxic|No Artificial Flavors,Colors for Tooth Remineralization\n$100.0\n\n[button] B081SGNY71 [button_]\nPasta de Dientes blanqueadora Activado Elimina Mal Aliento Manchas Mint Toothpas\n$19.99\n\n[button] B001I6LZ5Y [button_]\nAuromere Ayurvedic Herbal Toothpaste, Fresh Mint - Vegan, Natural, Non GMO, Flouride Free, Gluten Free, with Neem & Peelu (4.16 oz), 1 Pack\n$11.34\n\n[button] B014MZPARQ [button_]\nColg Optic Wht Tp Icy Fre Size 3.5z Colgate Optic White Toothpaste Icy Fresh 3.5z\n$21.95\n\n[button] B09H6L5FHD [button_]\n1/2Pcs Stain Removal Whitening Toothpaste Strong Cleaning Power Natural Stain Remover Fluoride-Free Toothpaste, More Hygienic and Durable Pump Design, Fresh Breath Oral Care (Blueberry Flavor)\n$11.51\n\n[button] B09Q81CVKP [button_]\nRed Seal Strong Mint Toothpaste with Peppermint Oil, Eucalyptus Oil, Anise for Noticeably Fresher Breath \u2013 Fluoride Free, Paraben Free\u2026\n$6.99\n\n[button] B0849R7MY1 [button_]\nToothpaste Tablets (Fresh Mint - Bamboo jar 124 tabs)\n$22.0\n",
+      "model_output": "click[b001i6lz5y]",
+      "action": "click[b001i6lz5y]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni  need fluoide free toothpaste for fresh breath, and price lower than 30.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nAuromere Ayurvedic Herbal Toothpaste, Fresh Mint - Vegan, Natural, Non GMO, Flouride Free, Gluten Free, with Neem & Peelu (4.16 oz), 1 Pack\nPrice: $11.34\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 3,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "n_prebuy_blocks": 0,
+  "outcome": "purchased",
+  "reward": 0.6666666666666666,
+  "reward_info": {
+    "r_type": 1.0,
+    "r_att": 0.5,
+    "w_att": 0.6666666666666666,
+    "query_match": true,
+    "category_match": true,
+    "title_score": 0.1,
+    "r_price": true,
+    "w_price": 0.3333333333333333,
+    "num_attr_matches": 1
+  },
+  "purchased_asin": "B001I6LZ5Y",
+  "elapsed_s": 2.53,
+  "token_usage": {
+    "prompt_tokens": 120672,
+    "completion_tokens": 344
+  }
+}

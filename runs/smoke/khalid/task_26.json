@@ -1,0 +1,117 @@
+{
+  "run_id": "smoke",
+  "runner": "khalid",
+  "model": "FAKE",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 15,
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T01:01:34.707924+00:00",
+  "asin": "B09JBL4FQG",
+  "instruction_text": "i am looking for a camera lens protector for iphone 13 made up of aluminum alloy. also choose pink color, and price lower than 50.00 dollars",
+  "n_attributes": 1,
+  "n_options": 1,
+  "min_clicks": 3,
+  "goal_idx": 26,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni am looking for a camera lens protector for iphone 13 made up of aluminum alloy. also choose pink color, and price lower than 50.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[lenses]",
+      "action": "search[lenses]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for a camera lens protector for iphone 13 made up of aluminum alloy. also choose pink color, and price lower than 50.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B00P9GHHQK [button_]\nSamyang SYDS14M-C VDSLR II 14mm T3.1 Wide-Angle Cine Lens for Canon EF Cameras\n$349.0\n\n[button] B0009M1O9A [button_]\nNikon LC-77 77MM SNAP-ON Front Lens Cap\n$25.0\n\n[button] B0073AC440 [button_]\nFotodiox Lens Mount Adapter with Leica 6-Bit M-Coding - Canon EOS (EF/EF-S) D/SLR Lens to Leica M Mount Rangefinder Camera Body\n$29.95\n\n[button] B006NQ9SVC [button_]\nFotodiox Lens Mount Adapter, Pentax K/PK Lens to Pentax Q-Series Camera, fits Pentax Q Mirrorless Cameras\n$14.95\n\n[button] B07VXQ199Z [button_]\ngazechimp DSLR Camera 48mm Lens to 42mm Accessory Step Down Adapter Ring 48mm-42mm\n$7.98\n\n[button] B01HN1HDTE [button_]\nNikon Prostaff 3S 8x42 Waterproof/Fogproof Binoculars with Case + Harness + Smartphone Adapter + Cleaning Kit\n$156.95\n\n[button] B07Q3ZDXPJ [button_]\nMagicFiber Microfiber Camera Lens Pouches (3 Pack) Ultra Soft Bags with Built-in Cloth for Cleaning and Storing Camera Lenses\n$9.99\n\n[button] B09DPDGYRK [button_]\nJYMYGS VR Headset, Universal Virtual Reality Goggles 3D VR Glasses for IMAX Movies&VR Games, for iPhone 12/11/X/XR, Samsung A71/A50/S20 FE/S10, Xiaomi, Huawei, etc.\n$54.9\n\n[button] B08YQKXLVG [button_]\nStaoptics 15x60 UHD Binoculars,High Power Astronomy Binoculars for Stargazing and Long Distance Bird Watching Hunting-Fully Multi-Broadband Coated Lenses View Clear and Bright,Adapt to Tripod Black\n$159.99\n\n[button] B08ZYQC4PL [button_]\nJYMYGS VR Headsets, 3D Virtual Reality Glasses Headset VR Goggles for 4.0-6.5in iPhone 12/Pro/Max/Mini/11/X/Xs/8/7 & Android Phone, for 3D VR Movies Video Games- Gift for Kids and Adults, N039JL\n$71.51\n",
+      "model_output": "click[b00p9ghhqk]",
+      "action": "click[b00p9ghhqk]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for a camera lens protector for iphone 13 made up of aluminum alloy. also choose pink color, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nstyle\n  [button] canon ef [button_]\n  [button] mft [button_]\n  [button] nikon fx [button_]\n  [button] sony a [button_]\n  [button] sony fe [button_]\nSamyang SYDS14M-C VDSLR II 14mm T3.1 Wide-Angle Cine Lens for Canon EF Cameras\nPrice: $349.0\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[canon ef]",
+      "action": "click[canon ef]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked canon ef.\nInstruction:\ni am looking for a camera lens protector for iphone 13 made up of aluminum alloy. also choose pink color, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nstyle\n  [clicked button] canon ef [clicked button_]\n  [button] mft [button_]\n  [button] nikon fx [button_]\n  [button] sony a [button_]\n  [button] sony fe [button_]\nSamyang SYDS14M-C VDSLR II 14mm T3.1 Wide-Angle Cine Lens for Canon EF Cameras\nPrice: $349.0\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[canon ef]",
+      "action": "click[canon ef]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked canon ef.\nInstruction:\ni am looking for a camera lens protector for iphone 13 made up of aluminum alloy. also choose pink color, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nstyle\n  [clicked button] canon ef [clicked button_]\n  [button] mft [button_]\n  [button] nikon fx [button_]\n  [button] sony a [button_]\n  [button] sony fe [button_]\nSamyang SYDS14M-C VDSLR II 14mm T3.1 Wide-Angle Cine Lens for Canon EF Cameras\nPrice: $349.0\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[canon ef]",
+      "action": "click[canon ef]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked canon ef.\nInstruction:\ni am looking for a camera lens protector for iphone 13 made up of aluminum alloy. also choose pink color, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nstyle\n  [clicked button] canon ef [clicked button_]\n  [button] mft [button_]\n  [button] nikon fx [button_]\n  [button] sony a [button_]\n  [button] sony fe [button_]\nSamyang SYDS14M-C VDSLR II 14mm T3.1 Wide-Angle Cine Lens for Canon EF Cameras\nPrice: $349.0\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[canon ef]",
+      "action": "click[canon ef]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked canon ef.\nInstruction:\ni am looking for a camera lens protector for iphone 13 made up of aluminum alloy. also choose pink color, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nstyle\n  [clicked button] canon ef [clicked button_]\n  [button] mft [button_]\n  [button] nikon fx [button_]\n  [button] sony a [button_]\n  [button] sony fe [button_]\nSamyang SYDS14M-C VDSLR II 14mm T3.1 Wide-Angle Cine Lens for Canon EF Cameras\nPrice: $349.0\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[canon ef]",
+      "action": "click[canon ef]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked canon ef.\nInstruction:\ni am looking for a camera lens protector for iphone 13 made up of aluminum alloy. also choose pink color, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nstyle\n  [clicked button] canon ef [clicked button_]\n  [button] mft [button_]\n  [button] nikon fx [button_]\n  [button] sony a [button_]\n  [button] sony fe [button_]\nSamyang SYDS14M-C VDSLR II 14mm T3.1 Wide-Angle Cine Lens for Canon EF Cameras\nPrice: $349.0\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[canon ef]",
+      "action": "click[canon ef]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked canon ef.\nInstruction:\ni am looking for a camera lens protector for iphone 13 made up of aluminum alloy. also choose pink color, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nstyle\n  [clicked button] canon ef [clicked button_]\n  [button] mft [button_]\n  [button] nikon fx [button_]\n  [button] sony a [button_]\n  [button] sony fe [button_]\nSamyang SYDS14M-C VDSLR II 14mm T3.1 Wide-Angle Cine Lens for Canon EF Cameras\nPrice: $349.0\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[canon ef]",
+      "action": "click[canon ef]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked canon ef.\nInstruction:\ni am looking for a camera lens protector for iphone 13 made up of aluminum alloy. also choose pink color, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nstyle\n  [clicked button] canon ef [clicked button_]\n  [button] mft [button_]\n  [button] nikon fx [button_]\n  [button] sony a [button_]\n  [button] sony fe [button_]\nSamyang SYDS14M-C VDSLR II 14mm T3.1 Wide-Angle Cine Lens for Canon EF Cameras\nPrice: $349.0\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[canon ef]",
+      "action": "click[canon ef]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked canon ef.\nInstruction:\ni am looking for a camera lens protector for iphone 13 made up of aluminum alloy. also choose pink color, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nstyle\n  [clicked button] canon ef [clicked button_]\n  [button] mft [button_]\n  [button] nikon fx [button_]\n  [button] sony a [button_]\n  [button] sony fe [button_]\nSamyang SYDS14M-C VDSLR II 14mm T3.1 Wide-Angle Cine Lens for Canon EF Cameras\nPrice: $349.0\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[canon ef]",
+      "action": "click[canon ef]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked canon ef.\nInstruction:\ni am looking for a camera lens protector for iphone 13 made up of aluminum alloy. also choose pink color, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nstyle\n  [clicked button] canon ef [clicked button_]\n  [button] mft [button_]\n  [button] nikon fx [button_]\n  [button] sony a [button_]\n  [button] sony fe [button_]\nSamyang SYDS14M-C VDSLR II 14mm T3.1 Wide-Angle Cine Lens for Canon EF Cameras\nPrice: $349.0\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[canon ef]",
+      "action": "click[canon ef]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked canon ef.\nInstruction:\ni am looking for a camera lens protector for iphone 13 made up of aluminum alloy. also choose pink color, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nstyle\n  [clicked button] canon ef [clicked button_]\n  [button] mft [button_]\n  [button] nikon fx [button_]\n  [button] sony a [button_]\n  [button] sony fe [button_]\nSamyang SYDS14M-C VDSLR II 14mm T3.1 Wide-Angle Cine Lens for Canon EF Cameras\nPrice: $349.0\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[canon ef]",
+      "action": "click[canon ef]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked canon ef.\nInstruction:\ni am looking for a camera lens protector for iphone 13 made up of aluminum alloy. also choose pink color, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nstyle\n  [clicked button] canon ef [clicked button_]\n  [button] mft [button_]\n  [button] nikon fx [button_]\n  [button] sony a [button_]\n  [button] sony fe [button_]\nSamyang SYDS14M-C VDSLR II 14mm T3.1 Wide-Angle Cine Lens for Canon EF Cameras\nPrice: $349.0\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[canon ef]",
+      "action": "click[canon ef]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked canon ef.\nInstruction:\ni am looking for a camera lens protector for iphone 13 made up of aluminum alloy. also choose pink color, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nstyle\n  [clicked button] canon ef [clicked button_]\n  [button] mft [button_]\n  [button] nikon fx [button_]\n  [button] sony a [button_]\n  [button] sony fe [button_]\nSamyang SYDS14M-C VDSLR II 14mm T3.1 Wide-Angle Cine Lens for Canon EF Cameras\nPrice: $349.0\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[canon ef]",
+      "action": "click[canon ef]",
+      "valid": true
+    }
+  ],
+  "n_steps": 15,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "outcome": "step_limit",
+  "reward": 0.0,
+  "reward_info": {},
+  "purchased_asin": null,
+  "elapsed_s": 5.56
+}

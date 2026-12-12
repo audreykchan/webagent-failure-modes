@@ -1,0 +1,71 @@
+{
+  "run_id": "steps30-baseline",
+  "runner": "khalid",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 30,
+  "agent": "baseline",
+  "env_fixes": [],
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T13:04:27.698989+00:00",
+  "asin": "B073WGFRM1",
+  "instruction_text": "i need a concealer for dark circles that is in the color sassy, and price lower than 60.00 dollars",
+  "n_attributes": 1,
+  "n_options": 1,
+  "min_clicks": 3,
+  "goal_idx": 40,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni need a concealer for dark circles that is in the color sassy, and price lower than 60.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[concealer for dark circles color sassy]",
+      "action": "search[concealer for dark circles color sassy]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a concealer for dark circles that is in the color sassy, and price lower than 60.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B073WGFRM1 [button_]\nBaeBlu Organic Concealer, FULL Coverage Cover Up, 100% Natural, Made in USA, Flawless\n$20.99\n\n[button] B071XHLYWR [button_]\nSKINFOOD Salmon Dark Circle Concealer Cream #2 - Concealer for Dark Circles - Under Eye Concealer for Dark Spots and Wrinkles - Full Coverage Under Eye Concealer - 0.35 Oz/10 g (Salmon Beige)\n$12.0\n\n[button] B08T9KJJPZ [button_]\nAvon Anew Dark Circle Corrector Dual Eye System 2 Phase Care Against Dark Circles 20ml - 0.68 fl.oz\n$8.5\n\n[button] B08YLS39HF [button_]\nEight Saints All In Eye Cream, Natural and Organic Anti Aging Eye Cream to Reduce Puffiness, Wrinkles, and Under Eye Bags, Dark Circle Under Eye Treatment, .5 Ounce\n$44.0\n\n[button] B09K6HKZF1 [button_]\nEye Roller Massager, High Sensitivity Lightweight Portable Roller Face Massager for Beauty Salon for Home\n$100.0\n\n[button] B009TAUN0E [button_]\nSALCOLL COLLAGEN Anti-Aging Eye & Lip Serum - Anti-Wrinkle, Hypoallergenic Face Treatment For Women & Men, Reduces Eye Bags, Dull Skin, Dark Circles, 15 ml\n$49.94\n\n[button] B09PZW88Q6 [button_]\nGMECRPT Wall Mounted Makeup Mirror Wall Mounted with Lights LED Magnifying Makeup Mirror Two-Sided Swivel 360\u00b0 Swivel Extendable Cosmetic Vanity Mirror for Makeup (Rose Gold USB Charging 7X)\n$155.89\n\n[button] B078PB1M5K [button_]\nWintialy 100% Cotton Harem Pants Colorful Summer Hippie Bohemian Boho Smocked Waist Peacock Eye\n$13.89\n\n[button] B01LT9A1QS [button_]\n100% Natural 40oz Coffee Scrub with Scooper, Best Acne, Anti Cellulite and Stretch Mark treatment, Spider Vein Therapy for Varicose Veins & Eczema treatment\n$70.0\n\n[button] B07J2ZG1C5 [button_]\nColortrak 3 Pack Mini Glitter Trio Brush & Bowl Set, Small Brushes with Colorful Feather Bristles, Stackable Color Bowls with Non-Slip Rubber Rings, Easy Handling, Set of 3 Brushes and 3 Bowls\n$13.49\n",
+      "model_output": "click[b073wgfrm1]",
+      "action": "click[b073wgfrm1]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a concealer for dark circles that is in the color sassy, and price lower than 60.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [button] bare naked [button_]\n  [button] caf\u00e9 cream [button_]\n  [button] erase [button_]\n  [button] flawless [button_]\n  [button] fresh [button_]\n  [button] golden sand [button_]\n  [button] mahagany [button_]\n  [button] obscure [button_]\n  [button] pure [button_]\n  [button] sassy [button_]\n  [button] teakwood [button_]\n  [button] truffle [button_]\nBaeBlu Organic Concealer, FULL Coverage Cover Up, 100% Natural, Made in USA, Flawless\nPrice: $20.99\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[sassy]",
+      "action": "click[sassy]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked sassy.\nInstruction:\ni need a concealer for dark circles that is in the color sassy, and price lower than 60.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [button] bare naked [button_]\n  [button] caf\u00e9 cream [button_]\n  [button] erase [button_]\n  [button] flawless [button_]\n  [button] fresh [button_]\n  [button] golden sand [button_]\n  [button] mahagany [button_]\n  [button] obscure [button_]\n  [button] pure [button_]\n  [clicked button] sassy [clicked button_]\n  [button] teakwood [button_]\n  [button] truffle [button_]\nBaeBlu Organic Concealer, FULL Coverage Cover Up, 100% Natural, Made in USA, Flawless\nPrice: $20.99\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 4,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "n_prebuy_blocks": 0,
+  "outcome": "purchased",
+  "reward": 1.0,
+  "reward_info": {
+    "r_type": 1.0,
+    "r_att": 1.0,
+    "w_att": 0.3333333333333333,
+    "query_match": true,
+    "category_match": true,
+    "title_score": 1.0,
+    "r_option": 1.0,
+    "w_option": 0.3333333333333333,
+    "r_price": true,
+    "w_price": 0.3333333333333333,
+    "num_attr_matches": 1,
+    "num_option_matches": 1
+  },
+  "purchased_asin": "B073WGFRM1",
+  "elapsed_s": 3.24,
+  "token_usage": {
+    "prompt_tokens": 1706086,
+    "completion_tokens": 2180
+  }
+}

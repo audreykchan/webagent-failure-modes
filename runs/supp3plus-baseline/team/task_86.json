@@ -1,0 +1,95 @@
+{
+  "run_id": "supp3plus-baseline",
+  "runner": "team",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 30,
+  "agent": "baseline",
+  "env_fixes": [],
+  "ambiguity_bin": null,
+  "started_at": "2026-12-11T18:06:49.490026+00:00",
+  "asin": "B07JFRBHB8",
+  "instruction_text": "i'm looking for a black hair styling product that is made from natural ingredients and easy to use, and price lower than 20.00 dollars",
+  "n_attributes": 3,
+  "n_options": 1,
+  "min_clicks": 3,
+  "goal_idx": 86,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni'm looking for a black hair styling product that is made from natural ingredients and easy to use, and price lower than 20.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[black hair styling product natural ingredients easy to use under 20 dollars]",
+      "action": "search[black hair styling product natural ingredients easy to use under 20 dollars]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a black hair styling product that is made from natural ingredients and easy to use, and price lower than 20.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B09PRNSYHW [button_]\nGibobby Sandals for Women Casual Dressy Summer Beach Sandals Womens Sandals Flip Flops Shoes Studded Flat Strappy Sandals\n$5.33 to $10.41\n\n[button] B005P0T90C [button_]\nNaturtint Permanent Hair Color 6G Dark Golden Blonde (Pack of 1), Ammonia Free, Vegan, Cruelty Free, up to 100% Gray Coverage, Long Lasting Results\n$13.6\n\n[button] B08FMK1ZRN [button_]\nPURC Magical Hair Treatment Mask, Professtional Hair Conditioner, Repair Damaged Hair, Improving Dryness, Smooth and Shiny 120ml\n$10.99\n\n[button] B08CNGJNM3 [button_]\nSHALOM PLACENTA VIALS\n$6.3\n\n[button] B001A6JQ30 [button_]\nPre Wash Hair Treatment | Pre Poo Hair Treatment for Men and Woman | Pre Shampoo for Natural Hair | Conditioning Pre Treatment for Dry Hair | Just Nutritive | 16 Fl Oz\n$32.99\n\n[button] B09SGJQX3H [button_]\nNew Set HV94 Rueanmaihom Organic Indian Marsh Fleabane Leaves Herbal Shampoo Anti SKIN SYRUP Scalp Therapy Set Improve Hair Strength Reduce Shipping By DHL Expedited (Get Free Beauty Gift) By Tumtimshop\n$167.7\n\n[button] B01KFU1WZG [button_]\nGK HAIR Global Keratin Gold Shampoo (8.5 Fl Oz/250ml) Hair Moisturizing Shine and Protection With Argan Oil, Shea Butter, Natural Oils All Hair Types\n$25.9\n\n[button] B081TNJWG7 [button_]\nGarnier Fructis Hydrating Treat Shampoo and Conditioner, 98 Percent Naturally Derived Ingredients, Aloe, Nourish and Hydrate for Normal Hair, 11.8 oz ea\n$17.25\n\n[button] B00474NBBK [button_]\nHi-Country Snack Foods Domestic Meat and Wild Game 22.06 oz. Wisconsin Style Bratwurst Home Made Dinner Style Sausage Spice Kit-No MSG\n$20.99\n\n[button] B00YVD07A0 [button_]\n2 oz Loesch natural Botanical Scalp Activator, scalp treatment that strongly increases oxygenated, nutrient-rich blood flow to the hair follicles, and strengthen hair over time, no Minoxidil hormone.\n$20.25\n",
+      "model_output": "click[b08fmk1zrn]",
+      "action": "click[b08fmk1zrn]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a black hair styling product that is made from natural ingredients and easy to use, and price lower than 20.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nPURC Magical Hair Treatment Mask, Professtional Hair Conditioner, Repair Damaged Hair, Improving Dryness, Smooth and Shiny 120ml\nPrice: $10.99\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[description]",
+      "action": "click[description]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a black hair styling product that is made from natural ingredients and easy to use, and price lower than 20.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nDescription:\u25cf Hair, like skin, needs water and care and nutrition.\u25cf Seasonal changes, air pollution, perm and dyeing, excessive hair blowing and other causes hair damage and malnutrition, will make hair dry, bifurcated, easy to break. At this point, simple shampoo moisturizing can not easily repair hair.\u25cf Using our hair mask products can compensate for the deficiency of hair nutrition. It penetrates into the inner layer of hair, providing strong moisturizing and nourishing.\u25cf This hair care mask can make your hair young and your hair soft, smooth, glossy and easy to care.Capacity:120ml Package:1 bottle\n",
+      "model_output": "click[< prev]",
+      "action": "click[< prev]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a black hair styling product that is made from natural ingredients and easy to use, and price lower than 20.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nPURC Magical Hair Treatment Mask, Professtional Hair Conditioner, Repair Damaged Hair, Improving Dryness, Smooth and Shiny 120ml\nPrice: $10.99\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[features]",
+      "action": "click[features]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a black hair styling product that is made from natural ingredients and easy to use, and price lower than 20.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\n \u3010Natural Plant Ingredients\u3011This deep conditioning conditioner contains natural plant ingredients, penetrated every layer of hair and nursing hair from inside to outside. \n \u3010Repair Damaged Hair\u3011 This hair mask is formulated with advanced molecular technology, deeply penetrated into the hair roots, aimed at and reinforced hair follicles, supplemented hair nutrition, increased cuticle protection, repaired damaged hair, and restored hair health. \n \u3010Hydrating Hair Mask\u3011This is specially formulated for treating dry, damaged and dyed hair, giving hair more water and luster. Apply to wet hair after shampooing for 3 to 5 minutes to get the best results. \n \u3010Professional Hair Care\u3011 Improving hair lice, color protection after dyeing, moisturizing, refreshing oil control, moisturizing, nourishing nutrition, supple, strong and anti-broken hair, thick and fluffy,hydrating, anti-split, further promotes permanent natural hair growth and luster. \n \u3010Professional Care\u3011Professional hair care can be done at home without going to a barber's shop. Deep repair hair mask makes hair soft and silky, easier to manage, repair and strengthen fragile, damaged and overtreated hair, while promoting the natural growth of hair, restore a healthy appearance. \n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": false
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a black hair styling product that is made from natural ingredients and easy to use, and price lower than 20.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\n \u3010Natural Plant Ingredients\u3011This deep conditioning conditioner contains natural plant ingredients, penetrated every layer of hair and nursing hair from inside to outside. \n \u3010Repair Damaged Hair\u3011 This hair mask is formulated with advanced molecular technology, deeply penetrated into the hair roots, aimed at and reinforced hair follicles, supplemented hair nutrition, increased cuticle protection, repaired damaged hair, and restored hair health. \n \u3010Hydrating Hair Mask\u3011This is specially formulated for treating dry, damaged and dyed hair, giving hair more water and luster. Apply to wet hair after shampooing for 3 to 5 minutes to get the best results. \n \u3010Professional Hair Care\u3011 Improving hair lice, color protection after dyeing, moisturizing, refreshing oil control, moisturizing, nourishing nutrition, supple, strong and anti-broken hair, thick and fluffy,hydrating, anti-split, further promotes permanent natural hair growth and luster. \n \u3010Professional Care\u3011Professional hair care can be done at home without going to a barber's shop. Deep repair hair mask makes hair soft and silky, easier to manage, repair and strengthen fragile, damaged and overtreated hair, while promoting the natural growth of hair, restore a healthy appearance. \n",
+      "model_output": "click[< prev]",
+      "action": "click[< prev]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a black hair styling product that is made from natural ingredients and easy to use, and price lower than 20.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nPURC Magical Hair Treatment Mask, Professtional Hair Conditioner, Repair Damaged Hair, Improving Dryness, Smooth and Shiny 120ml\nPrice: $10.99\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 8,
+  "n_invalid": 1,
+  "nav_next_clicks": 0,
+  "n_prebuy_blocks": 0,
+  "outcome": "purchased",
+  "reward": 0.020000000000000004,
+  "reward_info": {
+    "r_type": 0.1,
+    "r_att": 0.0,
+    "w_att": 0.6,
+    "query_match": false,
+    "category_match": true,
+    "title_score": 0.05263157894736842,
+    "r_option": 0.0,
+    "w_option": 0.2,
+    "r_price": true,
+    "w_price": 0.2,
+    "num_attr_matches": 0,
+    "num_option_matches": 0
+  },
+  "purchased_asin": "B08FMK1ZRN",
+  "elapsed_s": 5.64,
+  "token_usage": {
+    "prompt_tokens": 99873,
+    "completion_tokens": 243
+  }
+}

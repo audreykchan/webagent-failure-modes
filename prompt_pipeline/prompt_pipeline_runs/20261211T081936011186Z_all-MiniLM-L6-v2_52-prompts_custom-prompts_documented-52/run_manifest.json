@@ -1,0 +1,15 @@
+{
+  "run_name": "20261211T081936011186Z_all-MiniLM-L6-v2_52-prompts_custom-prompts_documented-52",
+  "selection_mode": "custom-prompts",
+  "source": "sampling/exports/documented-tasks.json",
+  "source_sha256": "0b216154e0e182fccec7468653e80a8c5f6d5b94d54d9455709ef58528a0026a",
+  "count": 52,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "embedding_dimension": 384,
+  "model_files_sha256": {
+    "model.onnx": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452",
+    "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+  },
+  "labeling_model": "gpt-4.1-mini-2025-04-14"
+}

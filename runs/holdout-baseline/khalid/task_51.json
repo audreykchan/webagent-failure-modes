@@ -1,0 +1,94 @@
+{
+  "run_id": "holdout-baseline",
+  "runner": "khalid",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 15,
+  "agent": "baseline",
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T03:11:45.170166+00:00",
+  "asin": "B09927SY88",
+  "instruction_text": "i would like a grey 35\"x20\"x29\" home desk that's easy to clean, and price lower than 100.00 dollars",
+  "n_attributes": 1,
+  "n_options": 1,
+  "min_clicks": 3,
+  "goal_idx": 51,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni would like a grey 35\"x20\"x29\" home desk that's easy to clean, and price lower than 100.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[grey 35\"x20\"x29\" home desk]",
+      "action": "search[grey 35\"x20\"x29\" home desk]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni would like a grey 35\"x20\"x29\" home desk that's easy to clean, and price lower than 100.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B09PBH8CCL [button_]\nStand Up Desk for Small Space Mobile Height Adjustable Desk Home Office Writing Study Stand Up Desk Laptop Notebook Computer Desk Easy to Assembly (Blue)\n$100.0\n\n[button] B08P8LRFZ4 [button_]\nMTFY Cute Faux Fur Desk Chair for Girls Women, Comfy Fluffy Modern Home Office Chair with Wheels, Elegant Swivel Fuzzy Vanity Chair Makeup Arm Chair for Living Room, Bedroom\n$95.99\n\n[button] B07PN5S8DJ [button_]\nMIULEE 3D Decorative Spring Romantic Stereo Chiffon Rose Flower Pillow Cover Solid Square Pillowcase for Sofa Bedroom Car 12x20 Inch 30x50cm Peach Pink Wedding\n$9.49\n\n[button] B09Q96TKPL [button_]\nPUTEARDAT Height Adjustable Standing Desk - Simple Desk with 4 Swivel Wheels Free Movement Lift Adjustable Easy Install for Study Living Room Home Office\n$53.89\n\n[button] B07Y81KMSX [button_]\nBON AUGURE\u00a0L Shaped Desk\u00a0with Shelves, Reversible\u00a0Corner\u00a0Computer Desk, Rustic Wood Home Office Desks (59 Inch, Vintage Oak)\n$249.99\n\n[button] B09F376X9C [button_]\nAIBEN Student Desk with Drawer & Storage Shelves, 54 Inch Home Office Desk Workstation with Bookshelf Study Writing Table Space-Saving Gaming Kids Study Corner Desk for Small Space, Beige\n$100.0\n\n[button] B092ZPX5CY [button_]\nDidebo Geometric Pillow Covers 12x20 Set of 4,Decorative Couch Pillow Cover for Sofa,Linen Cushion Case Home Decoration (12\"x20\", Yellow)\n$13.99\n\n[button] B07BZP98JZ [button_]\nSALLEING Custom Royal Modern Purple and Aqua Colored Dahlia Decorative Pillowcase Pillowslip Throw Pillow Case Cover Zippered One Side Printed 12x16 inch\n$8.89\n\n[button] B08MQF4FV1 [button_]\nWahson Cute Faux Fur Task Chair with Wheels, Comfy Sherpa Fuzzy Swivel Desk Chair Armless, for Adults and Kids, Living Room, Bedroom, Vanity, Home Office, Grey\n$139.99\n\n[button] B091T3BNCG [button_]\nAMOSIC Computer Desk, 58'' L-Shaped Corner Desk with Monitor Stand, L Shaped Gaming Computer Table, Home Office Desk with Storage Shelves, Industrial Style PC Laptop Table, Easy Assembly, Retro Grey\n$89.99\n",
+      "model_output": "click[b091t3bncg]",
+      "action": "click[b091t3bncg]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni would like a grey 35\"x20\"x29\" home desk that's easy to clean, and price lower than 100.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nAMOSIC Computer Desk, 58'' L-Shaped Corner Desk with Monitor Stand, L Shaped Gaming Computer Table, Home Office Desk with Storage Shelves, Industrial Style PC Laptop Table, Easy Assembly, Retro Grey\nPrice: $89.99\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[description]",
+      "action": "click[description]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni would like a grey 35\"x20\"x29\" home desk that's easy to clean, and price lower than 100.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\n",
+      "model_output": "click[< prev]",
+      "action": "click[< prev]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni would like a grey 35\"x20\"x29\" home desk that's easy to clean, and price lower than 100.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nAMOSIC Computer Desk, 58'' L-Shaped Corner Desk with Monitor Stand, L Shaped Gaming Computer Table, Home Office Desk with Storage Shelves, Industrial Style PC Laptop Table, Easy Assembly, Retro Grey\nPrice: $89.99\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[features]",
+      "action": "click[features]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni would like a grey 35\"x20\"x29\" home desk that's easy to clean, and price lower than 100.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\n Reversible L-Shaped Computer Desk: 58.1\" x 44.2\" x 29.1\" dimensions can suit your home or office, can be installed with the longer board placed on either side for more flexible use. It\u2019s also equipped with a practical 7.9\u201d x 15.8\u201d monitor stand, The removable shelf can be installed either on the left or right, large enough for a monitor. \n Solid and Stable Corner Desk: Made of high quality Eco-friendly P2 particle board as the table surface, Moisture-proof, scratch-proof, and easy to clean. Eleven metal brackets are installed at the bottom of the table surface, Make the computer desk have excellent stability, plus the adjustable leveling footpads, make the desktop more solid and quite stable on floor or carpet. \n Applicable Room and Function: Amosic computer desk is the better choice which fits snugly in every corner, providing more space for working, studying, gaming in bedroom room, home office room, and home entertainment center. \n Easy Assembly: Easy following instructions and all pieces are labeled clearly. All tools included. Just 30 minutes needed. \n Helpful Customer Service: We've got you covered anytime you have any issue regarding our product quality or any problem during use. \n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": false
+    },
+    {
+      "observation": "Instruction:\ni would like a grey 35\"x20\"x29\" home desk that's easy to clean, and price lower than 100.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\n Reversible L-Shaped Computer Desk: 58.1\" x 44.2\" x 29.1\" dimensions can suit your home or office, can be installed with the longer board placed on either side for more flexible use. It\u2019s also equipped with a practical 7.9\u201d x 15.8\u201d monitor stand, The removable shelf can be installed either on the left or right, large enough for a monitor. \n Solid and Stable Corner Desk: Made of high quality Eco-friendly P2 particle board as the table surface, Moisture-proof, scratch-proof, and easy to clean. Eleven metal brackets are installed at the bottom of the table surface, Make the computer desk have excellent stability, plus the adjustable leveling footpads, make the desktop more solid and quite stable on floor or carpet. \n Applicable Room and Function: Amosic computer desk is the better choice which fits snugly in every corner, providing more space for working, studying, gaming in bedroom room, home office room, and home entertainment center. \n Easy Assembly: Easy following instructions and all pieces are labeled clearly. All tools included. Just 30 minutes needed. \n Helpful Customer Service: We've got you covered anytime you have any issue regarding our product quality or any problem during use. \n",
+      "model_output": "click[< prev]",
+      "action": "click[< prev]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni would like a grey 35\"x20\"x29\" home desk that's easy to clean, and price lower than 100.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nAMOSIC Computer Desk, 58'' L-Shaped Corner Desk with Monitor Stand, L Shaped Gaming Computer Table, Home Office Desk with Storage Shelves, Industrial Style PC Laptop Table, Easy Assembly, Retro Grey\nPrice: $89.99\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 8,
+  "n_invalid": 1,
+  "nav_next_clicks": 0,
+  "n_prebuy_blocks": 0,
+  "outcome": "purchased",
+  "reward": 0.6666666666666666,
+  "reward_info": {
+    "r_type": 1.0,
+    "r_att": 1.0,
+    "w_att": 0.3333333333333333,
+    "query_match": false,
+    "category_match": true,
+    "title_score": 0.3076923076923077,
+    "r_option": 0.0,
+    "w_option": 0.3333333333333333,
+    "r_price": true,
+    "w_price": 0.3333333333333333,
+    "num_attr_matches": 1,
+    "num_option_matches": 0
+  },
+  "purchased_asin": "B091T3BNCG",
+  "elapsed_s": 4.18,
+  "token_usage": {
+    "prompt_tokens": 438942,
+    "completion_tokens": 737
+  }
+}

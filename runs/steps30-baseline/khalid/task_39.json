@@ -1,0 +1,71 @@
+{
+  "run_id": "steps30-baseline",
+  "runner": "khalid",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 30,
+  "agent": "baseline",
+  "env_fixes": [],
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T13:04:23.450594+00:00",
+  "asin": "B09PY89B1S",
+  "instruction_text": "show me an one organic hair growth serum roller set for all hair types, and price lower than 60.00 dollars",
+  "n_attributes": 1,
+  "n_options": 1,
+  "min_clicks": 3,
+  "goal_idx": 39,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \nshow me an one organic hair growth serum roller set for all hair types, and price lower than 60.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[organic hair growth serum roller set]",
+      "action": "search[organic hair growth serum roller set]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\nshow me an one organic hair growth serum roller set for all hair types, and price lower than 60.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B09PY89B1S [button_]\nUpgraded Version Regrowth Organic Hair Serum Roller Set, Biotin Hair Growth Serum,Triple Roll-On Massager Hair Growth Essence,for Men Women of All Hair Types (5PCS)\n$21.99\n\n[button] B09QWD5N9R [button_]\nYunHa Hair Growth Serum - 30ml Hair Loss Prevention Oil Beard Growth Oil with Beard Growth Roller Hair Regrowth Oil for Men & Women, Hair Growth Oil for Thinning Hair, Thickening & Regrowth\n$10.21\n\n[button] B08JSR27CP [button_]\nCastor Oil by CC Brow 0.5 fl oz - Organic Jojoba Oil, Amla Oil, Mix Of Oils, Stimulate Eyebrow Growth, Brow Serum, Eyebrow Treatment\n$6.43\n\n[button] B08ZYYS637 [button_]\nBR\u00dcUN HS - Control Hair and Scalp Ampoule Serum \u2013 Micro Needling Korean Serum Booster Meso For Hair Growth Use with and without Derma Pen Microneedling Skin Care Serum 1.18 fl.oz\n$32.0\n\n[button] B09H7H47VB [button_]\nHair Growth Serum, Hair Loss Prevention Treatment Hair Skin Care Serum for Men and Women All Hair Types 30ml\n$8.59\n\n[button] B08SHZ71F4 [button_]\nLumanere Hair Growth Serum Hair Growth Oil with Biotin 2 Pack \u2013 Natural Hair Growth Accelerator for Stronger, Thicker, Longer Hair for Men and Women 1.7 Oz\n$100.0\n\n[button] B09SZFKPC8 [button_]\nNew Set KY46 Set Tip HOM-NIN Organic Natural Shampoo 550ml OTOP Product Siriraj Mild Shampoo 200ml Reduce Hair Loss Nourish Strengthen Shipping By DHL Expedited (Get Free Beauty Gift) By Tumtimshop\n$116.99\n\n[button] B07TMK8TPM [button_]\nElon Complete Hair Care Kit for Early Hair Loss \u2013 Scalp Cleaner & Leave-In Treatment + R3 Extra Strength Hair Growth Supplement for - Suitable for All Hair Types \u2013 Paraben Free & Sulfate Free\n$61.99\n\n[button] B092VCYBT9 [button_]\nCastor Oil (2oz) Organic, Extra Strength, Serum for Eyelashes, Eyebrows, Hair Growth - 100% Pure, Hexane-Free Cold-Pressed - Natural Conditioner, Laxative for Men & Women. FREE Eyelash wand tube\n$8.25\n\n[button] B08L6LBCNX [button_]\n7X Rapid Growth Hair Treatment 7 Day Hair Growth Serum Essence Oil Regrow, with Natural Vitamin Rich Treatm, for Fuller Healthier Hair, Prevent Hair Loss and Thinn\uff083Pack\uff09\n$9.99\n",
+      "model_output": "click[b09py89b1s]",
+      "action": "click[b09py89b1s]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\nshow me an one organic hair growth serum roller set for all hair types, and price lower than 60.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nsize\n  [button] 1pcs [button_]\n  [button] 3pcs [button_]\n  [button] 5pcs [button_]\nUpgraded Version Regrowth Organic Hair Serum Roller Set, Biotin Hair Growth Serum,Triple Roll-On Massager Hair Growth Essence,for Men Women of All Hair Types (5PCS)\nPrice: $21.99\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[5pcs]",
+      "action": "click[5pcs]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked 5pcs.\nInstruction:\nshow me an one organic hair growth serum roller set for all hair types, and price lower than 60.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nsize\n  [button] 1pcs [button_]\n  [button] 3pcs [button_]\n  [clicked button] 5pcs [clicked button_]\nUpgraded Version Regrowth Organic Hair Serum Roller Set, Biotin Hair Growth Serum,Triple Roll-On Massager Hair Growth Essence,for Men Women of All Hair Types (5PCS)\nPrice: $21.99\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 4,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "n_prebuy_blocks": 0,
+  "outcome": "purchased",
+  "reward": 0.6666666666666666,
+  "reward_info": {
+    "r_type": 1.0,
+    "r_att": 1.0,
+    "w_att": 0.3333333333333333,
+    "query_match": true,
+    "category_match": true,
+    "title_score": 0.7727272727272727,
+    "r_option": 0.0,
+    "w_option": 0.3333333333333333,
+    "r_price": true,
+    "w_price": 0.3333333333333333,
+    "num_attr_matches": 1,
+    "num_option_matches": 0
+  },
+  "purchased_asin": "B09PY89B1S",
+  "elapsed_s": 4.25,
+  "token_usage": {
+    "prompt_tokens": 1701137,
+    "completion_tokens": 2153
+  }
+}

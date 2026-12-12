@@ -26,7 +26,11 @@ from agent.prompt import (  # noqa: E402
     extract_action,
     format_actions,
 )
+from agent import prompt_v2  # noqa: E402
+from agent import prompt_v3  # noqa: E402
 from agent.models import OpenAIModel, FakeModel  # noqa: E402
+
+AGENTS = ("baseline", "v2", "v3")
 
 
 # --------------------------------------------------------------------------- #
@@ -154,7 +158,7 @@ def is_valid(action, available):
 # --------------------------------------------------------------------------- #
 # One episode
 # --------------------------------------------------------------------------- #
-def run_episode(env, model, goal_idx, max_steps, is_fake):
+def run_episode(env, model, goal_idx, max_steps, is_fake, agent="baseline"):
     # Reused sessions keep old results; clear before reset. Keys are strings
     # internally, but pop both to be safe.
     for k in (goal_idx, str(goal_idx)):
@@ -164,16 +168,51 @@ def run_episode(env, model, goal_idx, max_steps, is_fake):
     goal = env.server.user_sessions[env.session]["goal"]
     instruction = goal["instruction_text"]
 
-    messages = [{"role": "system", "content": SYSTEM_PROMPT}]
+    v2 = agent == "v2"
+    v3 = agent == "v3"
+    system = (prompt_v3.SYSTEM_PROMPT if v3 else
+              prompt_v2.SYSTEM_PROMPT if v2 else SYSTEM_PROMPT)
+    parse = prompt_v2.extract_action if (v2 or v3) else extract_action
+    notebook = prompt_v3.Notebook()
+    verify_asin = None   # v3: product whose Buy Now is held for an evidence check
+    verified = set()     # v3: products already checked once (never twice)
+    checks = []          # v3: parsed evidence checks, for the log
+    messages = [{"role": "system", "content": system}]
+    history = []  # executed actions, lowercased (v2 loop hints)
+    pending_hint = None  # v2: pre-buy guard message for the next turn
+    guarded = set()      # v2: pages already guarded once (never block twice)
+    n_blocked = 0
     steps = []
     outcome = "step_limit"
     reward = 0.0
     purchased_asin = None
     nav_next = 0  # count of `next >` clicks actually used
 
-    for _ in range(max_steps):
+    for step_no in range(1, max_steps + 1):
         available = env.get_available_actions()
-        user_msg = build_user_message(instruction, obs, available)
+        hint = None
+        if v3 and verify_asin:
+            user_msg = prompt_v3.build_verify_message(
+                instruction, obs, available, step_no, max_steps, notebook,
+                verify_asin)
+        elif v3:
+            last = steps[-1] if steps else None
+            last_invalid = (last["action"] or "(unparseable reply)") if (
+                last and not last["valid"] and not last.get("held_for_check")
+                and not last.get("evidence_check") and not last.get("blocked")) else None
+            hint = pending_hint or prompt_v3.loop_hint(
+                history, available, step_no, max_steps, notebook, last_invalid)
+            pending_hint = None
+            user_msg = prompt_v3.build_user_message(
+                instruction, obs, available, step_no, max_steps, notebook, hint)
+        elif v2:
+            hint = pending_hint or prompt_v2.loop_hint(
+                history, available, step_no, max_steps)
+            pending_hint = None
+            user_msg = prompt_v2.build_user_message(
+                instruction, obs, available, step_no, max_steps, hint)
+        else:
+            user_msg = build_user_message(instruction, obs, available)
         messages.append({"role": "user", "content": user_msg})
 
         if is_fake:
@@ -182,7 +221,7 @@ def run_episode(env, model, goal_idx, max_steps, is_fake):
             raw = model.act(messages, goal=goal)
         messages.append({"role": "assistant", "content": raw})
 
-        action = extract_action(raw)
+        action = parse(raw)
         valid = is_valid(action, available)
         if action and action.lower().startswith("click[next >"):
             nav_next += 1
@@ -192,14 +231,60 @@ def run_episode(env, model, goal_idx, max_steps, is_fake):
             "model_output": raw,
             "action": action,
             "valid": valid,
+            **({"hint": hint} if hint else {}),
         })
+
+        if v3 and verify_asin:
+            check = prompt_v3.parse_check(raw)
+            notebook.set_check(verify_asin, check)
+            steps[-1]["evidence_check"] = check
+            checks.append({"asin": verify_asin, **check})
+            verify_asin = None
+            bad = prompt_v3.false_option_citations(check, obs)
+            if bad and action and action.lower() == "click[buy now]":
+                note = ("Not purchased: you marked " + ", ".join(f'"{b}"' for b in bad)
+                        + " as VERIFIED, but that option button is not selected "
+                        "([button], not [clicked button]). Click it first, then Buy Now.")
+                steps[-1]["blocked"] = note
+                pending_hint = note
+                n_blocked += 1
+                continue
 
         if action is None:
             # Nothing parseable; still advance a step so we don't loop forever.
             # Feed an unchanged observation on the next turn.
             continue
 
+        if v2 and action.lower() == "click[buy now]" and obs not in guarded:
+            warn = prompt_v2.prebuy_check(obs, instruction)
+            if warn:
+                # Not sent to the env: costs one step, page stays the same.
+                guarded.add(obs)
+                steps[-1]["blocked"] = warn
+                pending_hint = warn
+                n_blocked += 1
+                continue
+
+        if v3 and action.lower() == "click[buy now]":
+            cur = env.server.user_sessions[env.session].get("asin")
+            needs = cur and valid and max_steps - step_no > 2 and len(checks) < 3 and (
+                cur not in verified
+                or (prompt_v3.unselected_groups(obs) and (cur, obs) not in verified))
+            if needs:
+                verified.add((cur, obs))
+                # Hold the purchase: next turn is the evidence check.
+                verified.add(cur)
+                verify_asin = cur
+                steps[-1]["held_for_check"] = cur
+                continue
+
+        history.append(action.lower())
         obs, reward, done, _ = env.step(action)
+        if v3 and not done and "buy now" in [
+                c.lower() for c in env.get_available_actions()["clickables"]]:
+            cur = env.server.user_sessions[env.session].get("asin")
+            prod = env.server.product_item_dict.get(cur, {}) if cur else {}
+            notebook.record(cur, prod, obs)
         if done:
             outcome = "purchased"
             purchased_asin = env.server.user_sessions[env.session].get("asin")
@@ -212,6 +297,9 @@ def run_episode(env, model, goal_idx, max_steps, is_fake):
         "n_steps": len(steps),
         "n_invalid": sum(1 for s in steps if not s["valid"]),
         "nav_next_clicks": nav_next,
+        "n_prebuy_blocks": n_blocked,
+        **({"notebook": notebook.as_log(), "evidence_checks": checks,
+            "n_listings_opened": len(notebook.entries)} if v3 else {}),
         "outcome": outcome,
         "reward": reward,
         "reward_info": reward_components(env) if outcome == "purchased" else {},
@@ -248,6 +336,17 @@ def main():
     # Overrides (otherwise taken from config)
     ap.add_argument("--model", default=None)
     ap.add_argument("--max-steps", type=int, default=None)
+    ap.add_argument("--agent", choices=AGENTS, default="baseline",
+                    help="Agent variant. 'baseline' = run1 prompt; 'v2' = "
+                         "verify-first prompt with step budget + loop hints "
+                         "(agent/prompt_v2.py); 'v3' = compare-before-buy with "
+                         "listing notebook + evidence check (agent/prompt_v3.py). "
+                         "Use a new run_id per variant.")
+    ap.add_argument("--env-fix", action="append", default=[],
+                    help="Opt-in env bug fix (repeatable). 'option-display': "
+                         "show selected options whose names contain \" or "
+                         "non-ASCII as [clicked button] (agent/env_fixes.py). "
+                         "Changes observations: use a new run_id.")
     ap.add_argument("--fake-model", action="store_true",
                     help="Use the free scripted policy (no API key, no cost).")
     ap.add_argument("--overwrite", action="store_true",
@@ -271,6 +370,8 @@ def main():
         human_goals=cfg["human_goals"],
         num_products=cfg["num_products"],
     )
+    from agent import env_fixes
+    applied_fixes = env_fixes.apply(env, args.env_fix)
 
     task_ids = resolve_task_ids(env, args)
     manifest_map = load_manifest_map(args.manifest)
@@ -292,7 +393,7 @@ def main():
 
     print(f"[{args.runner}] run_id={args.run_id} model="
           f"{'FAKE' if args.fake_model else model_name} "
-          f"tasks={task_ids} max_steps={max_steps} out={out_dir}")
+          f"agent={args.agent} env_fixes={applied_fixes} tasks={task_ids} max_steps={max_steps} out={out_dir}")
 
     for goal_idx in task_ids:
         out_path = os.path.join(out_dir, f"task_{goal_idx}.json")
@@ -311,13 +412,16 @@ def main():
             seed=seed,
             observation_mode=cfg["observation_mode"],
             max_steps=max_steps,
+            agent=args.agent,
+            env_fixes=applied_fixes,
             ambiguity_bin=(entry or {}).get("ambiguity_bin"),
             started_at=datetime.now(timezone.utc).isoformat(),
         )
 
         t0 = time.time()
         try:
-            record = run_episode(env, model, goal_idx, max_steps, args.fake_model)
+            record = run_episode(env, model, goal_idx, max_steps,
+                                 args.fake_model, args.agent)
             if entry and "instruction_text" in entry:
                 if record["instruction_text"] != entry["instruction_text"]:
                     raise RuntimeError(

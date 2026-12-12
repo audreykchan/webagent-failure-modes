@@ -1,0 +1,70 @@
+{
+  "run_id": "holdout-baseline",
+  "runner": "khalid",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 15,
+  "agent": "baseline",
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T03:08:57.376297+00:00",
+  "asin": "B09RV2KXB4",
+  "instruction_text": "i want to buy long sleeve daily wear clothing of 95% cotton, 5% polyester particularly in black color, and price lower than 120.00 dollars",
+  "n_attributes": 2,
+  "n_options": 2,
+  "min_clicks": 4,
+  "goal_idx": 20,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni want to buy long sleeve daily wear clothing of 95% cotton, 5% polyester particularly in black color, and price lower than 120.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[long sleeve daily wear clothing 95% cotton 5% polyester black]",
+      "action": "search[long sleeve daily wear clothing 95% cotton 5% polyester black]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni want to buy long sleeve daily wear clothing of 95% cotton, 5% polyester particularly in black color, and price lower than 120.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B09RV2KXB4 [button_]\nWomen's Faux Wool Thin Coat Elegant Lapel Trench Jacket Ladies Warm Slim Long Overcoat Classic All Match Outwear\n$31.99 to $117.99\n\n[button] B09QSYKPJ2 [button_]\nNUCCBBlY Women's Sleeveless Satin Pajamas Set Silk Lace Sleepwear Nightwear Shorts Lingerie 2 Piece Pajama Lounge Sets\n$5.22 to $6.78\n\n[button] B09J4MZP1J [button_]\nXXBR Button V Neck Tops for Mens, Fall Front Placket Button-up Long Sleeve Loose Slim Fit Solid Color Workout Tee Shirt\n$8.98 to $11.99\n\n[button] B09CTH74N5 [button_]\nBEIBEIA Women Casual Patchwork Hooded Sweatshirt Plus Coat Fall Winter Warm Wool Leopard Pocket Cotton Sweater Top Coat\n$8.09 to $14.19\n\n[button] B09BB31XVS [button_]\nBEIBEIA Men's Cotton Linen Shirts Short Sleeve Summer Button Down Hawaiian Shirt Vintage Floral Leaves Casual Beach Tops\n$4.98 to $8.99\n\n[button] B09FLF67TG [button_]\nWomen's Plus Size Fuzzy Hooded Jacket Coat Autumn Winter Solid Color Sherpa Coats Open Stitch Batwing Sleeve Trench\n$30.99 to $46.99\n\n[button] B09M63B87V [button_]\nYALFJV Women Long Sleeve Crew Neck Side Button T Shirts Tunic Dress Loose Asymmetric Hem Tunic Pullover to Wear with Leggings\n$10.71 to $18.34\n\n[button] B08MQHQBCC [button_]\nJHDESSLY Unisex Hoodie Sweatshirt Dreamwastaken Dream Smile Merch Men Women Fashion Harajuku Tracksuit Pullover\n$16.99 to $17.98\n\n[button] B09PLHBW6B [button_]\nGIJK Womens Yoga Workout Tank Tops-Open Back Fitness Running Activewear Workout Exercising Shirts Casual Loose Sweatshirts\n$3.69 to $4.62\n\n[button] B09QQHBRKG [button_]\nYUNDAN Mens Short Sleeve T-Shirt and Shorts Set 2 Piece Tracksuit Summer Beach Hawaiian Print Outfits Sweatsuit Tracksuit\n$19.99\n",
+      "model_output": "click[b09m63b87v]",
+      "action": "click[b09m63b87v]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni want to buy long sleeve daily wear clothing of 95% cotton, 5% polyester particularly in black color, and price lower than 120.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [button] xnj-tshirt324-beige [button_]\n  [button] xnj-tshirt325-black [button_]\n  [button] xnj-tshirt326-blue [button_]\n  [button] xnj-tshirt327-green [button_]\n  [button] xnj-tshirt328-red [button_]\n  [button] xnj-tshirt329-black [button_]\n  [button] xnj-tshirt330-blue [button_]\n  [button] xnj-tshirt331-green [button_]\n  [button] xnj-tshirt332-wine [button_]\n  [button] xnj-tshirt333-black [button_]\n  [button] xnj-tshirt334-gray [button_]\n  [button] xnj-tshirt335-navy [button_]\n  [button] xnj-tshirt336-black [button_]\n  [button] xnj-tshirt337-wine [button_]\n  [button] xnj-tshirt338-white [button_]\n  [button] xnj-tshirt339-black [button_]\n  [button] xnj-tshirt340-wine [button_]\n  [button] xnj-tshirt341-white [button_]\n  [button] xnj-tshirt342-black [button_]\n  [button] xnj-tshirt343-wine [button_]\n  [button] xnj-tshirt344-white [button_]\n  [button] xnj-tshirt345-black [button_]\n  [button] xnj-tshirt346-wine [button_]\n  [button] xnj-tshirt347-white [button_]\n  [button] xnj-tshirt348-black [button_]\n  [button] xnj-tshirt349-wine [button_]\n  [button] xnj-tshirt350-white [button_]\nsize\n  [button] small [button_]\n  [button] medium [button_]\n  [button] large [button_]\n  [button] x-large [button_]\n  [button] xx-large [button_]\nYALFJV Women Long Sleeve Crew Neck Side Button T Shirts Tunic Dress Loose Asymmetric Hem Tunic Pullover to Wear with Leggings\nPrice: $10.71 to $18.34\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[xnj-tshirt325-black]",
+      "action": "click[xnj-tshirt325-black]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked xnj-tshirt325-black.\nInstruction:\ni want to buy long sleeve daily wear clothing of 95% cotton, 5% polyester particularly in black color, and price lower than 120.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [button] xnj-tshirt324-beige [button_]\n  [clicked button] xnj-tshirt325-black [clicked button_]\n  [button] xnj-tshirt326-blue [button_]\n  [button] xnj-tshirt327-green [button_]\n  [button] xnj-tshirt328-red [button_]\n  [button] xnj-tshirt329-black [button_]\n  [button] xnj-tshirt330-blue [button_]\n  [button] xnj-tshirt331-green [button_]\n  [button] xnj-tshirt332-wine [button_]\n  [button] xnj-tshirt333-black [button_]\n  [button] xnj-tshirt334-gray [button_]\n  [button] xnj-tshirt335-navy [button_]\n  [button] xnj-tshirt336-black [button_]\n  [button] xnj-tshirt337-wine [button_]\n  [button] xnj-tshirt338-white [button_]\n  [button] xnj-tshirt339-black [button_]\n  [button] xnj-tshirt340-wine [button_]\n  [button] xnj-tshirt341-white [button_]\n  [button] xnj-tshirt342-black [button_]\n  [button] xnj-tshirt343-wine [button_]\n  [button] xnj-tshirt344-white [button_]\n  [button] xnj-tshirt345-black [button_]\n  [button] xnj-tshirt346-wine [button_]\n  [button] xnj-tshirt347-white [button_]\n  [button] xnj-tshirt348-black [button_]\n  [button] xnj-tshirt349-wine [button_]\n  [button] xnj-tshirt350-white [button_]\nsize\n  [button] small [button_]\n  [button] medium [button_]\n  [button] large [button_]\n  [button] x-large [button_]\n  [button] xx-large [button_]\nYALFJV Women Long Sleeve Crew Neck Side Button T Shirts Tunic Dress Loose Asymmetric Hem Tunic Pullover to Wear with Leggings\nPrice: $10.71 to $18.34\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 4,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "n_prebuy_blocks": 0,
+  "outcome": "purchased",
+  "reward": 0.4,
+  "reward_info": {
+    "r_type": 0.5,
+    "r_att": 1.0,
+    "w_att": 0.4,
+    "query_match": false,
+    "category_match": false,
+    "title_score": 0.11764705882352941,
+    "r_option": 0.5,
+    "w_option": 0.4,
+    "r_price": true,
+    "w_price": 0.2,
+    "num_attr_matches": 2,
+    "num_option_matches": 1
+  },
+  "purchased_asin": "B09M63B87V",
+  "elapsed_s": 3.6,
+  "token_usage": {
+    "prompt_tokens": 302910,
+    "completion_tokens": 765
+  }
+}

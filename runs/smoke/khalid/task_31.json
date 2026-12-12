@@ -1,0 +1,55 @@
+{
+  "run_id": "smoke",
+  "runner": "khalid",
+  "model": "FAKE",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 15,
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T01:01:53.027470+00:00",
+  "asin": "B07FYPSNH8",
+  "instruction_text": "i am looking for a gluten free, 100% vegan plant based protein shake that is soy-free, and price lower than 50.00 dollars",
+  "n_attributes": 1,
+  "n_options": 0,
+  "min_clicks": 2,
+  "goal_idx": 31,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni am looking for a gluten free, 100% vegan plant based protein shake that is soy-free, and price lower than 50.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[beverages]",
+      "action": "search[beverages]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for a gluten free, 100% vegan plant based protein shake that is soy-free, and price lower than 50.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 38)\n[button] Next > [button_]\n\n[button] B07P8JSRC6 [button_]\nBavaria Holland Original Malt Beverage \" Non Alcoholic \" Drink - Pack of 6 Glass Bottles 330ML\n$29.99\n\n[button] B00PLUHFE8 [button_]\nStar Fruit Type, Natural Flavor Blend - 4 fl. oz. bottle\n$12.94\n\n[button] B088KXR2ZZ [button_]\nLakewood, Juice Pineapple Ginger Organic, 32 Fl Oz\n$100.0\n\n[button] B0121IVA5W [button_]\nBelvoir, Beverage Sparkling Elderflower Rose organic, 8.4 Fl Oz\n$100.0\n\n[button] B00V2LMXGK [button_]\nMaxwell House Orange Flavored Cafe Style Instant Beverage Mix, 9.3 Ounce -- 8 per case.\n$45.5\n\n[button] B08DTJCR5M [button_]\nYARUMI 20 Pack Cute Lipgloss Empty Refillable Tubes,8ml Beverage Bottle-Shaped Lip Gloss Containers with Applicator,Cosmetic Reusable Lipstick Sample Vials Lip Glaze Clear Bottle with Rubber Stopper\n$14.99\n\n[button] B08T6ZCT14 [button_]\nLasco Soy Food Drink 400 grams, Available in 5 flavors (Vanilla, Strawberry, Chocolate, Almond, Creamy malt) (Vanilla)\n$19.98\n\n[button] B01LY9C00F [button_]\nColor Coded Drink Shield and Soda Protector for Family, 12Pk Fun Colored Plastic Tab Openers for Pop, Beer or Soda Cans. Beverage Barricade Anti-Bug Shields Protect Cold Drinks from Bees at Picnics\n$15.23\n\n[button] B004PD3K46 [button_]\nFLAVIA DOVE Hot Chocolate, 18-Count Fresh Packs (Pack of 4)\n$100.0\n\n[button] B07VYZMZZX [button_]\nDaVinci Gourmet Sugar Free Banana Syrup, 750 mL Plastic Bottle\n$12.29\n",
+      "model_output": "click[b07p8jsrc6]",
+      "action": "click[b07p8jsrc6]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for a gluten free, 100% vegan plant based protein shake that is soy-free, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nBavaria Holland Original Malt Beverage \" Non Alcoholic \" Drink - Pack of 6 Glass Bottles 330ML\nPrice: $29.99\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 3,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "outcome": "purchased",
+  "reward": 0.0,
+  "reward_info": {
+    "r_type": 0.0,
+    "r_att": 0.0,
+    "w_att": 0.5,
+    "query_match": false,
+    "category_match": true,
+    "title_score": 0.0,
+    "r_price": true,
+    "w_price": 0.5,
+    "num_attr_matches": 0
+  },
+  "purchased_asin": "B07P8JSRC6",
+  "elapsed_s": 1.11
+}

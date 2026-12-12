@@ -1,0 +1,86 @@
+{
+  "run_id": "run1",
+  "runner": "khalid",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 15,
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T01:15:02.709801+00:00",
+  "asin": "B077S9R9KT",
+  "instruction_text": "i need a variety pack of gmo-free, low carb dessert syrups, and price lower than 30.00 dollars",
+  "n_attributes": 2,
+  "n_options": 1,
+  "min_clicks": 3,
+  "goal_idx": 38,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni need a variety pack of gmo-free, low carb dessert syrups, and price lower than 30.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[variety pack gmo-free low carb dessert syrups]",
+      "action": "search[variety pack gmo-free low carb dessert syrups]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a variety pack of gmo-free, low carb dessert syrups, and price lower than 30.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B077S9R9KT [button_]\nChocZero's Caramel Syrup. Sugar free, Low Carb, No preservatives. Thick and Rich. Sugar Alcohol free, Gluten Free, Dessert and Breakfast Topping. 1 Bottle(12oz)\n$9.75\n\n[button] B078WJSTVJ [button_]\nJulian Bakery Paleo Thin Bread | Almond, Coconut and Seed Medley Variety Pack | Gluten-Free | Grain-Free | Low Carb | 3 Pack\n$39.99\n\n[button] B09BRHFMCT [button_]\nLivlo Keto Nut Granola Cereal - 1g Net Carbs - Grain Free & Gluten Free - Keto Friendly Low Carb Healthy Snack - Paleo & Diabetic Friendly Food - Variety Pack Bundle\n$37.99\n\n[button] B083NPZS8T [button_]\nSuperFat Cookies Keto Snack Low Carb Food Cookies- Chocolate Chip 3 Pack - Gluten Free Dessert Sweets with No Sugar Added for Paleo Healthy Diabetic Diets\n$17.99\n\n[button] B07HYF111T [button_]\nKETO BARS : The Original High Fat, Low Carb, Ketogenic Bar. Gluten Free, Vegan, Homemade with simple ingredients. [Chocolate Peanut Butter, 10 Pack]\n$29.95\n\n[button] B00WFDKDIO [button_]\nNature's Bakery Gluten Free Fig Bars, Raspberry, Real Fruit, Vegan, Non-GMO, Snack bar, 1 box with 6 twin packs (6 twin packs)\n$2.99\n\n[button] B08TTL4WB3 [button_]\nThe Great Low Carb Bread Company Variety sampler pack- Shells pasta, Elbows pasta, Spaghetti pasta, Rice pasta(Orzo)\n$29.99\n\n[button] B000I612BC [button_]\nOregon Fruit Gooseberries, Light Syrup, 15 oz (Pack of 8)\n$47.0\n\n[button] B09J95YYC3 [button_]\nThe WagBar Variety Trial 4-Pack, 100% American Wagyu Beef, High Protein, Low Carb, Low Fat, Diet Friendly, NO Antibiotics, NO Added Hormones, NO Nitrates, 1.35oz/bar and only 90 Calories (Teriyaki, 1.35 Ounce (Pack of 4))\n$13.95\n\n[button] B01M669P8D [button_]\nWipala Crunchy Pineapple Protein Bars Healthy Snack Energy Bar Quinoa and Andean Lupin Snack Bars, Sugar Free, Vegan, Nut Free, Gluten Free, and Non-GMO | 12 Bars Pack (Pineapple)\n$17.99\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a variety pack of gmo-free, low carb dessert syrups, and price lower than 30.00 dollars\n[button] Back to Search [button_]\nPage 2 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B07VYZMZZX [button_]\nDaVinci Gourmet Sugar Free Banana Syrup, 750 mL Plastic Bottle\n$12.29\n\n[button] B09231S512 [button_]\nBestMed - High Protein Snack Bar - Low-Carb, 10g Protein, Low Sugar, Low Calorie, Weight Loss (Chocolate Mint, 2 Box - 14 Count)\n$22.99\n\n[button] B01M99MQJ6 [button_]\nMontana Chokecherry Jelly Dessert Breakfast - Essentials 9 oz Fruit Grown & Hand Picked in the Wild from Bounty Foods - Gluten-Free Non-GMO for Toppings - Fillings - Craft Bread (Chk Jly 9oz)\n$16.99\n\n[button] B01HGADMEM [button_]\nNewtons Fat Free Soft & Fruit Chewy Fig Cookies, 12 - 10 oz Packs\n$32.76\n\n[button] B08P28NXH3 [button_]\nSchoolyard Snacks Low Carb Keto Cheese Puffs - Cheddar Cheese - High Protein - All Natural - Gluten & Grain-Free - Healthy Chips - Low Calorie Food - 12 Pack Single Serve Bags - 100 Calories\n$25.49\n\n[button] B01LF71A2I [button_]\nNewtons Soft & Fruit Chewy Triple Berry Fruit Cookies, 10 oz Pack\n$100.0\n\n[button] B09CT2ZLFH [button_]\nBeast Energy Cookie, Protein Cookie - Contain 180mg of Caffeine & 10g of Protein, Healthy Cookies, Dairy-Free, Soy-Free, Egg-Free, Non-GMO - Variety Pack, 3 Ounce Cookie (Pack of 12)\n$17.99\n\n[button] B09B2X1MG6 [button_]\nThree Farmers \u2013 Roasted Fava Beans 3-Pack | Zesty Cheddar Flavour | 3 Pack \u2013 140g | Gluten-Free | Vegan | Kosher | Plant Protein | High Fibre | Low Fat | Non-GMO Certified (Zesty Cheddar)\n$17.0\n\n[button] B093ZNDHWY [button_]\nCauli Crunch Plant Based Cauliflower Crumbs, 3-PACK (3x6 oz), Gluten Free, Non-GMO, Bread-Free Crumbs, Kosher (Original - 3 Pack)\n$31.23\n\n[button] B08HSHH91J [button_]\nSt. Claire's Organic Herbal Pastilles, (Cinnamon, 1.5 Ounce Tin, Bundle of 3) | Gluten-Free, Vegan, GMO-Free, Plant-based, Allergen-Free | Made in the USA in a Dedicated Allergen-Free Facility\n$11.07\n",
+      "model_output": "click[< prev]",
+      "action": "click[< prev]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a variety pack of gmo-free, low carb dessert syrups, and price lower than 30.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B077S9R9KT [button_]\nChocZero's Caramel Syrup. Sugar free, Low Carb, No preservatives. Thick and Rich. Sugar Alcohol free, Gluten Free, Dessert and Breakfast Topping. 1 Bottle(12oz)\n$9.75\n\n[button] B078WJSTVJ [button_]\nJulian Bakery Paleo Thin Bread | Almond, Coconut and Seed Medley Variety Pack | Gluten-Free | Grain-Free | Low Carb | 3 Pack\n$39.99\n\n[button] B09BRHFMCT [button_]\nLivlo Keto Nut Granola Cereal - 1g Net Carbs - Grain Free & Gluten Free - Keto Friendly Low Carb Healthy Snack - Paleo & Diabetic Friendly Food - Variety Pack Bundle\n$37.99\n\n[button] B083NPZS8T [button_]\nSuperFat Cookies Keto Snack Low Carb Food Cookies- Chocolate Chip 3 Pack - Gluten Free Dessert Sweets with No Sugar Added for Paleo Healthy Diabetic Diets\n$17.99\n\n[button] B07HYF111T [button_]\nKETO BARS : The Original High Fat, Low Carb, Ketogenic Bar. Gluten Free, Vegan, Homemade with simple ingredients. [Chocolate Peanut Butter, 10 Pack]\n$29.95\n\n[button] B00WFDKDIO [button_]\nNature's Bakery Gluten Free Fig Bars, Raspberry, Real Fruit, Vegan, Non-GMO, Snack bar, 1 box with 6 twin packs (6 twin packs)\n$2.99\n\n[button] B08TTL4WB3 [button_]\nThe Great Low Carb Bread Company Variety sampler pack- Shells pasta, Elbows pasta, Spaghetti pasta, Rice pasta(Orzo)\n$29.99\n\n[button] B000I612BC [button_]\nOregon Fruit Gooseberries, Light Syrup, 15 oz (Pack of 8)\n$47.0\n\n[button] B09J95YYC3 [button_]\nThe WagBar Variety Trial 4-Pack, 100% American Wagyu Beef, High Protein, Low Carb, Low Fat, Diet Friendly, NO Antibiotics, NO Added Hormones, NO Nitrates, 1.35oz/bar and only 90 Calories (Teriyaki, 1.35 Ounce (Pack of 4))\n$13.95\n\n[button] B01M669P8D [button_]\nWipala Crunchy Pineapple Protein Bars Healthy Snack Energy Bar Quinoa and Andean Lupin Snack Bars, Sugar Free, Vegan, Nut Free, Gluten Free, and Non-GMO | 12 Bars Pack (Pineapple)\n$17.99\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a variety pack of gmo-free, low carb dessert syrups, and price lower than 30.00 dollars\n[button] Back to Search [button_]\nPage 2 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B07VYZMZZX [button_]\nDaVinci Gourmet Sugar Free Banana Syrup, 750 mL Plastic Bottle\n$12.29\n\n[button] B09231S512 [button_]\nBestMed - High Protein Snack Bar - Low-Carb, 10g Protein, Low Sugar, Low Calorie, Weight Loss (Chocolate Mint, 2 Box - 14 Count)\n$22.99\n\n[button] B01M99MQJ6 [button_]\nMontana Chokecherry Jelly Dessert Breakfast - Essentials 9 oz Fruit Grown & Hand Picked in the Wild from Bounty Foods - Gluten-Free Non-GMO for Toppings - Fillings - Craft Bread (Chk Jly 9oz)\n$16.99\n\n[button] B01HGADMEM [button_]\nNewtons Fat Free Soft & Fruit Chewy Fig Cookies, 12 - 10 oz Packs\n$32.76\n\n[button] B08P28NXH3 [button_]\nSchoolyard Snacks Low Carb Keto Cheese Puffs - Cheddar Cheese - High Protein - All Natural - Gluten & Grain-Free - Healthy Chips - Low Calorie Food - 12 Pack Single Serve Bags - 100 Calories\n$25.49\n\n[button] B01LF71A2I [button_]\nNewtons Soft & Fruit Chewy Triple Berry Fruit Cookies, 10 oz Pack\n$100.0\n\n[button] B09CT2ZLFH [button_]\nBeast Energy Cookie, Protein Cookie - Contain 180mg of Caffeine & 10g of Protein, Healthy Cookies, Dairy-Free, Soy-Free, Egg-Free, Non-GMO - Variety Pack, 3 Ounce Cookie (Pack of 12)\n$17.99\n\n[button] B09B2X1MG6 [button_]\nThree Farmers \u2013 Roasted Fava Beans 3-Pack | Zesty Cheddar Flavour | 3 Pack \u2013 140g | Gluten-Free | Vegan | Kosher | Plant Protein | High Fibre | Low Fat | Non-GMO Certified (Zesty Cheddar)\n$17.0\n\n[button] B093ZNDHWY [button_]\nCauli Crunch Plant Based Cauliflower Crumbs, 3-PACK (3x6 oz), Gluten Free, Non-GMO, Bread-Free Crumbs, Kosher (Original - 3 Pack)\n$31.23\n\n[button] B08HSHH91J [button_]\nSt. Claire's Organic Herbal Pastilles, (Cinnamon, 1.5 Ounce Tin, Bundle of 3) | Gluten-Free, Vegan, GMO-Free, Plant-based, Allergen-Free | Made in the USA in a Dedicated Allergen-Free Facility\n$11.07\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a variety pack of gmo-free, low carb dessert syrups, and price lower than 30.00 dollars\n[button] Back to Search [button_]\nPage 3 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B004989EFG [button_]\nBuddy Fruits Pure Blended Fruit To Go Apple and Strawberry Applesauce | 100% Real Fruit | No Sugar, Non GMO, Vegan, Gluten Free, No Preservatives, BPA Free , Certified Kosher | 3.2oz Pouch 18 Pack\n$100.0\n\n[button] B004XQWFFU [button_]\nJELL-O Sugar Free Lemon Gelatin Dessert Mix (0.3 oz Box)\n$100.0\n\n[button] B07TWBRZKX [button_]\nKeto Wise Fat Bombs - Crispy Caramels - High Protein, Low Carb 16 Packs 32g Each\n$48.99\n\n[button] B000RYFAH2 [button_]\nJell-O Raspberry Gelatin Mix (6 oz Box)\n$100.0\n\n[button] B08FP4B8N9 [button_]\nSweetwell Chocolate Chunk Cookies, Sugar-Free, Keto-Friendly Snack with Collagen, Stevia-Sweetened Cookie Pack (3-Pack)\n$18.99\n\n[button] B098P4PL9N [button_]\nToo Good Gourmet Lemon and Birthday Cake Keto-Friendly Brights Cookies | Soft Baked to Perfection | Sugar-Free | Grain-Free | Low Carb | Set of 2 Boxes | 5oz Each\n$13.79\n\n[button] B07W8X2R5L [button_]\nKeto Hot Breakfast by Keto and Co | Plain | Just 2.8 Net Carbs Per Serving | Gluten free, Low Carb, No Added Sugar, Unsweetened | (8 Servings - Plain)\n$8.99\n\n[button] B07JJCSW3R [button_]\nVPX Bang Energy Drinks Variety Pack - Purple Guava Pear, Cherry Blade Lemonade, Lemon Drop - 16 Fl. Oz. (Pack of 12)\n$36.5\n\n[button] B07W62NNYH [button_]\nGood To Go Soft Baked Bars Vanilla Almond, 9 Pack - Gluten Free, Keto Certified, Paleo Friendly, Low Carb Snacks\n$19.99\n\n[button] B08XDKFYLC [button_]\nSyrup for Snow Cones, Hawaiian \ud83c\udf67 Flavor Syrups - Icee Slushie Syrup, Soda Flavor Syrups, Coffee Flavoring - 3 Pack Pints - TIGERS BLOOD, ROCK AND ROLL, WILD THING (16 Fl. Oz each)\n$19.95\n",
+      "model_output": "click[b08xdkfylc]",
+      "action": "click[b08xdkfylc]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni need a variety pack of gmo-free, low carb dessert syrups, and price lower than 30.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nSyrup for Snow Cones, Hawaiian \ud83c\udf67 Flavor Syrups - Icee Slushie Syrup, Soda Flavor Syrups, Coffee Flavoring - 3 Pack Pints - TIGERS BLOOD, ROCK AND ROLL, WILD THING (16 Fl. Oz each)\nPrice: $19.95\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 7,
+  "n_invalid": 0,
+  "nav_next_clicks": 3,
+  "outcome": "purchased",
+  "reward": 0.125,
+  "reward_info": {
+    "r_type": 0.5,
+    "r_att": 0.0,
+    "w_att": 0.5,
+    "query_match": false,
+    "category_match": false,
+    "title_score": 0.125,
+    "r_option": 0.0,
+    "w_option": 0.25,
+    "r_price": true,
+    "w_price": 0.25,
+    "num_attr_matches": 0,
+    "num_option_matches": 0
+  },
+  "purchased_asin": "B08XDKFYLC",
+  "elapsed_s": 5.0,
+  "token_usage": {
+    "prompt_tokens": 252865,
+    "completion_tokens": 523
+  }
+}

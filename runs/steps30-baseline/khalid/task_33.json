@@ -1,0 +1,113 @@
+{
+  "run_id": "steps30-baseline",
+  "runner": "khalid",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 30,
+  "agent": "baseline",
+  "env_fixes": [],
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T13:03:07.862064+00:00",
+  "asin": "B09FQ19M1N",
+  "instruction_text": "i'm looking for brown color upholstered faux leather footrest stool for living room, its size should be 100x42x45cm, and price lower than 330.00 dollars",
+  "n_attributes": 2,
+  "n_options": 2,
+  "min_clicks": 4,
+  "goal_idx": 33,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni'm looking for brown color upholstered faux leather footrest stool for living room, its size should be 100x42x45cm, and price lower than 330.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[brown upholstered faux leather footrest stool 100x42x45cm]",
+      "action": "search[brown upholstered faux leather footrest stool 100x42x45cm]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for brown color upholstered faux leather footrest stool for living room, its size should be 100x42x45cm, and price lower than 330.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B09FQ19M1N [button_]\nRectangle Lift Top Storage Ottoman Bench in Upholstered Upholstered Faux Leather, Footrest Stool, Coffee Table for Living Room and Kids Room, Traditional(Orange,40x42x45cm)\n$317.35\n\n[button] B08TG6NQYP [button_]\nMadrona Burke Evelyn Rustic Pine and Dark Brown 24\" Upholstered Bar Stool with Faux Leather Seat and Ladder Back, Set of Two\n$282.39\n\n[button] B01I5B1Q1M [button_]\nWalker Edison Mid Century Modern Faux Leather Backless Counter Bar Stool Indoor Kitchen Dining Chair Barstool, 26 Inch, Black\n$89.0\n\n[button] B07RN9CBBL [button_]\nBest Master Furniture Hayden Modern Adjustable Height Bar Stool, Set of 2, Cappuccino\n$192.93\n\n[button] B09K43CL9X [button_]\nBaxton Studio Rance Modern Industrial Dark Brown Faux Leather Upholstered and Black Metal Shoe Storage Bench\n$70.81\n\n[button] B07KNQLGJX [button_]\nWynden Hall Madison Small Upholstered Ottoman Bench Footstool Ash Blonde\n$101.98\n\n[button] B07VXWPMJM [button_]\nDkeli Counter Height Bar Stools Set of 2 PU Leather Height Adjustable Swivel Bar Chairs with Back and Chrome Steel Base for Kitchen Living Room Pub Coffee Modern Hydraulic Dinning Chairs (Brown)\n$87.99\n\n[button] B0893JSZHZ [button_]\nAlien Storehouse Fashionable Square Cloth Modern Small Stool Table Stool Sofa Pier Ottoman Stool, A\n$36.58\n\n[button] B0957XW92M [button_]\nGiantex Faux Fur Vanity Stool Chair, Round Footstool Ottoman with Metal Legs for Living Room, Fluffy Chair with Furry Padded Seat, Makeup Stool for Bedroom, Decorative Furniture Footrest White\n$52.99\n\n[button] B00FEAMVBM [button_]\nFlash Furniture 2 Pack Contemporary White Vinyl Adjustable Height Barstool with Panel Back and Chrome Base\n$159.99\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for brown color upholstered faux leather footrest stool for living room, its size should be 100x42x45cm, and price lower than 330.00 dollars\n[button] Back to Search [button_]\nPage 2 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B09P4WGX3Z [button_]\nCIMOTA PU Leather Black Dining Chairs Set of 2, Upholstered Modern Tufted Dining Room Chairs Nailhead Trim Armless Side Chair with Solid Wood for Kitchen/Dining Room/Bedroom (Ring on The Back)\n$345.89\n\n[button] B099S45DKF [button_]\nJustroomy 24 Inches Counter Height Bar Stools Button Tufted Wingback Fabric Barstool Upholstered Dining Chairs Kitchen Breakfast Stool Brushed Solid Wood Legs Metal-Covered Footrest Set of 2, Beige\n$169.99\n\n[button] B01N7P8X44 [button_]\nFurmax Bar Stools Modern Pu Leather Swivel Adjustable Hydraulic Bar Stool Square Counter Height Stool Set of 2(White)\n$86.99\n\n[button] B08V1PTK49 [button_]\nMFD Living Bar Stools, Modern PU Leather Adjustable Height Swivel Barstools ,Counter Height Stools, Armless Kitchen Stool,Dining Chair,Set of 2,Black\n$125.99\n\n[button] B09QJ7Q7C9 [button_]\nLYRWISHMJ Shoe Changing Stool Ottoman with Storage Technology Cloth Material Padded Seat Footrest Stool Cube Boxes Storage Chest Padded Seat Entryway Bench Storage Ottoman Bench,Ginger\n$521.9\n\n[button] B01KVWN2LK [button_]\nHillsdale Benard Backless Swivel Counter Stool Height, Brown\n$116.24\n\n[button] B078848CJB [button_]\nNathan James Hylie Nailhead Wood Pub-Height Kitchen Counter Bar Stool 29\", Light Gray/Dark Brown\n$68.18\n\n[button] B08HVSVCP7 [button_]\nBizChair Gray Fabric Adjustable Height Barstool with Barrel Back\n$114.99\n\n[button] B078888ZLY [button_]\nNathan James Hylie Nailhead Wood Pub-Height Kitchen Counter Bar Stool 29\", Light Gray/White\n$89.99\n\n[button] B07TL134YM [button_]\nLeather&Arts Portable Polka dots Folding Cube Storage Organizer Ottoman Stool Box for Sofa Bed Bench Space Saving\n$15.99\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for brown color upholstered faux leather footrest stool for living room, its size should be 100x42x45cm, and price lower than 330.00 dollars\n[button] Back to Search [button_]\nPage 3 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B08FCP96TD [button_]\nBoho Faux Leather Brown Beige Ivory Black Tufted Fringe Bohemian Farmhouse Accent Decorative Couch Long Lumbar Throw Zipper Body Pillow Cover Case 54x20 Off White Modern Bedroom Living Room Decor Dorm\n$34.99\n\n[button] B071NH4NRW [button_]\nELECWISH Pub Bar Stools Faux Leather Set of 2 Swivel Adjustable Air Left Dinning Kitchen Chair with Chrome Finish Base for Counter Office Home (White 2pcs)\n$89.99\n\n[button] B07F62HFTK [button_]\nHAOSOON Animal ottoman Series Storage Ottoman Footrest Stool with Vivid Adorable Animal-Like Features(Brown Bear) (brown)\n$100.0\n\n[button] B084T4C66G [button_]\nPoufs Footrest Footstool Bedroom Sofa Ottoman Light Luxury Velvet Stool Single Pier Living Room Foot Shoe Bench Home Step Chair (Color : Green, Size : 5441CM)\n$322.64\n\n[button] B098NWJC8G [button_]\nCotton Linen Square Pouf Ottoman Sponge Filling Footstool for Indoor Living Bedroom Tatami, Extra Floor Cushion Seat Stool\n$125.35\n\n[button] B08R9NNW79 [button_]\nCasler Storage Ottoman, Upholstery Material Details: Faux Suede, Weight Capacity: 200\n$151.73\n\n[button] B09RDXGFT3 [button_]\nHSyuelan Bed Frame Grey upholstered Bed Frame Crystal Tufted upholstered Velvet Fabric headboard and footrest. Solid Wood Frame, (Grey)\n$2280.0\n\n[button] B09H6ZT2LK [button_]\nAdjustable Bar Stools Set of 2 Counter Height Bar Stool with Back Swivel Leather Barstools for Kitchen Home Bar Furniture Yellow Khaki\n$259.99\n\n[button] B00NWJA2BS [button_]\nBoraam Melrose Barstool, 1 Pack, 29-Inch, 1-Pack, Driftwood Wire-Brush and Ivory\n$143.3\n\n[button] B08LKYLR4H [button_]\nTidyard 2 Piece Bar Stools with Backrest and Footrest Steel Counter Height Pub Chairs Metal Barstool for Kitchen, Dining Room, Bistro, Cafe Furniture 17 x 17 x 39.8 Inches (W x D x H)\n$178.55\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for brown color upholstered faux leather footrest stool for living room, its size should be 100x42x45cm, and price lower than 330.00 dollars\n[button] Back to Search [button_]\nPage 4 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B07TXTBDP6 [button_]\nShamrockers Faux Leather Fall Throw Pillow Covers Home Decoration Pillowcase for Living Room, Bedroom, Sofa, Couch, Garden, Home Soft Coffee Cushion Decorative Cases Brown 18x18 Inch Pack of 2\n$14.99\n\n[button] B09BF7DFG2 [button_]\nPadded Seat Ottoman Storage Folding Leather Ottoman Footrest Foot Stool Ottoman Storage Ottoman Entryway Bench for Room Small Bench Furniture Short Foot Stool (Color : White, Size : 40X40X40cm)\n$133.09\n\n[button] B07MSBX8GX [button_]\nXIAONUA Storage Ottoman Bench, Foot Stool Change Shoe Storage Chest,Multifunction Upholstered Storage,Modern Furnish,Black_90x40x40cm\n$100.0\n\n[button] B07G4HJR5V [button_]\nBest Choice Products Tufted Faux Leather 3-Seat L-Shape Sectional Sofa Couch Set w/Chaise Lounge, Ottoman Coffee Table Bench, Black\n$699.99\n\n[button] B09NTCCVGX [button_]\nOttoman Footstools Folding Storage Box with Lid, Large Storage Seat Faux Leather Footstool Toy Storage Box, Yellow, 40x40x40cm (Color : Yellow, Size : 40X40X40cm)\n$149.97\n\n[button] B081V1LP8T [button_]\nRoxy Women's Monika Lace Up Boot Fashion\n$35.23 to $90.95\n\n[button] B09L4CCDKD [button_]\nJASEN Set of 2 Farmhouse Stripe Patchwork Linen Throw Pillow Covers, Brown Faux Leather Modern Decorative Pillow Covers for Sofa Bedroom Living Room 18x18 inch (Grey, 18\"x18\")\n$18.99\n\n[button] B07CC95756 [button_]\nLeather Toiletry Bag for Men - Stylish, Practical and Thicker Than Other Bags - This Handmade Vintage Unisex Dopp Kit is Sturdy and Water Resistant - Store All Your Travel Toiletries in Style\n$31.95\n\n[button] B0895ZL2DZ [button_]\nLZG Adjustable Swivel Chair Executive Rolling Chair on Wheel, Mid Century Desk Chair Home Office, Modern Computer Chair, Bend Wood and Brown PU Leather Finish (Size : Mid Back)\n$675.76\n\n[button] B09DCRM7QH [button_]\nElalma Recliner Set, Multifunctional Upholstered Gliding Chair, 3-Seater Sofa with Foldable Middle Console Grey ZZHUS#ORW22328579[94U]\n$869.99\n",
+      "model_output": "click[< prev]",
+      "action": "click[< prev]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for brown color upholstered faux leather footrest stool for living room, its size should be 100x42x45cm, and price lower than 330.00 dollars\n[button] Back to Search [button_]\nPage 3 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B08FCP96TD [button_]\nBoho Faux Leather Brown Beige Ivory Black Tufted Fringe Bohemian Farmhouse Accent Decorative Couch Long Lumbar Throw Zipper Body Pillow Cover Case 54x20 Off White Modern Bedroom Living Room Decor Dorm\n$34.99\n\n[button] B071NH4NRW [button_]\nELECWISH Pub Bar Stools Faux Leather Set of 2 Swivel Adjustable Air Left Dinning Kitchen Chair with Chrome Finish Base for Counter Office Home (White 2pcs)\n$89.99\n\n[button] B07F62HFTK [button_]\nHAOSOON Animal ottoman Series Storage Ottoman Footrest Stool with Vivid Adorable Animal-Like Features(Brown Bear) (brown)\n$100.0\n\n[button] B084T4C66G [button_]\nPoufs Footrest Footstool Bedroom Sofa Ottoman Light Luxury Velvet Stool Single Pier Living Room Foot Shoe Bench Home Step Chair (Color : Green, Size : 5441CM)\n$322.64\n\n[button] B098NWJC8G [button_]\nCotton Linen Square Pouf Ottoman Sponge Filling Footstool for Indoor Living Bedroom Tatami, Extra Floor Cushion Seat Stool\n$125.35\n\n[button] B08R9NNW79 [button_]\nCasler Storage Ottoman, Upholstery Material Details: Faux Suede, Weight Capacity: 200\n$151.73\n\n[button] B09RDXGFT3 [button_]\nHSyuelan Bed Frame Grey upholstered Bed Frame Crystal Tufted upholstered Velvet Fabric headboard and footrest. Solid Wood Frame, (Grey)\n$2280.0\n\n[button] B09H6ZT2LK [button_]\nAdjustable Bar Stools Set of 2 Counter Height Bar Stool with Back Swivel Leather Barstools for Kitchen Home Bar Furniture Yellow Khaki\n$259.99\n\n[button] B00NWJA2BS [button_]\nBoraam Melrose Barstool, 1 Pack, 29-Inch, 1-Pack, Driftwood Wire-Brush and Ivory\n$143.3\n\n[button] B08LKYLR4H [button_]\nTidyard 2 Piece Bar Stools with Backrest and Footrest Steel Counter Height Pub Chairs Metal Barstool for Kitchen, Dining Room, Bistro, Cafe Furniture 17 x 17 x 39.8 Inches (W x D x H)\n$178.55\n",
+      "model_output": "click[< prev]",
+      "action": "click[< prev]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for brown color upholstered faux leather footrest stool for living room, its size should be 100x42x45cm, and price lower than 330.00 dollars\n[button] Back to Search [button_]\nPage 2 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B09P4WGX3Z [button_]\nCIMOTA PU Leather Black Dining Chairs Set of 2, Upholstered Modern Tufted Dining Room Chairs Nailhead Trim Armless Side Chair with Solid Wood for Kitchen/Dining Room/Bedroom (Ring on The Back)\n$345.89\n\n[button] B099S45DKF [button_]\nJustroomy 24 Inches Counter Height Bar Stools Button Tufted Wingback Fabric Barstool Upholstered Dining Chairs Kitchen Breakfast Stool Brushed Solid Wood Legs Metal-Covered Footrest Set of 2, Beige\n$169.99\n\n[button] B01N7P8X44 [button_]\nFurmax Bar Stools Modern Pu Leather Swivel Adjustable Hydraulic Bar Stool Square Counter Height Stool Set of 2(White)\n$86.99\n\n[button] B08V1PTK49 [button_]\nMFD Living Bar Stools, Modern PU Leather Adjustable Height Swivel Barstools ,Counter Height Stools, Armless Kitchen Stool,Dining Chair,Set of 2,Black\n$125.99\n\n[button] B09QJ7Q7C9 [button_]\nLYRWISHMJ Shoe Changing Stool Ottoman with Storage Technology Cloth Material Padded Seat Footrest Stool Cube Boxes Storage Chest Padded Seat Entryway Bench Storage Ottoman Bench,Ginger\n$521.9\n\n[button] B01KVWN2LK [button_]\nHillsdale Benard Backless Swivel Counter Stool Height, Brown\n$116.24\n\n[button] B078848CJB [button_]\nNathan James Hylie Nailhead Wood Pub-Height Kitchen Counter Bar Stool 29\", Light Gray/Dark Brown\n$68.18\n\n[button] B08HVSVCP7 [button_]\nBizChair Gray Fabric Adjustable Height Barstool with Barrel Back\n$114.99\n\n[button] B078888ZLY [button_]\nNathan James Hylie Nailhead Wood Pub-Height Kitchen Counter Bar Stool 29\", Light Gray/White\n$89.99\n\n[button] B07TL134YM [button_]\nLeather&Arts Portable Polka dots Folding Cube Storage Organizer Ottoman Stool Box for Sofa Bed Bench Space Saving\n$15.99\n",
+      "model_output": "click[< prev]",
+      "action": "click[< prev]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for brown color upholstered faux leather footrest stool for living room, its size should be 100x42x45cm, and price lower than 330.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B09FQ19M1N [button_]\nRectangle Lift Top Storage Ottoman Bench in Upholstered Upholstered Faux Leather, Footrest Stool, Coffee Table for Living Room and Kids Room, Traditional(Orange,40x42x45cm)\n$317.35\n\n[button] B08TG6NQYP [button_]\nMadrona Burke Evelyn Rustic Pine and Dark Brown 24\" Upholstered Bar Stool with Faux Leather Seat and Ladder Back, Set of Two\n$282.39\n\n[button] B01I5B1Q1M [button_]\nWalker Edison Mid Century Modern Faux Leather Backless Counter Bar Stool Indoor Kitchen Dining Chair Barstool, 26 Inch, Black\n$89.0\n\n[button] B07RN9CBBL [button_]\nBest Master Furniture Hayden Modern Adjustable Height Bar Stool, Set of 2, Cappuccino\n$192.93\n\n[button] B09K43CL9X [button_]\nBaxton Studio Rance Modern Industrial Dark Brown Faux Leather Upholstered and Black Metal Shoe Storage Bench\n$70.81\n\n[button] B07KNQLGJX [button_]\nWynden Hall Madison Small Upholstered Ottoman Bench Footstool Ash Blonde\n$101.98\n\n[button] B07VXWPMJM [button_]\nDkeli Counter Height Bar Stools Set of 2 PU Leather Height Adjustable Swivel Bar Chairs with Back and Chrome Steel Base for Kitchen Living Room Pub Coffee Modern Hydraulic Dinning Chairs (Brown)\n$87.99\n\n[button] B0893JSZHZ [button_]\nAlien Storehouse Fashionable Square Cloth Modern Small Stool Table Stool Sofa Pier Ottoman Stool, A\n$36.58\n\n[button] B0957XW92M [button_]\nGiantex Faux Fur Vanity Stool Chair, Round Footstool Ottoman with Metal Legs for Living Room, Fluffy Chair with Furry Padded Seat, Makeup Stool for Bedroom, Decorative Furniture Footrest White\n$52.99\n\n[button] B00FEAMVBM [button_]\nFlash Furniture 2 Pack Contemporary White Vinyl Adjustable Height Barstool with Panel Back and Chrome Base\n$159.99\n",
+      "model_output": "click[b09fq19m1n]",
+      "action": "click[b09fq19m1n]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for brown color upholstered faux leather footrest stool for living room, its size should be 100x42x45cm, and price lower than 330.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nsize\n  [button] 40x42x45cm [button_]\n  [button] 60x42x45cm [button_]\n  [button] 80x42x45cm [button_]\n  [button] 100x42x45cm [button_]\n  [button] 120x42x45cm [button_]\n  [button] 150x42x45cm [button_]\ncolor\n  [button] brown [button_]\n  [button] golden [button_]\n  [button] orange [button_]\n  [button] wine red [button_]\n  [button] yellow [button_]\nRectangle Lift Top Storage Ottoman Bench in Upholstered Upholstered Faux Leather, Footrest Stool, Coffee Table for Living Room and Kids Room, Traditional(Orange,40x42x45cm)\nPrice: $317.35\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[100x42x45cm]",
+      "action": "click[100x42x45cm]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked 100x42x45cm.\nInstruction:\ni'm looking for brown color upholstered faux leather footrest stool for living room, its size should be 100x42x45cm, and price lower than 330.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nsize\n  [button] 40x42x45cm [button_]\n  [button] 60x42x45cm [button_]\n  [button] 80x42x45cm [button_]\n  [clicked button] 100x42x45cm [clicked button_]\n  [button] 120x42x45cm [button_]\n  [button] 150x42x45cm [button_]\ncolor\n  [button] brown [button_]\n  [button] golden [button_]\n  [button] orange [button_]\n  [button] wine red [button_]\n  [button] yellow [button_]\nRectangle Lift Top Storage Ottoman Bench in Upholstered Upholstered Faux Leather, Footrest Stool, Coffee Table for Living Room and Kids Room, Traditional(Orange,40x42x45cm)\nPrice: $317.35\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[brown]",
+      "action": "click[brown]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked brown.\nYou have clicked 100x42x45cm.\nInstruction:\ni'm looking for brown color upholstered faux leather footrest stool for living room, its size should be 100x42x45cm, and price lower than 330.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nsize\n  [button] 40x42x45cm [button_]\n  [button] 60x42x45cm [button_]\n  [button] 80x42x45cm [button_]\n  [clicked button] 100x42x45cm [clicked button_]\n  [button] 120x42x45cm [button_]\n  [button] 150x42x45cm [button_]\ncolor\n  [clicked button] brown [clicked button_]\n  [button] golden [button_]\n  [button] orange [button_]\n  [button] wine red [button_]\n  [button] yellow [button_]\nRectangle Lift Top Storage Ottoman Bench in Upholstered Upholstered Faux Leather, Footrest Stool, Coffee Table for Living Room and Kids Room, Traditional(Orange,40x42x45cm)\nPrice: $317.35\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 11,
+  "n_invalid": 0,
+  "nav_next_clicks": 3,
+  "n_prebuy_blocks": 0,
+  "outcome": "purchased",
+  "reward": 1.0,
+  "reward_info": {
+    "r_type": 1.0,
+    "r_att": 1.0,
+    "w_att": 0.4,
+    "query_match": true,
+    "category_match": true,
+    "title_score": 0.9,
+    "r_option": 1.0,
+    "w_option": 0.4,
+    "r_price": true,
+    "w_price": 0.2,
+    "num_attr_matches": 2,
+    "num_option_matches": 2
+  },
+  "purchased_asin": "B09FQ19M1N",
+  "elapsed_s": 10.62,
+  "token_usage": {
+    "prompt_tokens": 1348158,
+    "completion_tokens": 1840
+  }
+}

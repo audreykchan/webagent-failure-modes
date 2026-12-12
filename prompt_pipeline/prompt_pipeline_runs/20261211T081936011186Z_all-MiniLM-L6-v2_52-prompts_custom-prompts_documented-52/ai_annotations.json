@@ -1,0 +1,1650 @@
+{
+  "rubric_version": "ai-v5",
+  "rubric_sha256": "c5bf42d772d6f7037a4abcea7c4f7cf8e2bcc052e9e34ede819e405a114a5989",
+  "annotation_source": "ai",
+  "requested_model": "gpt-4.1-mini-2025-04-14",
+  "responses": [
+    {
+      "id": "resp_06aafe0ad97ff81f016b1c4cabe3bc87d2af05d97906914f0a",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_0e25d8a37828b5c6016b1c4cae1b3487d2a2bb062998e3df84",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_09b82c785c0561df016b1c4cb187ac87d29457ec52a5af74a2",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_0fb8fa7ba1d7c51b016b1c4cb69dd887d2a5ddc61e723a6e42",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_000a7cbb6541c6db016b1c4cbaad2c87d2b9c14b78ab26df8f",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_06859b99e7851e46016b1c4cbe4f1087d2aacb3374b4ebc4fa",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_0ef7d0bcab71c7df016b1c4cc25ba487d299475dc2674488b6",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_02153fab78a157fe016b1c4cc55d6487d29d9f17af146934ba",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_0359f7d3ae9b6957016b1c4cc8620487d2b9b3ab2498725886",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_044051df820c9b38016b1c4ccb04c887d2a5cf7867b68cda29",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_0073ce46435c6c50016b1c4ccd8e9087d2b026ad356547ac81",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_09068eddef2231fc016b1c4cd0b98c87d2b1150cd4774f9d23",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_02e90705471d697a016b1c4cd511fc87d2b5e42130e49d4de7",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_0d0330b81953aa0d016b1c4cd747ac87d289a67bea781e089d",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_08e1cedbcfa2f5a4016b1c4cd97f5487d2826723de2475e0a7",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_0c0376217d758cc0016b1c4cdb896487d2b65323af3c2971f8",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_0fcdcd749ecf5124016b1c4cdd7afc87d295522297a0e86854",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_0de1262f7246949d016b1c4ce0f4e487d2a8bbad7c402f4d57",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_0cd13eb60753e4cf016b1c4ce3165887d280dd12ea8de25166",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_07b736ad17be60e2016b1c4ce576f087d287e4b5aee24ee88d",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_091aca6bb47ba2b0016b1c4ce79edc87d2b4cd8e4de73c3f27",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_0abd5395ad8b326a016b1c4cea0d8487d294b99894bdfd1962",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_0deb54ed271c06aa016b1c4cedbfd087d2b6e640287ba24c7c",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_0f8ba27a683fee66016b1c4cf0ea0487d2b8085ddd5a43c049",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_032a63848d26b4f0016b1c4cf5ee9087d2b9e0b26387424c88",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_04db969941690f8c016b1c4cf9615487d29c977b904cdb0c9d",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_002ec85b2f700fa6016b1c4cfb2b9087d2a4de838cbe8f1722",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_08b9c48012d805e3016b1c4cfdf96087d2abf0df0961a9a841",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_072a673b3a0b2131016b1c4d012c5887d2ba312a51def9b631",
+      "model": "gpt-4.1-mini-2025-04-14"
+    },
+    {
+      "id": "resp_0e7812efee9f2df7016b1c4d02e33087d287505465f746cba4",
+      "model": "gpt-4.1-mini-2025-04-14"
+    }
+  ],
+  "text_hashes": {
+    "webshop:0": "4d399920bd8bfbac31dd6da3e3b6b9a64b4ef747e79f1293d0f6f70e2948bacf",
+    "webshop:1": "579b93d9dafc75ffef56f9d2f928b6c0bff31bf7c8ea63f206d7ed3d0e49eaf9",
+    "webshop:2": "b48c127d1109e640a5ce2202f3a34a4f0046616566f0a70e0328e380e8dad007",
+    "webshop:3": "1fb0c6e40d9cb27dac0b8dcbe4cb30311e40ad1ab1ca8ab3ee97f3bbb5d82da5",
+    "webshop:4": "2c37182003e6ee98835909d51a8bc039d77b112d5791b72f9e7f897f9799a9fb",
+    "webshop:5": "2deb7d0d8c30d86639792259fab36b01ac395b89f6131b9537286171c0c84b14",
+    "webshop:6": "15b918eb52c9f8911a7f3ad4f5d9ee23a8fffe8c41f55df9bb6ab59898d6c4da",
+    "webshop:7": "8c1dd2023262f62b3e48af3532bdba52c2d6f789ee9a0c9a98bd49092e04bd2b",
+    "webshop:8": "6c56c48f81b0a4c11f311efb4c09c20019174492e19f272a06c2e3abd736d7fd",
+    "webshop:9": "7b5b17114af3321eddd7d7f499d578efe4c7aaacea7007606cb32fea1b622db1",
+    "webshop:10": "bb1509ed04b8760a1ce01ad25aa2085174500f8e6b9e534eeda84a2dd5e599b3",
+    "webshop:11": "875c79352233010520632bb89650fe895c66ab1e6659a31ce7c0dd5bc3332680",
+    "webshop:12": "3933f69640b5d304a7778c67e1e0240b2e85f73a1652dd091fe69395aad5e3f6",
+    "webshop:13": "da26e31f470d8df70d092dfff56b7b63d5e4fffe4c91a3362251112f26b81b31",
+    "webshop:14": "c0a05328f9d6da407ef0f28b5dadfb0e4ebcb13e10f3333a684e729bfb87c329",
+    "webshop:15": "ec0f217c9524e04ceb21a4a2cbdc40fa00633b8bdc16f95080fd7c0bbc27bb43",
+    "webshop:16": "70be86a231ddee54d7b09d2dfab35842e113be36e57de4e989e9f94dbc3c0afb",
+    "webshop:17": "7a51d3df46e383238fea0bc0d029c3161fdb03067ff672a357c70cd721912e5b",
+    "webshop:18": "0cd4066f88307fe70bc1f3f10fdf80ca999135f2a243d824df5fdac73cf5383f",
+    "webshop:19": "a7b6d9b5a74e2db29f9df9b00f51d8df08e49ec4050cf2b7c50378b67c4c1014",
+    "webshop:20": "3dd495c1cf9ff61ab912ef954eebdd7e89546cc644bc340c677519ee71b44bbd",
+    "webshop:21": "22b96d41e9ca42ba0e0f4375c9c843c1bd073f91e4a8308e83a5bb7162400859",
+    "webshop:22": "60b058fdf4924db1c5225aec5f9e14587385062e4e0cbc3c152f831903b437c9",
+    "webshop:23": "469fb0af05e984c6557d46621cf68a001e6a911558f46a4d9da748e27164a372",
+    "webshop:24": "3a8fe133c246baa83d8b8a42c46d23e82209e8074fe653c18089897169b46e22",
+    "webshop:25": "84b34d47f32e7cf92d65b82ef4b879165b3d07826d6a0b923cf2fac6febd1a7b",
+    "webshop:26": "f2ab7faa566c82fadb1663201275baaf294cb0557f980e6b2e2dc28cce1984b8",
+    "webshop:27": "b50ed16651c886b78d832f6b2da1bd917ce1d89b29c26492c35f108af8da111e",
+    "webshop:28": "243c08739d8d71e3b66221bcaa3af6053d51383860a3030e82cf24f7f8db5d49",
+    "webshop:29": "f7065e02901eccca286c4ccb434834c032de16cc8a62690599232065aeece925",
+    "webshop:30": "42673c1ce0969a186c7c473632cbfc232f86bb35439e96c95919324af58d5cc9",
+    "webshop:31": "249910daf8283dd2d45a09808d187a76d5824b7b2a7821026e68f11823201303",
+    "webshop:32": "e24744b07b2d2ce864764eed34edce930624ac6cc9d6125557b91310d398c375",
+    "webshop:33": "f935b0b84eba49eb8f37c43a8449ba6d8284c4cc459c73ec5e2f92b716d8ba0a",
+    "webshop:34": "8609a2dd4ebf90eb5a9c1379f5a13925b39a72943101a40aec26b0a0887f6c6f",
+    "webshop:35": "b543209647620bd0a419e82025877cbcafbd6be70ae1a82beee1dfe94810a4f4",
+    "webshop:36": "36d73e501cca1683cc18e74c0c3e0497312ea7a8d32ea7d8273cdac2c68325c0",
+    "webshop:37": "a5e1e371f4343067d14d7256d42a1e4cafef2fe77d5d89690761f24713aeaece",
+    "webshop:38": "30218e7e09493cd3e4170625e80b5b81e1a5f12160120fc35251eea4c10af93e",
+    "webshop:39": "3cd74b19aa7ba83fc335a2dcf0721a3f76a0c23a46e96bfa3c5fdb0e1b8a070a",
+    "webshop:40": "211412e4dfd9d694e5acfe27f2d07b945765dd9d9cb691834a79b15bfe7fe7c4",
+    "webshop:41": "f318eebdea06394ad4127a87b8ca0f7cb94e9002deca1fe950f48d0b4ad90149",
+    "webshop:42": "9a40a4c960efc77db2bee47a28fdbcb972bf1102598d8312ce3257d3365c18a4",
+    "webshop:43": "bdc008e4fe949c596882c5717c48405b2dab1da6af11c6a7feb3ed814d266064",
+    "webshop:44": "60a6018399eba78b25a59a97659d8009c681e5c58c891fb09099c17aed3bb829",
+    "webshop:45": "0341c8b9441362b9536325c1738e68874bed4a3474a0babb13daa30d841886c9",
+    "webshop:46": "c22702282d98d4de156f8c3c12e81bb2547629bd1a0503d6bd14754d17bd537f",
+    "webshop:47": "0689f71426bbfd69a7009c4127d7c0eac74a5bea576fb47eecb5385cafef8c4f",
+    "webshop:48": "646f0bff7a3e037b8d23816d1c8da4f542bc293ac9013b5c012f6b20bb1208ed",
+    "webshop:49": "fbe30dbfd3a6b23bd50e596caa54f21a3ca501f59c681401b7425eb09d441a61",
+    "webshop:50": "39b660e05b8e7feb5bf332fe500878562ffe159a4bff1f2ffe69a23d4f8c72e5",
+    "webshop:51": "a47fd515a68fa0da473687acb193d516b4ac3a6eddc3a0e854dafd5e81094c9e"
+  },
+  "product_types": {
+    "webshop:0": "organic deodorant",
+    "webshop:1": "underwater photography backdrop",
+    "webshop:2": "perfume atomizer bottle",
+    "webshop:3": "filter carrying case",
+    "webshop:4": "9 drawer dresser",
+    "webshop:5": "shorts",
+    "webshop:6": "cotton candy",
+    "webshop:7": "soy wax candle",
+    "webshop:8": "men's slippers",
+    "webshop:9": "pants",
+    "webshop:10": "toothpaste",
+    "webshop:11": "flats",
+    "webshop:12": "mules & clogs",
+    "webshop:13": "micellar makeup remover wipes",
+    "webshop:14": "dresser",
+    "webshop:15": "mousse cookies",
+    "webshop:16": "jar of baby food",
+    "webshop:17": "bag of non-toxic refillable lip gloss tubes",
+    "webshop:18": "body scrub",
+    "webshop:19": "birthday cake topper",
+    "webshop:20": "long sleeve daily wear clothing",
+    "webshop:21": "crystal chandelier lighting",
+    "webshop:22": "sunscreen lotion",
+    "webshop:23": "pants",
+    "webshop:24": "twin bed set",
+    "webshop:25": "cupcake toppers, cupcake picks",
+    "webshop:26": "camera lens protector",
+    "webshop:27": "dining chairs",
+    "webshop:28": "makeup brushes",
+    "webshop:29": "drink mix",
+    "webshop:30": "sandals",
+    "webshop:31": "protein shake",
+    "webshop:32": "pillows",
+    "webshop:33": "footrest stool",
+    "webshop:34": "digital camera",
+    "webshop:35": "cargo pants",
+    "webshop:36": "gym pants",
+    "webshop:37": "beauty ice contour mold skin care tool",
+    "webshop:38": "dessert syrups",
+    "webshop:39": "organic hair growth serum roller set",
+    "webshop:40": "concealer",
+    "webshop:41": "pants",
+    "webshop:42": "loafers",
+    "webshop:43": "folding storage box ottoman",
+    "webshop:44": "folding table",
+    "webshop:45": "lip balm",
+    "webshop:46": "body scrub",
+    "webshop:47": "window film",
+    "webshop:48": "sectional sofa",
+    "webshop:49": "charger",
+    "webshop:50": "floral window curtain",
+    "webshop:51": "home desk"
+  },
+  "annotations": {
+    "webshop:0": [
+      [
+        "long lasting",
+        "attribute",
+        "underspecified",
+        "Duration is subjective without a specific measurable threshold",
+        []
+      ],
+      [
+        "price lower than 50.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:1": [
+      [
+        "6 foot by 4 foot",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 40.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:2": [
+      [
+        "high quality",
+        "attribute",
+        "underspecified",
+        "quality adjective without specific threshold",
+        []
+      ],
+      [
+        "easy to carry",
+        "attribute",
+        "subjective",
+        "depends on personal interpretation of ease to carry",
+        []
+      ],
+      [
+        "1 color",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 30.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:3": [
+      [
+        "qivynsry",
+        "brand_model",
+        "underspecified",
+        "brand/model name without clear identification or context",
+        []
+      ],
+      [
+        "price lower than 20.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:4": [
+      [
+        "bronze finish",
+        "attribute",
+        "clear",
+        "",
+        []
+      ]
+    ],
+    "webshop:5": [
+      [
+        "small",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "blue",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "made of nylon spandex",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 40.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:6": [
+      [
+        "baby shower",
+        "attribute",
+        "underspecified",
+        "Could imply intended use or theme, underspecified because 'for a baby shower' is ambiguous",
+        []
+      ],
+      [
+        "price lower than 50.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:7": [
+      [
+        "white sage",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "14 oz",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 60.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:8": [
+      [
+        "size 8",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "long lasting",
+        "attribute",
+        "underspecified",
+        "quality without stated threshold",
+        []
+      ],
+      [
+        "price lower than 40.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:9": [
+      [
+        "white womens high waist bell-bottomed",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "size x-large",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 20.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:10": [
+      [
+        "fluoide free",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "fresh breath",
+        "attribute",
+        "underspecified",
+        "Underspecified because 'fresh breath' can be interpreted variously as a benefit rather than a specific product attribute",
+        []
+      ],
+      [
+        "price lower than 30.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:11": [
+      [
+        "made of ethylene vinyl",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "tan color",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "size 9.5 narrow",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 110.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:12": [
+      [
+        "electric pink zebra",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "of ethylene vinyl",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 130.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:13": [
+      [
+        "25 pack",
+        "quantity",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "sulfate free",
+        "attribute",
+        "clear",
+        "",
+        [
+          "negation"
+        ]
+      ],
+      [
+        "price lower than 40.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:14": [
+      [
+        "six drawer",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "natural walnut",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "bronze finishes",
+        "attribute",
+        "clear",
+        "",
+        []
+      ]
+    ],
+    "webshop:15": [
+      [
+        "low fat",
+        "attribute",
+        "underspecified",
+        "fat level is unspecified threshold",
+        []
+      ],
+      [
+        "orange",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 40.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:16": [
+      [
+        "certified organic",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "non gmo",
+        "attribute",
+        "clear",
+        "",
+        [
+          "negation"
+        ]
+      ],
+      [
+        "price lower than 120.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:17": [
+      [
+        "price lower than 40.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:18": [
+      [
+        "pink",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "dry skin",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 40.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:19": [
+      [
+        "price lower than 30.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:20": [
+      [
+        "of 95% cotton, 5% polyester",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "black color",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 120.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:21": [
+      [
+        "height adjustable",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "mid century",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "living room",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "gold color",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "size 23.6",
+        "option",
+        "clear",
+        "",
+        []
+      ]
+    ],
+    "webshop:22": [
+      [
+        "unscented",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "dry skin",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 30.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:23": [
+      [
+        "basic nylon high waist",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "xx-large",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "37 inch inseam",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 40.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:24": [
+      [
+        "super soft",
+        "attribute",
+        "underspecified",
+        "Quality adjective without threshold",
+        []
+      ],
+      [
+        "jay franco disney minnie mouse",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 110.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:25": [
+      [
+        "pink",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "baby shower birthday party party supplies",
+        "attribute",
+        "underspecified",
+        "Could refer to intended use or theme",
+        []
+      ],
+      [
+        "price lower than 20.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:26": [
+      [
+        "iphone 13",
+        "brand_model",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "made up of aluminum alloy",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "pink color",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 50.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:27": [
+      [
+        "cimota",
+        "brand_model",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "pu leather",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "in a set of 2",
+        "quantity",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 380.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:28": [
+      [
+        "color peaceful purple",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 50.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:29": [
+      [
+        "caffeine free",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "raspberry ice flavored",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 80.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:30": [
+      [
+        "open toe women's",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "leather sole",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "green ones",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "size six",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 140.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:31": [
+      [
+        "gluten free",
+        "attribute",
+        "clear",
+        "",
+        [
+          "negation"
+        ]
+      ],
+      [
+        "100% vegan",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "plant based",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "soy-free",
+        "attribute",
+        "clear",
+        "",
+        [
+          "negation"
+        ]
+      ],
+      [
+        "price lower than 50.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:32": [
+      [
+        "gray",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "living room",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 140.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:33": [
+      [
+        "brown color",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "upholstered",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "faux leather",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "living room",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "100x42x45cm",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "lower than 330.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:34": [
+      [
+        "favorite brand is casio",
+        "brand_model",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "model exilim ex-z120 7",
+        "brand_model",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "batteries included too",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 140.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:35": [
+      [
+        "everyday casual wear",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "hiking-friendly",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "an orange pair",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 40.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:36": [
+      [
+        "relaxed fit",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "daily wear",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "xx-large one",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 30.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:37": [
+      [
+        "easy use",
+        "attribute",
+        "underspecified",
+        "'easy use' is a subjective quality without a specific threshold or definition",
+        []
+      ],
+      [
+        "high quality",
+        "attribute",
+        "underspecified",
+        "'high quality' is a vague quality term without a specific measurable threshold",
+        []
+      ],
+      [
+        "pink color",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 50.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:38": [
+      [
+        "variety pack",
+        "quantity",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "gmo-free",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "low carb",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 30.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:39": [
+      [
+        "for all hair types",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 60.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:40": [
+      [
+        "dark circles",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "color sassy",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 60.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:41": [
+      [
+        "large",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "heather gray",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "high waisted",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 50.00",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:42": [
+      [
+        "men's",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "size 10.5",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "black",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "rubber soles",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 70.00",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:43": [
+      [
+        "easily install",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "faux leather",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "60x40x40cm",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 180.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:44": [
+      [
+        "heavy duty",
+        "attribute",
+        "underspecified",
+        "quality/performance adjective without threshold",
+        []
+      ],
+      [
+        "black granite color",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 200.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:45": [
+      [
+        "certified organic",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "plant based",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "green tea flavor",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 40.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:46": [
+      [
+        "dead and dry skin",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "black colored one",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 30.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:47": [
+      [
+        "multi-colored blackout",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "my living room",
+        "other",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 60.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:48": [
+      [
+        "grey",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "3-piece",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "faux leather",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "tufted",
+        "attribute",
+        "clear",
+        "",
+        []
+      ]
+    ],
+    "webshop:49": [
+      [
+        "wireless",
+        "attribute",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "fast",
+        "attribute",
+        "underspecified",
+        "\"fast\" is a quality adjective without a stated threshold",
+        []
+      ],
+      [
+        "goes with my iphone",
+        "brand_model",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "price lower than 50.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:50": [
+      [
+        "52x72in",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "skulllop3455",
+        "brand_model",
+        "underspecified",
+        "Model identifier without additional context",
+        []
+      ],
+      [
+        "price lower than 90.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ],
+    "webshop:51": [
+      [
+        "grey",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "35\"x20\"x29\" home desk",
+        "option",
+        "clear",
+        "",
+        []
+      ],
+      [
+        "easy to clean",
+        "attribute",
+        "underspecified",
+        "no specific threshold or standard for 'easy to clean'",
+        []
+      ],
+      [
+        "price lower than 100.00 dollars",
+        "budget",
+        "clear",
+        "",
+        [
+          "numeric_threshold"
+        ]
+      ]
+    ]
+  }
+}

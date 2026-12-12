@@ -1,0 +1,71 @@
+{
+  "run_id": "steps30-baseline",
+  "runner": "khalid",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 30,
+  "agent": "baseline",
+  "env_fixes": [],
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T12:58:39.217977+00:00",
+  "asin": "B06XR97NGM",
+  "instruction_text": "i am looking for a 9 drawer dresser with a bronze finish",
+  "n_attributes": 1,
+  "n_options": 1,
+  "min_clicks": 3,
+  "goal_idx": 4,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni am looking for a 9 drawer dresser with a bronze finish\n[button] Search [button_]\n",
+      "model_output": "search[9 drawer dresser bronze finish]",
+      "action": "search[9 drawer dresser bronze finish]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for a 9 drawer dresser with a bronze finish\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B08885H2BQ [button_]\nLevan Home 6 Drawer Double Bedroom Dresser in White High Gloss\n$100.0\n\n[button] B06XR97NGM [button_]\nModus Furniture Paragon Eight-Drawer Dresser, Black\n$1142.99\n\n[button] B01N7GIOL6 [button_]\nRoundhill Furniture Asger Wood Room Set, Queen Storage Bed, Dresser, Mirror, Night Stand, Chest\n$2625.63\n\n[button] B08R7WG99Y [button_]\nLandia Home Writing Desk \u2013 Industrial Design with Metal Frame, 3 Drawers for Storage and Sled Legs\n$449.99\n\n[button] B095PCSV4T [button_]\nWLIVE 9-Drawer Dresser, Fabric Storage Tower for Bedroom, Hallway, Nursery, Closets, Tall Chest Organizer Unit with Textured Print Fabric Bins, Steel Frame, Wood Top, Easy Pull Handle, Charcoal Gray\n$117.99\n\n[button] B08MTXJZ7G [button_]\nSOFTSEA Farmhouse Style Wooden 3 Piece Bedroom Furniture Set, Upholstered and Wood Bed Platform with Four Drawers, Nightstand and Dresser with 6 Drawers (King)\n$1629.99\n\n[button] B06XPLNRYL [button_]\nDelta Children Unisex Nursery 6 Drawer Double Dresser - Bianca White\n$100.0\n\n[button] B00KNWXH1E [button_]\niDesign Plastic Vanity, Compact Storage Set Compartments for Cosmetics, Dental Supplies, Hair Care, Bathroom, Dorm, Desk, Countertop, Office, 6.5\" x 6.5\" x 6.5\", 2 Drawer-Side Organizer\n$19.23\n\n[button] B08BTWKG1V [button_]\nBinrrio Dresser Organizer with 2 Drawers and Cabinet,Modern Storage Drawer Unit,Wood Chest of Drawers Storage Cabinet,Bedroom Storage Drawer Organizer for Closet, Living Room, Kid's Room (Grey)\n$100.0\n\n[button] B09LYNSZ9Y [button_]\nTITA-DONG 6-Drawer Double Wide Dresser, Mid Century Modern Natural logs Wood Dresser Bedroom Storage Drawer Organizer Closet Hallway, Hazel Collection 6-Drawer Double Dresser\n$911.6\n",
+      "model_output": "click[b095pcsv4t]",
+      "action": "click[b095pcsv4t]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni am looking for a 9 drawer dresser with a bronze finish\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [button] charcoal gray [button_]\n  [button] rustic brown [button_]\nWLIVE 9-Drawer Dresser, Fabric Storage Tower for Bedroom, Hallway, Nursery, Closets, Tall Chest Organizer Unit with Textured Print Fabric Bins, Steel Frame, Wood Top, Easy Pull Handle, Charcoal Gray\nPrice: $117.99\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[rustic brown]",
+      "action": "click[rustic brown]",
+      "valid": true
+    },
+    {
+      "observation": "You have clicked rustic brown.\nInstruction:\ni am looking for a 9 drawer dresser with a bronze finish\n[button] Back to Search [button_]\n[button] < Prev [button_]\ncolor\n  [button] charcoal gray [button_]\n  [clicked button] rustic brown [clicked button_]\nWLIVE 9-Drawer Dresser, Fabric Storage Tower for Bedroom, Hallway, Nursery, Closets, Tall Chest Organizer Unit with Textured Print Fabric Bins, Steel Frame, Wood Top, Easy Pull Handle, Charcoal Gray\nPrice: $117.99\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 4,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "n_prebuy_blocks": 0,
+  "outcome": "purchased",
+  "reward": 0.3333333333333333,
+  "reward_info": {
+    "r_type": 1.0,
+    "r_att": 0.0,
+    "w_att": 0.3333333333333333,
+    "query_match": true,
+    "category_match": true,
+    "title_score": 0.3333333333333333,
+    "r_option": 0.0,
+    "w_option": 0.3333333333333333,
+    "r_price": true,
+    "w_price": 0.3333333333333333,
+    "num_attr_matches": 0,
+    "num_option_matches": 0
+  },
+  "purchased_asin": "B095PCSV4T",
+  "elapsed_s": 4.93,
+  "token_usage": {
+    "prompt_tokens": 16801,
+    "completion_tokens": 126
+  }
+}

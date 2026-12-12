@@ -1,0 +1,61 @@
+{
+  "run_id": "holdout-baseline",
+  "runner": "khalid",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 15,
+  "agent": "baseline",
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T03:07:51.101648+00:00",
+  "asin": "B01CU5Y0PS",
+  "instruction_text": "i'd like to buy some cotton candy for a baby shower, and price lower than 50.00 dollars",
+  "n_attributes": 1,
+  "n_options": 0,
+  "min_clicks": 2,
+  "goal_idx": 6,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni'd like to buy some cotton candy for a baby shower, and price lower than 50.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[cotton candy]",
+      "action": "search[cotton candy]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'd like to buy some cotton candy for a baby shower, and price lower than 50.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B01CU5Y0PS [button_]\nCotton Candy Express 3 Flavor Cotton Candy Sugar Pack with Cherry, Grape, Blue Raspberry, 11-Ounce Jars\n$17.99\n\n[button] B07HKT9L1Y [button_]\nHobbyland Candy Flavors (Chocolate Mint Flavoring, 1 Fl Oz), Chocolate Mint Concentrated Flavor Drops\n$12.99\n\n[button] B06XSLPRPG [button_]\nMen Underwear Boxer Shorts Trunks Slacks Cotton Men Cueca Boxer Shorts Underwear Printed Men Shorts Home Underpants std05\n$7.99\n\n[button] B099QXV5PC [button_]\nWomens Slippers Double Strap Faux Fur Slippers Double Buckle Open Toe Sandals\n$14.99 to $17.99\n\n[button] B01HQTWL6S [button_]\nExpression Tees Pug Life Funny Thug Life Unisex Adult Hoodie\n$36.99 to $48.99\n\n[button] B093HJNZLN [button_]\nHERSHEY'S, REESE'S and ROLO\u00ae, Candy Dish Assortment, Chocolate Assortment, Candy, Christmas, 33.03 oz, Bulk Variety Bag\n$100.0\n\n[button] B08WNH98X1 [button_]\nA Great Surprise Peanut and Milk Chocolate M&M'S - 4 POUNDS - Bulk Fun Size Chocolate\n$29.99\n\n[button] B07TYR233H [button_]\nIZOD Men's Big and Tall Button Down Long Sleeve Performance Plaid Shirt (Discontinued)\n$29.08 to $41.5\n\n[button] B01B36U2YI [button_]\nWoodstock Candy ~ 1972 50th Birthday Gift Box of Nostalgic Retro 70s Candy Mix from Childhood for 50 Year Old Man or Woman Born Back in 1972 Jr\n$28.9\n\n[button] B07XP6DGJH [button_]\nSavannah's Candy Kitchen | Gourmet Handmade Candy Gift Box - Pralines, Chocolate Turtle Gophers, Handmade Divinity (24)\n$79.95\n",
+      "model_output": "click[b01cu5y0ps]",
+      "action": "click[b01cu5y0ps]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'd like to buy some cotton candy for a baby shower, and price lower than 50.00 dollars\n[button] Back to Search [button_]\n[button] < Prev [button_]\nCotton Candy Express 3 Flavor Cotton Candy Sugar Pack with Cherry, Grape, Blue Raspberry, 11-Ounce Jars\nPrice: $17.99\nRating: N.A.\n[button] Description [button_]\n[button] Features [button_]\n[button] Reviews [button_]\n[button] Buy Now [button_]\n",
+      "model_output": "click[buy now]",
+      "action": "click[buy now]",
+      "valid": true
+    }
+  ],
+  "n_steps": 3,
+  "n_invalid": 0,
+  "nav_next_clicks": 0,
+  "n_prebuy_blocks": 0,
+  "outcome": "purchased",
+  "reward": 1.0,
+  "reward_info": {
+    "r_type": 1.0,
+    "r_att": 1.0,
+    "w_att": 0.5,
+    "query_match": true,
+    "category_match": true,
+    "title_score": 0.8571428571428571,
+    "r_price": true,
+    "w_price": 0.5,
+    "num_attr_matches": 1
+  },
+  "purchased_asin": "B01CU5Y0PS",
+  "elapsed_s": 2.34,
+  "token_usage": {
+    "prompt_tokens": 30559,
+    "completion_tokens": 182
+  }
+}

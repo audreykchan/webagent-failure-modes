@@ -1,0 +1,8 @@
+goal_idx,source,n_attributes,n_options,baseline_reward,baseline_outcome,v2fix_reward,v2fix_outcome,instruction_text
+21,0-51 main,3,0,0.0,Timeout (step_limit),0.75,Missed Attribute,"i am looking for height adjustable, mid century crystal chandelier lighting"
+25,0-51 main,4,1,0.5,Missed/Wrong Option,1.0,Success,"i am looking for a pink cupcake toppers, cupcake picks for baby shower birt"
+64,3+ supplement,3,2,1.0,Success,1.0,Success,i need some draw string shorts that are official cleveland university. the 
+68,3+ supplement,3,2,1.0,Success,1.0,Success,i'm looking for heavy duty table pads made of stainless steel which is easy
+77,3+ supplement,3,0,1.0,Success,1.0,Success,i am looking  a  hyaluronic acid deep conditioner for hair treatment of dry
+80,3+ supplement,3,1,0.8,Missed Attribute,0.8,Missed Attribute,"i want a heavy duty fine wood bookcase for living room color white, and pri"
+86,3+ supplement,3,1,0.020000000000000004,Wrong Product Type,0.4,Missed Attribute,i'm looking for a black hair styling product that is made from natural ingr

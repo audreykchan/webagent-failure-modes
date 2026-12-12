@@ -1,0 +1,5 @@
+fail_subcluster,n,mean_reward,r_type,r_att,r_option,mean_steps,mean_listings
+Fast Option Compromise,9,0.5648148148148148,1.0,0.7222222222222222,0.1111111111111111,6.0,1.1111111111111112
+Confident Attribute Blind Spot,6,0.625,1.0,0.19444444444444442,1.0,5.0,1.0
+Wrong Product Category,3,0.06666666666666667,0.19999999999999998,0.3333333333333333,0.0,15.0,2.3333333333333335
+Exhausted Deadline Fallback,2,0.8,1.0,0.75,0.75,28.0,5.5

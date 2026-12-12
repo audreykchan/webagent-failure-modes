@@ -1,0 +1,121 @@
+{
+  "run_id": "run1",
+  "runner": "khalid",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0.0,
+  "seed": 42,
+  "observation_mode": "text_rich",
+  "max_steps": 15,
+  "ambiguity_bin": null,
+  "started_at": "2026-12-10T01:14:14.897164+00:00",
+  "asin": "B09QHR7BZ6",
+  "instruction_text": "i'm looking for a pair of open toe women's sandals with a leather sole.  i want the green ones in size six, and price lower than 140.00 dollars",
+  "n_attributes": 2,
+  "n_options": 2,
+  "min_clicks": 4,
+  "goal_idx": 30,
+  "steps": [
+    {
+      "observation": "WebShop\nInstruction: \ni'm looking for a pair of open toe women's sandals with a leather sole.  i want the green ones in size six, and price lower than 140.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[open toe women's sandals leather sole]",
+      "action": "search[open toe women's sandals leather sole]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a pair of open toe women's sandals with a leather sole.  i want the green ones in size six, and price lower than 140.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B09SD3198M [button_]\nWomens Platform Sandals Chunky Block High Heel Open-Toe Fashion Walking Sandals Summer Wedges Sandals For Women\n$6.13 to $38.41\n\n[button] B08X1D14NF [button_]\nJournee Collection Women's Melissa Pump\n$49.37 to $155.04\n\n[button] B09R4MD33Z [button_]\nWomen's Pointy Toe Dress Shoes Fashion Retro Chunky Block Low Heels Comfortable Work Shoes Cute Slip On Loafer Ballet Flats Heeled Shoes Ladies Dressy Pumps for Wedding Party Evening\n$11.99 to $12.99\n\n[button] B09PBLPLR1 [button_]\nFaux Leather Chunky Heel Sandals for Women Casual Outdoor Strappy Buckle Slingback Open Toe Sandal\n$29.99 to $49.99\n\n[button] B09RQRCGZQ [button_]\nGibobby Wedge Sandals for Women Sandals with Heels Open Toe Wedge Summer Casual Beach Summer Sandals Slip on Slippers\n$9.31 to $10.91\n\n[button] B09T75KS5X [button_]\nUHNVJKA Fashion Sunflower Rhinestone Sandals Womens Flat Shoes Low Top Breathable Pointed Summer Sandals for Women\n$100.0\n\n[button] B09R4MDGH9 [button_]\nWomen's Chunk Heel Pump Sandals Dress Heeled Sandals Fashion Solid Color Thick High-Heeled Sandals With Open Toe Buckle\n$100.0\n\n[button] B09R22M85S [button_]\nNOLDARES Women's Fashion Chunky Heel Sandal Open Toe Wedding Pumps with Buckle Ankle Strap Evening Party Shoes 75\n$27.49\n\n[button] B09S6P2YSM [button_]\nSandals Women,Slippers For Women Ladies Bohemian Beach Shoes Platform Slippers Causal Shoes gladiator sandals\n$100.0\n\n[button] B09PF22J58 [button_]\nNOLDARES Women's Heeled Sandals Shoes,Open Toe Rhinestone High Stiletto Heel Zip Up Sandals Fashion Party Single Pumps Sandals\n$17.99\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a pair of open toe women's sandals with a leather sole.  i want the green ones in size six, and price lower than 140.00 dollars\n[button] Back to Search [button_]\nPage 2 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B09Q8XG6J2 [button_]\nNOLDARES Women's Strappy Sandals Fashion Espadrilles Ankle Buckle Strap Wedge Sandals Studded Open Toe Platform Sandals\n$14.99\n\n[button] B09QS6GB3G [button_]\nWomen's Bohemia Beaded Wedge Sandals Luxury Jeweled Gladiator Sandals With Back Zipper sandals for women dressy summer\n$100.0\n\n[button] B09QHR7BZ6 [button_]\nOPFWTYNAW Women's Fashion Stilettos Open Toe Pump Heel Sandals Breathable Lace-up Shoes Casual Sandals\n$100.0\n\n[button] B09SD36RTF [button_]\nWomen's Slip on Heeled Sandals Platform Sandals Block Heel Sandals Peep Toe Beach Summer Outdoor Sandals\n$6.13 to $37.23\n\n[button] B09R4VBH2D [button_]\nNOLDARES Women's Heeled Sandals Sexy Closed Toe Pointed Toe Block Heel Buckle Strap Sandals Fashion Party Single Pumps Sandals\n$22.99\n\n[button] B09P89JYVT [button_]\nNOLDARES Womens Low Mid Square Heel Ankle Strap Sandal Office Ladies Pointed Toe Pumps Shoes 99\n$22.99\n\n[button] B08D6G8VS3 [button_]\nMen's Leather Cowhide Sandals, Beach Sandals, Casual Sports Shoes, Outdoor Hiking Sandals (US 6.5,Brown)\n$100.0\n\n[button] B09QMLKSXK [button_]\nNOLDARES Womens Heeled Sandals, Fashion Snakeskin Strappy Pointed Toe Stiletto Heel Sandals Fashion Party Single Pumps Sandals\n$26.99\n\n[button] B09P585WY7 [button_]\nNOLDARES Womens Pumps Sandals Platform Chunky Heel Metallic Glitter Party Ankle Strap High Heel Sandals 64\n$19.99\n\n[button] B09QMN3CLQ [button_]\nNOLDARES Womens Heeled Sandals, Fashion Low Block Heel Platform Wedge Sandals Buckle Strap Party Wedding Dressy Fashion Sandals\n$11.59\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a pair of open toe women's sandals with a leather sole.  i want the green ones in size six, and price lower than 140.00 dollars\n[button] Back to Search [button_]\nPage 3 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B09SQ714XC [button_]\nNOLDARES Heels Sandals Women Fashion Block Heel Fish Mouth Mesh Sandals Mule Zipper Bowknot Wedding Dress Pumps Sandals\n$21.39\n\n[button] B09SLW7RPP [button_]\nNOLDARES Heels for Women Sexy Pumps Transparent High Block Heel Strappy Lace Up Sandals Fashion Party Wedding Sandals\n$28.39 to $31.69\n\n[button] B08B68MKYN [button_]\nSandals for Women Dressy,Women Gladiator Sandals Butterfly Flat Summer Strappy Crystal Open Toe Knee High Flat Sandal\n$6.29 to $10.73\n\n[button] B09QXF3V3X [button_]\nDEUVOUM Summer Trend Mesh Shoes Men's Sports Shoes Solid Color Lace-Up Sneakers Fashion All-Match Walking Shoes Outdoor Hiking Shoes Non-Slip Shock-Absorbing Casual Sports Shoes\n$100.0\n\n[button] B0897SLJDR [button_]\nWomen's Low Heels Platform Mules Peep Toe Clogs Slip on Roman Wedge Sandals Slide Shoes Slipper\n$44.99\n\n[button] B08SK6VTXG [button_]\nZUQIN Summer Women Peep Toe Slip On Stiletto High Heel Sandals Slippers Wedding Slingback Bow Rhinestone Slides Mule Backless Evening Pumps\n$36.99 to $39.99\n\n[button] B09RBBY8NT [button_]\nWomen's Slides Sandals Ring Toe Rhinestones Flats Round Toe Slip on Single Strappy Summer Beach Sandal\n$10.59 to $25.79\n\n[button] B096JZX3JC [button_]\nNLLSHGJ Sandals For Women Flip Flop Sandals For Women Women Open Toe Breathable Beach Sandals Slip-On Casual Solid Color Wedges Shoes Black\n$100.0\n\n[button] B09NXWB8PQ [button_]\nAuimank Women's Boots Thick-heeled High-heeled Tassel Sleeve Bootie Short Boots Ankle Boots Autumn And Winter New Work Boots\n$34.99\n\n[button] B09PD4V8DH [button_]\nWomen Fashion Casual Flats Slip on Ballet Shoes Pointed Toe Style Loafers Ballerina Shoes Foldable Comfort Walking Ballet\n$7.99\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a pair of open toe women's sandals with a leather sole.  i want the green ones in size six, and price lower than 140.00 dollars\n[button] Back to Search [button_]\nPage 4 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B09PRG5CV9 [button_]\nWomen's Bohemia Beach Flat Sandals Casual Open Toe Ankle Crystal Gladiator Flip-Flops Bohemian Elastic Strappy Shoes\n$6.49 to $13.49\n\n[button] B09MFZ726L [button_]\nOlivia Miller Women\u2019s Fashion Ladies Shoes, Sara PU Vegan Leather & Rhinestones Double Strap Cutout Band Slip On Open Toe Trendy Casual Summer Slide Flat Sandals\n$26.0 to $29.4\n\n[button] B0928LZ9KG [button_]\nWomen's Shower Slippers Comfortable Quick Drying Open Toe Beach Sandals Men's Lightweight Anti-Skid Bathroom Shoes Indoor Outdoor, Macaron Orange 38/39\n$14.99\n\n[button] B099QXV5PC [button_]\nWomens Slippers Double Strap Faux Fur Slippers Double Buckle Open Toe Sandals\n$14.99 to $17.99\n\n[button] B099X1ZDCY [button_]\nHbeylia Women's Square Toe Fuzzy Slippers Soft Plush Furry Cozy Open Toe House Shoes Indoor Outdoor Faux Fur Warm Comfy Slip On Dress Slides Shoes for Women Ladies Bride Wedding (Black, 7.5)\n$15.6\n\n[button] B09PDHSGK1 [button_]\nGirls Sandals Fashion Large Size Wedge Buckle Belt Open Toe Slope Heel Sandals Platform Sandals Beach Travel Shoes Sandals\n$12.99\n\n[button] B07WHHBDGN [button_]\nMens Couples Gingham Flax Slippers Comfortable Casual Home Indoor Floor Flat Slippers\n$2.99\n\n[button] B07J9LTBNL [button_]\nCarol Wright Gifts Peep Toe Flat with Flower\n$15.99\n\n[button] B0080P18BC [button_]\nHoly Land Market Unisex Leather Flip Flops (Jesus - Yashua) The Good Shepherd Style I\n$44.99 to $54.99\n\n[button] B09PH226WJ [button_]\nLadies Crystal Butterfly Flip Flops Sandals for Women Fashion Roman Casual Shoes Summer Spring Casual Peep Toe Ankle Strap Dress Beach Formal Dressy Pump Shoes for Wedding Banquet Party\n$21.99 to $35.99\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a pair of open toe women's sandals with a leather sole.  i want the green ones in size six, and price lower than 140.00 dollars\n[button] Back to Search [button_]\nPage 5 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B09SB5BRSF [button_]\nWomens Open Toe Espadrilles Dressy Platform Sandals Fashion Floral Bow Ankle Strap Thong Flip Flops Summer Beach Shoes\n$100.0\n\n[button] B09SKXVNPW [button_]\nSandals for Women Dressy Summer, Womens Sandals Retro Slip On Open Toe Straw Wedge Sandals Casual Ladies Slippers Shoes\n$1.79 to $20.79\n\n[button] B09PL7F67G [button_]\nWomen's High Fashion Stiletto Open Toe Pump Heeled Sandals Womens Party Pump Heel Sandals Women's Ankle Strap Strappy Buckle High Stiletto Heels Pumps Heeled Sandals\n$100.0\n\n[button] B09KDMJJYH [button_]\nMadden Girl Women's Heeled Sandals\n$44.15 to $116.88\n\n[button] B09QXPTW4C [button_]\nDEUVOUM Sandals For Women Solid Color Buckle Rhinestone Sandals Summer Fashion Ankle Sandals Waterproof Non-Slip Walking Shoes Casual Comfortable Wedge Shoes Beach Shoes\n$100.0\n\n[button] B0859WTSNV [button_]\nSandals for Men Leather Hiking Sandals Athletic Walking Sports Beach Shoes Sandals\n$100.0\n\n[button] B09QWDNFYL [button_]\nSandals for Women Dressy Casual Wedge Boho Beach Travel Sandals Slip On Flip Flops Open Toe Comfy Roman Shoes Fashion\n$20.99\n\n[button] B09RWLBQYQ [button_]\nCute Sandals for Women Dressy Wedge Furry High Heel Ankle Buckle Strap Block Chunky Open Toe Sandals 2022 Pumps Shoes\n$17.99\n\n[button] B09PGZMYZW [button_]\nSummer High Heels Sandals Dance Shoes for Women Ladies Fashion Hollow Glittering Ballet Flats Roman Flip Flops Peep Toe Slippers Ankle Strap Dressy Pump Wedding Banquet Evening Party Dress\n$13.99 to $24.99\n\n[button] B09PNPFGX2 [button_]\nAODONG Gladiator Sandals for Women Lace up Crystal Sandals Peep Toe Summer Strappy Lace Up Open Toe Knee High Flat Sandal\n$4.99 to $5.99\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a pair of open toe women's sandals with a leather sole.  i want the green ones in size six, and price lower than 140.00 dollars\n[button] Back to Search [button_]\nPage 6 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n",
+      "model_output": "click[back to search]",
+      "action": "click[back to search]",
+      "valid": true
+    },
+    {
+      "observation": "WebShop\nInstruction: \ni'm looking for a pair of open toe women's sandals with a leather sole.  i want the green ones in size six, and price lower than 140.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[green open toe women's sandals leather sole size 6]",
+      "action": "search[green open toe women's sandals leather sole size 6]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a pair of open toe women's sandals with a leather sole.  i want the green ones in size six, and price lower than 140.00 dollars\n[button] Back to Search [button_]\nPage 1 (Total results: 50)\n[button] Next > [button_]\n\n[button] B08X1D14NF [button_]\nJournee Collection Women's Melissa Pump\n$49.37 to $155.04\n\n[button] B09SD3198M [button_]\nWomens Platform Sandals Chunky Block High Heel Open-Toe Fashion Walking Sandals Summer Wedges Sandals For Women\n$6.13 to $38.41\n\n[button] B09T75KS5X [button_]\nUHNVJKA Fashion Sunflower Rhinestone Sandals Womens Flat Shoes Low Top Breathable Pointed Summer Sandals for Women\n$100.0\n\n[button] B09QHR7BZ6 [button_]\nOPFWTYNAW Women's Fashion Stilettos Open Toe Pump Heel Sandals Breathable Lace-up Shoes Casual Sandals\n$100.0\n\n[button] B09PBLPLR1 [button_]\nFaux Leather Chunky Heel Sandals for Women Casual Outdoor Strappy Buckle Slingback Open Toe Sandal\n$29.99 to $49.99\n\n[button] B09R4MD33Z [button_]\nWomen's Pointy Toe Dress Shoes Fashion Retro Chunky Block Low Heels Comfortable Work Shoes Cute Slip On Loafer Ballet Flats Heeled Shoes Ladies Dressy Pumps for Wedding Party Evening\n$11.99 to $12.99\n\n[button] B09SD36RTF [button_]\nWomen's Slip on Heeled Sandals Platform Sandals Block Heel Sandals Peep Toe Beach Summer Outdoor Sandals\n$6.13 to $37.23\n\n[button] B09RQRCGZQ [button_]\nGibobby Wedge Sandals for Women Sandals with Heels Open Toe Wedge Summer Casual Beach Summer Sandals Slip on Slippers\n$9.31 to $10.91\n\n[button] B09NXWB8PQ [button_]\nAuimank Women's Boots Thick-heeled High-heeled Tassel Sleeve Bootie Short Boots Ankle Boots Autumn And Winter New Work Boots\n$34.99\n\n[button] B0897SLJDR [button_]\nWomen's Low Heels Platform Mules Peep Toe Clogs Slip on Roman Wedge Sandals Slide Shoes Slipper\n$44.99\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a pair of open toe women's sandals with a leather sole.  i want the green ones in size six, and price lower than 140.00 dollars\n[button] Back to Search [button_]\nPage 2 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B09QMLKSXK [button_]\nNOLDARES Womens Heeled Sandals, Fashion Snakeskin Strappy Pointed Toe Stiletto Heel Sandals Fashion Party Single Pumps Sandals\n$26.99\n\n[button] B09R4MDGH9 [button_]\nWomen's Chunk Heel Pump Sandals Dress Heeled Sandals Fashion Solid Color Thick High-Heeled Sandals With Open Toe Buckle\n$100.0\n\n[button] B09QMN3CLQ [button_]\nNOLDARES Womens Heeled Sandals, Fashion Low Block Heel Platform Wedge Sandals Buckle Strap Party Wedding Dressy Fashion Sandals\n$11.59\n\n[button] B09S6P2YSM [button_]\nSandals Women,Slippers For Women Ladies Bohemian Beach Shoes Platform Slippers Causal Shoes gladiator sandals\n$100.0\n\n[button] B08SK6VTXG [button_]\nZUQIN Summer Women Peep Toe Slip On Stiletto High Heel Sandals Slippers Wedding Slingback Bow Rhinestone Slides Mule Backless Evening Pumps\n$36.99 to $39.99\n\n[button] B09PF22J58 [button_]\nNOLDARES Women's Heeled Sandals Shoes,Open Toe Rhinestone High Stiletto Heel Zip Up Sandals Fashion Party Single Pumps Sandals\n$17.99\n\n[button] B09Q8XG6J2 [button_]\nNOLDARES Women's Strappy Sandals Fashion Espadrilles Ankle Buckle Strap Wedge Sandals Studded Open Toe Platform Sandals\n$14.99\n\n[button] B09QS6GB3G [button_]\nWomen's Bohemia Beaded Wedge Sandals Luxury Jeweled Gladiator Sandals With Back Zipper sandals for women dressy summer\n$100.0\n\n[button] B09RBBY8NT [button_]\nWomen's Slides Sandals Ring Toe Rhinestones Flats Round Toe Slip on Single Strappy Summer Beach Sandal\n$10.59 to $25.79\n\n[button] B099QXV5PC [button_]\nWomens Slippers Double Strap Faux Fur Slippers Double Buckle Open Toe Sandals\n$14.99 to $17.99\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a pair of open toe women's sandals with a leather sole.  i want the green ones in size six, and price lower than 140.00 dollars\n[button] Back to Search [button_]\nPage 3 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B09R22M85S [button_]\nNOLDARES Women's Fashion Chunky Heel Sandal Open Toe Wedding Pumps with Buckle Ankle Strap Evening Party Shoes 75\n$27.49\n\n[button] B09MFZ726L [button_]\nOlivia Miller Women\u2019s Fashion Ladies Shoes, Sara PU Vegan Leather & Rhinestones Double Strap Cutout Band Slip On Open Toe Trendy Casual Summer Slide Flat Sandals\n$26.0 to $29.4\n\n[button] B09PRG5CV9 [button_]\nWomen's Bohemia Beach Flat Sandals Casual Open Toe Ankle Crystal Gladiator Flip-Flops Bohemian Elastic Strappy Shoes\n$6.49 to $13.49\n\n[button] B09QXF3V3X [button_]\nDEUVOUM Summer Trend Mesh Shoes Men's Sports Shoes Solid Color Lace-Up Sneakers Fashion All-Match Walking Shoes Outdoor Hiking Shoes Non-Slip Shock-Absorbing Casual Sports Shoes\n$100.0\n\n[button] B09R4VBH2D [button_]\nNOLDARES Women's Heeled Sandals Sexy Closed Toe Pointed Toe Block Heel Buckle Strap Sandals Fashion Party Single Pumps Sandals\n$22.99\n\n[button] B07J9LTBNL [button_]\nCarol Wright Gifts Peep Toe Flat with Flower\n$15.99\n\n[button] B09PDHSGK1 [button_]\nGirls Sandals Fashion Large Size Wedge Buckle Belt Open Toe Slope Heel Sandals Platform Sandals Beach Travel Shoes Sandals\n$12.99\n\n[button] B09SB5BRSF [button_]\nWomens Open Toe Espadrilles Dressy Platform Sandals Fashion Floral Bow Ankle Strap Thong Flip Flops Summer Beach Shoes\n$100.0\n\n[button] B099X1ZDCY [button_]\nHbeylia Women's Square Toe Fuzzy Slippers Soft Plush Furry Cozy Open Toe House Shoes Indoor Outdoor Faux Fur Warm Comfy Slip On Dress Slides Shoes for Women Ladies Bride Wedding (Black, 7.5)\n$15.6\n\n[button] B09SQ714XC [button_]\nNOLDARES Heels Sandals Women Fashion Block Heel Fish Mouth Mesh Sandals Mule Zipper Bowknot Wedding Dress Pumps Sandals\n$21.39\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a pair of open toe women's sandals with a leather sole.  i want the green ones in size six, and price lower than 140.00 dollars\n[button] Back to Search [button_]\nPage 4 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B09SLW7RPP [button_]\nNOLDARES Heels for Women Sexy Pumps Transparent High Block Heel Strappy Lace Up Sandals Fashion Party Wedding Sandals\n$28.39 to $31.69\n\n[button] B09PD4V8DH [button_]\nWomen Fashion Casual Flats Slip on Ballet Shoes Pointed Toe Style Loafers Ballerina Shoes Foldable Comfort Walking Ballet\n$7.99\n\n[button] B08B68MKYN [button_]\nSandals for Women Dressy,Women Gladiator Sandals Butterfly Flat Summer Strappy Crystal Open Toe Knee High Flat Sandal\n$6.29 to $10.73\n\n[button] B09PL7F67G [button_]\nWomen's High Fashion Stiletto Open Toe Pump Heeled Sandals Womens Party Pump Heel Sandals Women's Ankle Strap Strappy Buckle High Stiletto Heels Pumps Heeled Sandals\n$100.0\n\n[button] B09PH226WJ [button_]\nLadies Crystal Butterfly Flip Flops Sandals for Women Fashion Roman Casual Shoes Summer Spring Casual Peep Toe Ankle Strap Dress Beach Formal Dressy Pump Shoes for Wedding Banquet Party\n$21.99 to $35.99\n\n[button] B09P89JYVT [button_]\nNOLDARES Womens Low Mid Square Heel Ankle Strap Sandal Office Ladies Pointed Toe Pumps Shoes 99\n$22.99\n\n[button] B09KDMJJYH [button_]\nMadden Girl Women's Heeled Sandals\n$44.15 to $116.88\n\n[button] B08D6G8VS3 [button_]\nMen's Leather Cowhide Sandals, Beach Sandals, Casual Sports Shoes, Outdoor Hiking Sandals (US 6.5,Brown)\n$100.0\n\n[button] B0080P18BC [button_]\nHoly Land Market Unisex Leather Flip Flops (Jesus - Yashua) The Good Shepherd Style I\n$44.99 to $54.99\n\n[button] B09P585WY7 [button_]\nNOLDARES Womens Pumps Sandals Platform Chunky Heel Metallic Glitter Party Ankle Strap High Heel Sandals 64\n$19.99\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a pair of open toe women's sandals with a leather sole.  i want the green ones in size six, and price lower than 140.00 dollars\n[button] Back to Search [button_]\nPage 5 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n\n[button] B09CKL83Y6 [button_]\nHbeylia Women's High Heels Ballet Flats Fashion Leather Pointed Toe Stiletto Slip On Dress Pump Shoes For Women Ladies Christmas Halloween Birthday Party Favor\n$24.2 to $28.9\n\n[button] B0859WTSNV [button_]\nSandals for Men Leather Hiking Sandals Athletic Walking Sports Beach Shoes Sandals\n$100.0\n\n[button] B09SKXVNPW [button_]\nSandals for Women Dressy Summer, Womens Sandals Retro Slip On Open Toe Straw Wedge Sandals Casual Ladies Slippers Shoes\n$1.79 to $20.79\n\n[button] B09PGZMYZW [button_]\nSummer High Heels Sandals Dance Shoes for Women Ladies Fashion Hollow Glittering Ballet Flats Roman Flip Flops Peep Toe Slippers Ankle Strap Dressy Pump Wedding Banquet Evening Party Dress\n$13.99 to $24.99\n\n[button] B084HFS5LF [button_]\nFloral Embroidered Shoes for Women- RQWEIN Chinese Style Comfortable Loafers Shoes Casual Round Toe Ballet Flats Shoes\n$8.95 to $11.96\n\n[button] B09DTHVMQ9 [button_]\nMen's Christian Footwear - The Original Cross Bottom Sandal - Durable, Lightweight and Non-slip Rubber Outsole with Arch Support\n$34.95\n\n[button] B095C9XW8S [button_]\nBravetoshop Wedge Sandals for Women Casual Summer, Women's Slide Sandal Comfortable Slip On Beach Slippers\n$10.99 to $12.99\n\n[button] B07WHHBDGN [button_]\nMens Couples Gingham Flax Slippers Comfortable Casual Home Indoor Floor Flat Slippers\n$2.99\n\n[button] B07XDW2G4Q [button_]\nClarks Women's Flex Sand Wedge Sandal\n$49.88 to $104.95\n\n[button] B09QXPTW4C [button_]\nDEUVOUM Sandals For Women Solid Color Buckle Rhinestone Sandals Summer Fashion Ankle Sandals Waterproof Non-Slip Walking Shoes Casual Comfortable Wedge Shoes Beach Shoes\n$100.0\n",
+      "model_output": "click[next >]",
+      "action": "click[next >]",
+      "valid": true
+    },
+    {
+      "observation": "Instruction:\ni'm looking for a pair of open toe women's sandals with a leather sole.  i want the green ones in size six, and price lower than 140.00 dollars\n[button] Back to Search [button_]\nPage 6 (Total results: 50)\n[button] < Prev [button_]\n[button] Next > [button_]\n",
+      "model_output": "click[back to search]",
+      "action": "click[back to search]",
+      "valid": true
+    },
+    {
+      "observation": "WebShop\nInstruction: \ni'm looking for a pair of open toe women's sandals with a leather sole.  i want the green ones in size six, and price lower than 140.00 dollars\n[button] Search [button_]\n",
+      "model_output": "search[green open toe women's sandals leather sole size 6]",
+      "action": "search[green open toe women's sandals leather sole size 6]",
+      "valid": true
+    }
+  ],
+  "n_steps": 15,
+  "n_invalid": 0,
+  "nav_next_clicks": 10,
+  "outcome": "step_limit",
+  "reward": 0.0,
+  "reward_info": {},
+  "purchased_asin": null,
+  "elapsed_s": 12.49,
+  "token_usage": {
+    "prompt_tokens": 90292,
+    "completion_tokens": 183
+  }
+}
